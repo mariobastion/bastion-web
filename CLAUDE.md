@@ -2,7 +2,7 @@
 
 Contexto para trabajar en la landing de bastiondefensa.com (proyecto Astro). Léelo entero antes de tocar nada.
 
-> **Última actualización: 25/09/2026.** Incorpora las decisiones de precio, permanencia, tiempos de aviso, contenido del chequeo, calendario y datos al darse de baja. La ronda 2 de la sección 9 ya está aplicada en la web.
+> **Última actualización: 29/11/2026.** Refleja la web tal como está: una sola sección `#como-trabajo` con la escalera Revisión externa → Análisis completo → Vigilancia continua (pestañas con panel), la revisión como puerta de entrada (hero, menú, botón flotante y CTA final), sin plazos de aviso ni llamada de 10 minutos, y **una web que habla al gerente de asesorías y gestorías** (rondas 12 y 14, con una sección de datos con fuentes, `#datos`). Las rondas 1 a 14 de la sección 9 están aplicadas (las rondas 2 a 9 hablan de "chequeo", "`#revision`", "`#chequeo`" y "`#vigilancia`": son historia, esos nombres y secciones ya no existen).
 
 ---
 
@@ -23,30 +23,38 @@ Contexto para trabajar en la landing de bastiondefensa.com (proyecto Astro). Lé
 
 - **Servicio:** vigilancia de los servidores locales y equipos de trabajo de PYMEs con herramientas de código abierto (Wazuh detecta, TheHive gestiona las alertas).
 - **Ángulo principal:** el punto ciego del fin de semana. Intrusiones silenciosas que avanzan cuando nadie mira, antes de llegar a las copias de seguridad.
-- **Cliente:** gerente o director general de una PYME de 10 a 50 empleados. No técnico, muy ocupado, piensa en continuidad del negocio y en costes.
-- **La web es genérica a propósito** (cualquier PYME con servidor propio). El enfoque de nicho (gestorías, logística) lo trabajo yo en llamadas, no en la web. Cuando tenga un primer cliente de un sector, se podrá añadir prueba social de ese sector sin rehacer la página.
+- **Cliente:** gerente o socio de una asesoría, gestoría o despacho de abogados de 5 a 20 personas. No técnico y muy ocupado; le preocupan los plazos de sus clientes y los datos que le confían.
+- **La web se nombra para "asesorías y gestorías"** (rondas 12 y 14), sin decir nunca "solo para...": cualquier PYME con servidor propio puede contratar. El nicho solo se nombra en la insignia del hero, los metadatos, el pie y el título de `#datos`; en el resto se le habla de "tú". El titular del hero ("Tu oficina tiene alarma. / ¿Y tu servidor?") no dice para quién es. El enfoque de otros nichos (logística...) lo trabajo yo en llamadas.
 - **Canal:** llamo por teléfono y la web tiene que confirmar que esto es serio y permitir dar el siguiente paso en el momento. El tráfico frío es secundario.
 
 ### Oferta en escalera
 
-1. **Chequeo de 14 días** — producto de entrada, de pago, **390 € + IVA**, **gratis si contrata la vigilancia en los 30 días siguientes**. **Es la conversión principal de la web.** Se pide reservando en **https://cal.com/mariobastion/30min**; el correo (info@bastiondefensa.com) queda como alternativa para quien prefiera escribir. Incluye:
+La web muestra toda la escalera con precios (revisión externa, análisis completo y vigilancia continua) en la sección `#como-trabajo`, pero **solo invita a la revisión como primer paso**. Las condiciones que se pactan en las llamadas (precios especiales, pago fraccionado, revisiones sin coste) **nunca van en la web**.
+
+**Nombres (decididos en la ronda 11):** "Revisión externa", "Análisis completo" (masculino: "el análisis completo"; sustituye a "Chequeo de 14 días") y "Vigilancia continua" (sustituye a "vigilancia mensual" y "servicio mensual"). **El análisis completo incluye la revisión externa.** La revisión externa y el análisis completo son de **pago único**. **El informe de la revisión externa se entrega en 2 días** y lo explico en 15 minutos. En la escalera el IVA se indica una sola vez ("Precios sin IVA.", nota bajo la frase de la cabecera); en el resto de la web los precios siguen con "+ IVA".
+
+Qué botón lleva cada panel: revisión externa → "Pide tu revisión externa" (cal.com/revision-externa); análisis completo → "Pide tu análisis completo" (cal.com/analisis-completo); vigilancia continua → "Pide tu análisis completo" (cal.com/analisis-completo), porque la vigilancia siempre empieza por el análisis.
+
+1. **Revisión externa** — primer escalón, **49 € + IVA**, **sin instalar nada** (en la web se dice "No toco nada tuyo: lo reviso todo desde fuera"): qué puertas tiene abiertas en internet el cliente (correo, dominio y web). Entrego un informe de una página y lo explico en una llamada de 15 minutos. **Se descuenta del análisis completo** si después lo hace. Se reserva en **https://cal.com/mariobastion/revision-externa**; la reserva **no lleva pago**: en una primera llamada pido los datos (dominio, un correo y, si quieren, la IP pública) y después entrego el informe y lo explico.
+2. **Análisis completo** (14 días de sonda; antes "Chequeo de 14 días") — incluye la revisión externa; producto de entrada al servicio, de pago, **390 € + IVA**, **gratis si contrata la vigilancia en los 30 días siguientes**. **Segundo escalón; la web solo invita a él desde su panel y el de la vigilancia continua en `#como-trabajo`.** Se pide reservando en **https://cal.com/mariobastion/analisis-completo**; el correo (info@bastiondefensa.com) queda como alternativa para quien prefiera escribir. Incluye:
    - La instalación de la sonda, que hace **el informático del cliente guiado por mí**. La sonda solo observa: no cambia nada ni afecta a la operativa. (Si el cliente no tiene informático, la instalo yo con su autorización por escrito; es la única excepción a "no toco nada".)
    - 14 días de vigilancia.
    - Un informe en lenguaje llano: resumen de una página con los números clave y un semáforo, los riesgos ordenados por importancia para el negocio y un plan de acción que dice qué hay que arreglar, en qué orden y por qué. Lo ejecuta el informático del cliente.
    - Una reunión de 45 minutos con el gerente para explicarle el informe.
    - Una llamada de 30 minutos con su informático para pasarle la parte técnica.
    - 30 días después del informe comprobando, con la sonda todavía instalada, que las correcciones han quedado bien.
-   - **Descuento:** si contrata la vigilancia en los 30 días siguientes a la entrega del informe, le descuento el chequeo entero, repartido en las tres primeras cuotas.
-2. **Vigilancia continua mensual** — **190 €/mes + IVA, hasta 20 equipos, servidores incluidos** (sin "desde"). Incluye detección todos los días del año (fines de semana y festivos también), aviso al cliente y a su informático con qué hacer, revisión de la configuración de sus equipos e informe mensual con una sola cifra ("nivel de exposición") y su tendencia.
+   - **Descuento:** si contrata la vigilancia en los 30 días siguientes a la entrega del informe, le descuento el análisis entero, repartido en las tres primeras cuotas. Si antes hizo la revisión externa, le descuento además los 49 €.
+   - **Garantía (la única de la web):** *"si en el análisis no encuentro nada que mejorar, te devuelvo el dinero"* (en la web: "Garantía: si no encuentro nada que mejorar, te devuelvo el dinero.", en el recuadro del panel del análisis junto al botón, y "Con garantía" bajo su precio).
+3. **Vigilancia continua** — **190 €/mes + IVA, hasta 20 ordenadores, servidores incluidos** (sin "desde"). Incluye detección todos los días del año (fines de semana y festivos también), aviso al cliente y a su informático con qué hacer, revisión de la configuración de sus equipos e informe mensual con una sola cifra ("nivel de exposición") y su tendencia.
    - **Sin permanencia:** pago mes a mes. En la web solo se dice "Sin permanencia"; el plazo de preaviso para darse de baja va en el contrato, **no se publica**.
    - **Tiempos de aviso de alertas críticas: no se publican en la web.** Van en el contrato y se explican en la llamada (definición interna: horario de oficina de lunes a viernes de 9:00 a 18:00 con aviso en menos de 1 hora; fuera de él, como tarde a las 10:00 de la mañana siguiente, fines de semana y festivos incluidos). Es información para Mario, no para publicar.
    - **Número limitado de clientes**, para poder atenderlos a todos yo mismo. El número exacto no se publica.
-3. **No hay servicio de corrección ni de respuesta a incidentes.** Bastión nunca toca los sistemas del cliente (la única excepción es instalar la sonda si no hay informático). No arreglo nada: digo qué hay que arreglar, en qué orden y por qué, y lo ejecuta el informático del cliente. Tampoco hago respuesta a incidentes ni análisis forense: si detecto un ataque en marcha, aviso al gerente y a su informático con los primeros pasos y les digo a quién acudir. La respuesta automática no se ofrece ni se menciona en la web.
+4. **No hay servicio de corrección ni de respuesta a incidentes.** Bastión nunca toca los sistemas del cliente (la única excepción es instalar la sonda si no hay informático). No arreglo nada: digo qué hay que arreglar, en qué orden y por qué, y lo ejecuta el informático del cliente. Tampoco hago respuesta a incidentes ni análisis forense: si detecto un ataque en marcha, aviso al gerente y a su informático con los primeros pasos y les digo a quién acudir. La respuesta automática no se ofrece ni se menciona en la web.
 
-- **Llamada de 10 minutos:** CTA secundario, para quien todavía no está listo para el chequeo. Se reserva en **https://cal.com/mariobastion/10min**.
+- **Llamada de 10 minutos:** ya no aparece en la web (se retiró el enlace cal.com/10min el 27/11/2026). Si hace falta, se ofrece fuera de la web.
 - **Correo:** contesto el mismo día laborable.
-- **Si el cliente se da de baja:** le entrego todos sus informes y, si los pide, sus alertas en formato abierto (CSV) en un plazo de 30 días. Después borro sus datos y le envío un certificado de borrado. Su informático desinstala la sonda siguiendo mis instrucciones.
-- **Diferencial principal: independencia** — no vendo nada más ni sustituyo al informático. También: trato directo con el ingeniero (sin comerciales ni intermediarios), sin licencias propietarias que suban en cada renovación, sin permanencia, tus datos son tuyos, transparencia.
+- **Si el cliente se da de baja:** le entrego todos sus informes y, si los pide, sus alertas en formato abierto (CSV) en un plazo de 30 días. Después borro sus datos y le envío un certificado de borrado. Su informático desinstala la sonda siguiendo mis instrucciones. **La entrega de alertas en CSV sigue siendo un compromiso, pero va en el contrato y no en la web** (la web solo dice "te entrego todos tus informes, después borro tus datos y te envío un certificado de borrado").
+- **Diferencial principal: independencia** — no vendo nada más ni sustituyo al informático. También: trato directo conmigo, analista de ciberseguridad (sin comerciales ni intermediarios), sin licencias propietarias que suban en cada renovación, sin permanencia, tus datos son tuyos, transparencia.
 - **Nota de arquitectura:** Wazuh corre en arquitectura multitenant sobre un servidor propio alquilado en Hetzner. Por eso **es falso decir "si lo dejas, el sistema sigue siendo tuyo"**: no hay un sistema individual que el cliente se lleve. Lo correcto es **"tus datos son tuyos: te los llevas en un formato abierto y borro el resto"**. Esta frase falsa no puede aparecer en ninguna parte de la web.
 
 ---
@@ -60,16 +68,20 @@ Contexto para trabajar en la landing de bastiondefensa.com (proyecto Astro). Lé
 5. **Distinguir detección de respuesta.** La detección 24/7 es automática y sí se puede decir. Una respuesta humana 24/7 no: trabajo solo, y los plazos de aviso van en el contrato.
 6. **Cero datos inventados.** Ni estadísticas sin fuente citada en la propia página, ni testimonios, clientes, logos, certificaciones o años de experiencia que yo no te haya dado. Si falta un dato, pregúntame. Si todavía no lo tengo, deja ese elemento comentado en el HTML con `<!-- TODO: ... -->`. Nunca lo publiques con texto de relleno.
 7. **El código abierto no es el mensaje principal.** Es un argumento de cierre (sin licencias que suben en cada renovación, sin permanencia, tus datos son tuyos, todo revisable) y vive en la sección "por qué yo".
-8. **CTAs específicos:** dicen qué recibes y cuánto dura. Principal: **"Pide tu Chequeo de 14 días"**. Secundario: **"Resuelve tus dudas en una llamada de 10 minutos"** (o "Prefiero una llamada de 10 minutos" en el CTA final). Prohibido "Contactar", "Más información", "Ver servicios".
+8. **CTAs específicos:** dicen qué recibes y cuánto dura. **Principal: "Pide tu revisión externa"** (hero, panel de la revisión, `#mario`, botón flotante y CTA final; en el menú, versión corta "Pide tu revisión") → https://cal.com/mariobastion/revision-externa. **"Pide tu análisis completo"** aparece en los paneles del análisis y de la vigilancia (y solo ahí) → https://cal.com/mariobastion/analisis-completo. `#contacto` lleva un único botón, el de la revisión externa. **La llamada de 10 minutos ya no aparece en la web.** Prohibido "Contactar", "Más información", "Ver servicios".
 9. **Los títulos de sección hablan al lector**: dicen algo que piensa o la pregunta que el bloque responde. Nada de "Nuestros servicios" o "Sobre nosotros".
 10. **Nunca atacar al informático o proveedor de IT del cliente.** Bastión es un complemento que le da visibilidad que hoy no tiene.
-11. **Coherencia de nombre:** el producto de entrada se llama siempre "Chequeo de 14 días". Nunca "prueba", ni "diagnóstico", ni "sin compromiso", porque es de pago.
+11. **Coherencia de nombre:** los tres pasos se llaman siempre "Revisión externa", "Análisis completo" y "Vigilancia continua". Nunca "chequeo", "prueba", "diagnóstico", "auditoría", "total" ni "sin compromiso" (el análisis es de pago); tampoco "vigilancia mensual" ni "servicio mensual".
 12. **Nunca sugerir que yo actúo sobre los sistemas del cliente ni que respondo a incidentes.** Verbos permitidos referidos a mí: vigilo, detecto, aviso, explico, compruebo, guío. Prohibidos referidos a mí: arreglo, corrijo, configuro, ejecuto, aíslo, bloqueo, contengo, "respondo" en el sentido de responder a un incidente. **Esto incluye los metadatos** (title, description, keywords, JSON-LD): tampoco pueden mencionar respuesta a incidentes ni auditorías.
 13. **Nunca publicar** el precio por equipo adicional ni el número máximo de clientes.
-14. **Todos los precios se publican sin IVA y siempre con "+ IVA" visible.** En `#chequeo` y `#vigilancia`, mismo orden: título → frase corta → bloque de precio unificado (`.price-block`) → tarjetas → resto.
+14. **Precios sin IVA, con el IVA indicado siempre.** En la escalera de `#como-trabajo` el IVA se dice **una vez**, en la nota "Precios sin IVA." bajo la frase de la cabecera, y no junto a cada precio. En el resto de la web (FAQ, metadatos...) los precios llevan "+ IVA".
 15. **Los precios de lanzamiento o descuentos puntuales que pacte en llamadas nunca se publican en la web.**
 16. **Ubicación: Albacete solo aparece en el pie de página (`.local-section` y `<footer>`), en el aviso legal y en la dirección postal del JSON-LD.** Nunca en el hero, titulares, títulos de sección, `title`, `description`, Open Graph, Twitter ni `keywords`. La web se vende para toda España y en remoto.
 17. **La web no publica plazos de aviso como compromiso; van en el contrato.** Las únicas referencias horarias son la historia del punto ciego (`#historia`) y la tarjeta de ejemplo del hero. No escribas "menos de 1 hora", "antes de las 10:00", "horario de oficina" ni similares en ninguna otra parte (FAQ, metadatos, JSON-LD).
+18. **La regla del gerente:** cada frase contesta a una de estas preguntas del gerente: ¿qué gano?, ¿qué me cuesta en dinero, tiempo o riesgo?, o ¿por qué me fío de ti? Si no contesta ninguna, fuera. Si contesta pero habla de cómo trabajo yo, se reescribe desde su lado. En las listas de los paneles de `#como-trabajo` no se repite lo que ya dice el escalón (los días, "Desde fuera", el plazo del informe).
+19. **El nicho se nombra "asesorías y gestorías", y solo donde hace falta (ronda 14):** insignia del hero, metadatos, pie, título de `#datos` y el primer párrafo de `#mario`. En el resto de la web no se nombra el tipo de negocio: se le habla de "tú" ("qué puertas tienes abiertas", "no toco nada tuyo"). Donde haga falta un sitio físico, "oficina" (el titular dice "Tu oficina tiene alarma."). Nunca "solo para...". "Despacho" ya no se usa en el cuerpo de la web (solo queda en `keywords`: "ciberseguridad para despachos"); muchas asesorías no usan esa palabra. Excepciones con "empresa": "un número limitado de empresas" (FAQ 4), "empresas grandes" (`#mario`) y "cómo de expuesta está tu empresa" (panel de la vigilancia).
+20. **La prueba del café (ronda 13):** cada frase tiene que sonar a como se lo diría yo a un gerente tomando un café. Fuera las fórmulas que suenan a anuncio o a texto de IA: la antítesis "X hace tal cosa. Y, no."; las tres frases cortas en espejo ("Yo vigilo. Tu informático arregla. Tú duermes tranquilo."); los eslóganes que no dicen nada concreto; y defenderme en negativo de algo que nadie ha preguntado ("No te vendo nada más"). **El titular parte de lo que el gerente ya piensa y acaba en una pregunta que él contesta con una imagen que ya conoce** (la alarma del local), no en una frase redonda; lo que no sabe (que los ataques llegan cuando no hay nadie, el fin de semana) se cuenta más abajo, en la tarjeta de aviso y en `#historia`. **"Puertas abiertas" es la idea central** (titular de `#contacto`, nota del hero, panel de la revisión, cierre de `#datos`) y no se añade en más sitios.
+21. **Las cifras van exactas como las da la fuente, con la fuente enlazada en la propia página** (regla 6). El 88 % de Verizon es el porcentaje de brechas en pymes que incluyen ransomware, no el de pymes atacadas. Tres cifras en `#datos` y ninguna más; se revisan cada año.
 
 ---
 
@@ -85,7 +97,7 @@ Todos resueltos en la ronda 1.
 6. ✅ **Tarjeta del hero:** ahora es un **"ejemplo de aviso" con formato de correo** (ver 6.8). La vista previa del informe del chequeo (cifras, semáforo, hallazgo) queda **eliminada**, HTML y CSS incluidos.
 7. ✅ Texto en plural en `.local-section` y en los metadatos — corregido a primera persona.
 8. ✅ El enlace a LinkedIn ya tiene `rel="noopener noreferrer"`.
-9. ✅ El CTA del nav ya no dice "Contactar" (ahora "Pide tu chequeo").
+9. ✅ El CTA del nav ya no dice "Contactar" (hoy dice "Pide tu revisión" y lleva a la reserva de la revisión externa).
 10. ✅ **CSS huérfano** — eliminado tras confirmar que no se usaba.
 
 **Riesgo cerrado:** la frase falsa "si lo dejas, el sistema sigue siendo tuyo" se encontró una vez (intro de `#por-que`) y se sustituyó en la ronda 2, tarea 1.
@@ -94,92 +106,85 @@ Todos resueltos en la ronda 1.
 
 ## 5. Estructura de la página
 
-La lógica: arriba, la salida rápida para quien ya está convencido (hero + oferta). En medio, convencer a quien duda (historia, servicio continuo, comparación). Al final, quitar las últimas dudas (quién soy, preguntas) y repetir el mismo CTA.
+La lógica: arriba, el hero con su único botón (la revisión externa) y justo después el punto ciego (`#historia`), que explica por qué hace falta vigilar. Luego la escalera con precios (`#como-trabajo`) y, al final, quién soy, preguntas y el mismo CTA.
 
 | # | id | Título visible | Estado |
 |---|----|----------------|--------|
-| 1 | `inicio` | Hero: "Tu empresa cierra los viernes. Los ciberataques, no." Badge: "Ciberseguridad para PYMEs". Subtítulo: "Yo vigilo. Tu informático arregla. Tú duermes tranquilo." Nota: "Descubre qué está pasando en tu red." Columna derecha: tarjeta "Ejemplo de aviso" con formato de correo (ver 6.8; ya no hay vista previa del informe). | Hecho. No cambiar el titular. Botón principal → cal.com/30min, botón secundario → cal.com/10min, ambos en pestaña nueva. **Albacete no aparece en la portada ni en titulares ni en metadatos** (ver regla 16) |
-| 2 | `chequeo` | "Qué es el chequeo de 14 días" (etiqueta "Servicio inicial") | Hecho, con "Además, incluye:" (3 puntos) y descuento |
+| 1 | `inicio` | Hero: "Tu oficina tiene alarma. / ¿Y tu servidor?" Insignia (`.hero-badge`): "Para asesorías y gestorías" (una sola línea hasta 320 px). Subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre." Titular en dos líneas fijas (una frase por línea, ver sección 7). Nota, justo debajo del botón y en texto pequeño: "Te enseño qué puertas tienes abiertas en internet." Columna derecha: tarjeta con formato de correo, etiquetada "Ejemplo: así te aviso un sábado" (ver 6.8; sin insignia "Alerta crítica"; ya no hay vista previa del informe). | Hecho. Un solo botón: "Pide tu revisión externa" → cal.com/revision-externa, en pestaña nueva (sin botón secundario). **Albacete no aparece en la portada ni en titulares ni en metadatos** (ver regla 16) |
+| 2 | `datos` | "¿Por qué iban a atacar a una asesoría pequeña?" (etiqueta "Esto también va contigo") | Hecho. Fondo `--sky-warm`. Tres cifras con su fuente enlazada (ver 6.0a). No está en el menú |
 | 3 | `historia` | "Viernes 18:00. Nadie está mirando." (etiqueta "El punto ciego") | Hecho, columna "Con Bastión" definitiva |
-| 4 | `vigilancia` | "Y a partir de ahí, vigilancia todos los días del año" | Hecho, con precio |
-| 5 | `por-que` | "No te vendo nada más" (etiqueta "La diferencia") | Hecho, introducción de 2 líneas y tabla de 3 filas |
-| 6 | `mario` | "Trato directo." (etiqueta "Quién soy") | Hecho. Definitivo: sin píldoras |
-| 7 | `preguntas` | "Preguntas frecuentes" | Hecho, reorganizada: 7 respuestas publicadas y 3 comentadas con TODO |
-| 8 | `contacto` | CTA final | Hecho. Botones a calendario (30min y 10min), "sin permanencia" y correo como alternativa discreta |
+| 4 | `como-trabajo` | "Empieza por 49 € y sube cuando quieras." (etiqueta "Precios"; el `id` sigue siendo `como-trabajo`) | Hecho. Fondo `--sky-warm`. Escalera de tres escalones-pestaña (ver 6.0). Sustituye a las antiguas `#revision`, `#chequeo` y `#vigilancia` |
+| 5 | `mario` | "Soy Mario." (etiqueta "Quién soy") | Hecho. Definitivo: sin píldoras |
+| 6 | `preguntas` | "Preguntas frecuentes" | Hecho, reorganizada: 7 respuestas publicadas y 3 comentadas con TODO |
+| 7 | `contacto` | CTA final (etiqueta "El primer paso"): `h2` "¿Qué puertas tienes abiertas en internet?", sin párrafo | Hecho. Un único botón, "Pide tu revisión externa" (revision-externa), y correo como alternativa discreta |
 
-**Nav:** "El chequeo" → `#chequeo` · "Servicio mensual" → `#vigilancia` · "Quién soy" → `#mario` · "Preguntas" → `#preguntas` · botón destacado "Pide tu chequeo" → **https://cal.com/mariobastion/30min** (no es ancla interna).
+**Nav:** "Precios" → `#como-trabajo` (el texto del menú y la etiqueta de la sección dicen "Precios"; el `id` y las anclas de los escalones —`#revision`, `#analisis`, `#vigilancia`, `#chequeo`— no cambian) · "Quién soy" → `#mario` · "Preguntas" → `#preguntas` · botón destacado "Pide tu revisión" → **https://cal.com/mariobastion/revision-externa** (no es ancla interna). Igual en escritorio y en móvil.
 
-**Fondos alternos:** chequeo `--sky-warm` · historia blanco · vigilancia `--sky-warm` · por qué blanco · mario `--navy` · preguntas blanco · contacto `--sky-warm`.
+**Fondos alternos** (el hero acaba en blanco; orden de la página): datos `--sky-warm` · historia blanco · precios (`#como-trabajo`) `--sky-warm` · mario `--navy` · preguntas blanco · contacto `--sky-warm`. Sin dos seguidas iguales tras quitar `#por-que` (ronda 17). (El `.panel-nota` de los paneles va en blanco para no perderse sobre el fondo `--sky-warm` de `#como-trabajo`.) Al insertar o quitar una sección, reordena los fondos para que no haya dos seguidas iguales.
 
 ---
 
 ## 6. Contenido de las secciones
 
-### 6.0 Chequeo (`#chequeo`)
+### 6.0a Los datos (`#datos`)
 
-- Orden fijo (igual en `#chequeo` y `#vigilancia`): título → frase corta (`.section-desc`) → bloque de precio (`.price-block`) → tarjetas → resto. **Ya no hay `h3` intermedio "Explicado en 3 pasos"**: las tarjetas van directas después del bloque de precio.
-- `.section-desc`: *"Analizo tu empresa durante dos semanas y te cuento los principales puntos débiles y cómo arreglarlos."* ("te cuento", no "te comunico").
-- **Precio** (bloque `.price-block`, justo después de la frase corta y antes de las tarjetas): *"390 € + IVA"*, y debajo: *"Gratis si contratas la vigilancia en los 30 días siguientes."* (la palabra "vigilancia" es un enlace interno a `#vigilancia`, en blanco y subrayado para que se vea sobre el fondo azul marino: `.price-includes a`). Es el **único sitio de `#chequeo` donde se habla del descuento**: no repetirlo en otra línea de la sección.
-  - **Diseño del bloque** (se distingue de las tarjetas a propósito): caja con fondo `var(--navy)`, bordes redondeados (`var(--radius)`), sin sombra y sin hover — no debe parecer clicable. Ancho igual al de la frase corta de arriba (`max-width: 560px`, no se extiende a todo el contenedor). Siempre en columna, en escritorio y en móvil: arriba la cifra grande en blanco con "+ IVA" pequeño al lado (`.price-vat`); debajo el texto de qué incluye, en blanco con opacidad reducida y tamaño pequeño (`.price-right` / `.price-includes`).
-- Paso 01, texto (retocado por Mario en VS Code, más corto que la versión original): *"Tu informático instala una sonda, guiado por mí. No afecta a vuestra forma de trabajar."* La etiqueta no cambia.
-- Paso 02, etiqueta (svc-tag): *"Solo observo, no toco nada"* (antes "Detección de amenazas" — quitado por sonar más a jerga de auditoría/incidentes que a la propuesta de valor real).
-- Debajo de las tres tarjetas, un bloque **"Además, incluye:"** (lista con marcas, estilo sobrio; ya no se llama "Qué incluye" ni repite lo que ya dicen las tarjetas — instalación, 14 días de vigilancia e informe):
-  - Una reunión de 45 minutos para explicarte el informe.
-  - Una llamada con tu informático para pasarle la parte técnica.
-  - 30 días comprobando que las correcciones quedan bien.
-- Ya **no hay línea destacada de descuento** debajo de "Además, incluye:" (se eliminó `.incluye-descuento`, HTML y CSS, para no repetir lo que dice el bloque de precio).
+Entre el hero y `#historia`, fondo `--sky-warm`. Etiqueta "Esto también va contigo"; `h2` *"¿Por qué iban a atacar a una asesoría pequeña?"*; `.section-desc`: *"Porque un hacker no elige por tamaño: rastrea internet buscando puertas abiertas y entra por la primera que encuentra."* **Tres cifras y ninguna más** (regla 21), en tres tarjetas (`.datos-grid` / `.dato`, tres en fila en escritorio, una columna a ≤960 px; sin iconos ni gráficos; la cifra en `--text-dark` a 800, no en coral ni ámbar; la tercera, más larga, a 1,6 rem y las otras a 2,6 rem, con la altura de la cifra fija para no descuadrar la fila):
+
+1. **88 %** — *"de las brechas de seguridad en pymes incluyen secuestro de datos. En las grandes empresas, el 39 %."* Fuente: Verizon, Data Breach Investigations Report 2025 — https://www.verizon.com/about/news/2025-data-breach-investigations-report
+2. **+26 %** — *"de incidentes gestionados por INCIBE en España en 2025 respecto a 2024. En total, 122.223."* Fuente: INCIBE, Balance de ciberseguridad 2025 — https://www.incibe.es/incibe/sala-de-prensa/incibe-detecto-mas-de-122000-incidentes-de-ciberseguridad-en-2025
+3. **Casi 9 de cada 10** — *"secuestros de datos se lanzan fuera del horario de oficina."* Fuente: Sophos, 2026 — https://www.sophos.com/en-us/blog/stopping-real-world-attacks-lessons-for-business-leaders-from-the-2026-cyber-frontline
+
+**Regla (ronda 14d):** el texto de cada tarjeta continúa la cifra y empieza en minúscula, de modo que cifra + texto se lean como una sola frase ("88 % de las brechas de seguridad en pymes incluyen secuestro de datos…"). Los tres enlaces abren en pestaña nueva (`target="_blank" rel="noopener noreferrer"`). Debajo, `.datos-cierre`: *"En la revisión externa te enseño qué puertas tienes abiertas tú."*, con "revisión externa" como enlace a `#revision`. **Orden de las tarjetas (ronda 14c):** 88 % (Verizon), +26 % (INCIBE), "Casi 9 de cada 10" (Sophos): la del 88 % contesta la pregunta del título y la de Sophos acaba en "fuera del horario de oficina", que prepara `#historia`; la tercera es la que lleva la cifra más pequeña (`.dato:nth-child(3)`) (que abre su escalón en `#como-trabajo`). Sin botón nuevo y sin entrada en el menú. Las cifras las dio Mario con sus fuentes; **no se han verificado desde aquí** (sin acceso a esas páginas).
+
+### 6.0 Precios (`#como-trabajo`)
+
+Sustituye a las antiguas `#revision`, `#chequeo` y `#vigilancia` (ronda 11). Va justo después de `#historia`, fondo blanco. La cabecera (`.section-label` "Precios", `h2` "Empieza por 49 € y sube cuando quieras." (`49&nbsp;€`; la nota "Precios sin IVA." ya cubre el IVA de ese precio), `.section-desc`) lleva `fade-in`; **la escalera no lleva `fade-in`**, tiene su propia animación de entrada.
+
+- `.section-desc`: *"Lo que pagas en un paso te lo descuento del siguiente."* y, debajo, la nota pequeña `.nota-iva`: *"Precios sin IVA."*
+- **Escalera** (`.escalera`, `role="tablist"`): tres escalones que son pestañas (`.peldano`), de menor a mayor, con un bloque de color cuya altura crece (`.bloque--1/2/3`) y un número grande de días:
+  - **Revisión externa** — etiqueta "Primer paso" (`.empieza`, con `white-space: nowrap` para que quepa en una línea a 320 px; ronda 19c; motivo: el título de la sección ya dice "Empieza por 49 €" y "Empieza aquí" repetía la orden; "Primer paso" describe y coincide con la etiqueta de `#contacto`); *"49 € pago único"*; bloque "2 días" / "Desde fuera".
+  - **Análisis completo** — *"390 € pago único"*, bajo el precio "Con garantía"; bloque "14 días" / "Por dentro y por fuera".
+  - **Vigilancia continua** — *"190 €/mes"*, bajo el precio "Sin permanencia"; bloque "365 días" / "Fines de semana incluidos", con un radar animado (`.radar`).
+- **Panel** (`.panel`, uno por escalón; solo se ve el del escalón elegido): título `h3.panel-tit`, lista con ✓ (`.panel-lista`, mismo estilo que tenía `.incluye-list`), una nota (`.panel-nota`) y un botón `.btn .btn-primary`:
+  - *Qué incluye la revisión externa*: qué puertas tienes abiertas en internet: correo, dominio y web · si alguien puede mandar correos a tus clientes haciéndose pasar por ti · te explico en 15 minutos qué mejorar primero, y te lo dejo en una página · no toco nada tuyo: lo reviso todo desde fuera (el plazo de 2 días ya está en el escalón). Nota: "Si después haces el análisis completo, te descuento los 49 €." Botón "Pide tu revisión externa" → revision-externa.
+  - *Qué incluye el análisis completo*: todo lo de la revisión externa · lo que pasa dentro de tu red, con una sonda que instala tu informático · qué corregir primero, en una reunión contigo y otra con él · 30 días comprobando que se corrige bien · "Si contratas la vigilancia en los 30 días siguientes, te sale gratis." Nota (`.panel-nota`, justo encima del botón): "Garantía: si no encuentro nada que mejorar, te devuelvo el dinero." Botón "Pide tu análisis completo" → analisis-completo. **Motivo del tercer punto (ronda 16d):** "tu informático" salía en dos puntos seguidos; "primero" sustituye a "en qué orden"; la reunión con el gerente y la llamada con su informático ya están descritas en la sección 2. **Motivos (ronda 16c):** el panel del análisis no decía que se instala algo ni quién lo instala (la sonda la instala el informático, regla 12); el panel de la vigilancia habla ahora como el hero ("hacker", "os aviso"); "sistemas" era jerga. **Motivo (ronda 16b):** la garantía es lo que más convence de ese paso y va donde se decide, junto al botón; "Con garantía" bajo el precio del escalón no cambia.
+  - *Qué incluye la vigilancia continua*: vigilo tu red todos los días, fines de semana y festivos incluidos · si un hacker se cuela, os aviso a ti y a tu informático con lo que hay que hacer · no toco nada tuyo: la decisión es vuestra · cada mes, un informe con una sola cifra: cómo de expuesta está tu empresa · hasta 20 ordenadores, servidores incluidos. Nota: "Sin permanencia. Se empieza siempre por el análisis completo." Botón "Pide tu análisis completo" → analisis-completo.
+- **Decisiones de diseño:** cada escalón es una pestaña y, además, cada panel lleva **flechas de paso anterior y siguiente junto a su título** (la de siguiente en teal para invitar a subir; en los extremos, la que no lleva a ningún sitio queda desactivada; sin JS no se muestran). Precio con **solo la cifra en negrita** y la forma de pago del mismo tamaño y color, **sin negrita**. En móvil, "pago / único" en **dos líneas a la derecha de la cifra**. "Con garantía" va bajo el precio del análisis y "Sin permanencia" bajo el de la vigilancia porque sus paneles no se ven sin pulsar; "No toco nada tuyo: lo reviso todo desde fuera" va en la lista de la revisión, cuyo panel es el que se ve al llegar. Animación de entrada de algo más de un segundo y medio, **una sola vez** (los escalones suben de menor a mayor; sin animación con "reducir movimiento"). **Enlaces directos a cada escalón:** `#revision`, `#analisis`, `#vigilancia` (y el antiguo `#chequeo`) abren su escalón y llevan a la sección.
+- Ajuste previsto, no aplicado: si a 360 px "pago / único" se va debajo de la cifra, cambiar `min(1.1rem, 4.7vw)` por `min(1.05rem, 4.5vw)` en `.peldano-precio` (≤640px).
 
 ### 6.1 Historia — línea de tiempo comparada (`#historia`)
 
-Dos columnas (una en móvil). Izquierda "Sin vigilancia", en coral (`--coral`, `--coral-bg`). Derecha "Con Bastión", en teal. **Mismos cuatro momentos en las dos columnas, alineados.** El último paso de cada columna, destacado.
+Dos columnas (una en móvil). **Alineación en escritorio (ronda 20b):** en más de 960 px las dos columnas comparten las mismas filas (etiqueta + 4 momentos) con CSS Grid y `subgrid`: `.historia-grid` define las filas, `.historia-col` ocupa las 5 (`grid-row: 1 / span 5`) y la línea de tiempo (`.historia-timeline`, filas 2–5) las hereda, así que viernes con viernes, sábado con sábado, domingo con domingo y lunes con lunes quedan a la misma altura (la del lado más alto) y las dos tarjetas acaban igual. Está dentro de `@media (min-width: 961px)`; en ≤960 px queda el diseño anterior. Sin soporte de subgrid, `grid-template-rows: subgrid` se ignora y cada columna apila sus momentos con su altura (no se rompe). **No envolver estas reglas en `@supports`:** anidado dentro de `@media` el compilador de Astro lo descartaba y el servidor de desarrollo seguía sirviendo el CSS antiguo. La alineación se había roto cuando los textos de "Con Bastión" se acortaron (el lunes de Bastión subía unos 60 px respecto al de la izquierda). Si cambias el número de momentos, cambia también `repeat(4, auto)`, `span 5` y `span 4`. Izquierda "Sin vigilancia", en coral (`--coral`, `--coral-bg`). Derecha "Con Bastión", en teal. **Mismos cuatro momentos en las dos columnas, alineados.** El último paso de cada columna, destacado.
 
-Descripción: *"A las 18:00 se va el último. A las 21:47 entra alguien. Esto es lo que puede pasar un fin de semana cualquiera."*
+Descripción: *"A las 21:47 se cuela alguien. Esto es lo que puede pasar en tu oficina un fin de semana cualquiera."*
+
+**Maquetación de la descripción (ronda 15b):** va en dos líneas dentro del mismo `.section-desc`. La primera, "A las 21:47 se cuela alguien." (`.historia-gancho`, `display:block`), en negrita (700), `--text-dark` y 1,1 rem, con "21:47" en `<time>`, IBM Plex Mono (`--mono`) y `--coral`, como las horas de la columna "Sin vigilancia". La segunda, "Esto es lo que puede pasar en tu oficina un fin de semana cualquiera.", con el estilo normal de `.section-desc`. Motivo: la primera frase es el suceso y tiene que pesar más que la frase que lo enmarca; el `h2` sigue siendo lo más grande de la sección. El margen inferior del `.section-desc` (espacio hasta las columnas) no cambia.
 
 **Sin vigilancia**
-- Viernes, 21:47: Alguien entra por un acceso remoto mal cerrado. Nadie lo ve: es fin de semana.
-- Sábado: Se mueve con calma por tu red. Tiene todo el fin de semana por delante.
-- Domingo: Cifra tus copias de seguridad. Ya no hay marcha atrás.
-- Lunes, 8:00: No puedes facturar. Ni emitir nóminas. Ni acceder a nada.
+- Viernes, 21:47: Se cuela por un acceso remoto mal cerrado. Nadie se entera.
+- Sábado: Se mueve a sus anchas por tu red. Tiene todo el fin de semana por delante.
+- Domingo: Secuestra tus archivos y tus copias de seguridad. Ya no hay marcha atrás.
+- Lunes, 8:00: Te piden dinero por devolverte tus archivos. Y no puedes presentar los impuestos de tus clientes.
 
 **Con Bastión** (definitivo, ya se puede publicar)
-- Viernes, 21:47: La sonda detecta el acceso extraño y me salta la alerta. No espera al lunes.
-- Sábado, antes de las 10:00: Te aviso a ti y a tu informático: qué ha pasado y qué desconectar. Sin tecnicismos.
-- Domingo: Tu informático corta el acceso con mis indicaciones. Tus copias de seguridad siguen intactas.
-- Lunes, 8:00: Facturas con normalidad. El susto queda documentado en tu informe.
+- Viernes, 21:47: Me salta la alerta en cuanto entra.
+- Sábado, antes de las 10:00: Os aviso a ti y a tu informático. Él cierra el acceso con mis indicaciones.
+- Domingo: Tus archivos y tus copias de seguridad siguen intactos.
+- Lunes, 8:00: Trabajas con normalidad.
+
+**Lunes de "Sin vigilancia" (ronda 15e):** "Te piden dinero por devolverte tus archivos. Y no puedes presentar los impuestos de tus clientes." Motivo: la historia no decía que piden un rescate, que es lo que define el secuestro de datos; así se entiende qué es el ransomware sin explicarlo.
+
+**Motivos de los textos (ronda 15):** "se cuela" deja claro que es alguien con malas intenciones y es el mismo verbo del hero; "secuestra" es la palabra que usa la web en lugar de "cifra"; "la sonda" aún no se ha explicado en este punto de la página; antes el informático cortaba el acceso el domingo aunque el aviso llegaba el sábado (ahora lo cierra tras el aviso, igual que dice la tarjeta del hero); "No espera al lunes" repetía "en cuanto entra"; "Sin tecnicismos" lo dice en vez de demostrarlo (lo demuestra la tarjeta del hero). Las horas no cambian y cuadran con la tarjeta (entrada el viernes a las 21:47, aviso el sábado a las 08:40).
 
 > No uses nunca "Aíslo el equipo afectado" ni "La amenaza ya está contenida": prometen una respuesta que no existe (reglas 4, 5 y 12).
 
-### 6.2 Vigilancia continua (`#vigilancia`)
+### 6.3 Tu informático (`#por-que`) — eliminada en la ronda 17
 
-- Etiqueta: "Servicio mensual". Título: "Y a partir de ahí, vigilancia todos los días del año".
-- Orden fijo, igual que en `#chequeo`: título → frase corta (`.section-desc`) → bloque de precio (`.price-block`) → tarjetas → resto.
-- `.section-desc`: *"La sonda se queda y sigo vigilando tu red todos los días del año."*
-- **Precio** (mismo bloque `.price-block` que en `#chequeo`, justo después de la frase corta y antes de las tarjetas): *"190 €/mes + IVA"* (sin "desde"), y debajo, en dos líneas: *"Hasta 20 equipos, servidores incluidos."* y *"Sin permanencia."*
-- Tres tarjetas (`.svc-grid` / `.svc-card`), después del precio:
-  - **Vigilancia continua.** La sonda sigue vigilando tu servidor y tus equipos todos los días, incluidos fines de semana y festivos. Etiqueta: "Todos los días del año".
-  - **Aviso claro.** Si pasa algo, te aviso a ti y a tu informático con lo que hay que hacer, en tu idioma. No toco tus sistemas: la decisión es vuestra. Etiqueta: "Tú decides".
-  - **Informe mensual.** Cada mes, un resumen corto: una sola cifra, tu nivel de exposición, y si sube o baja. Además, qué conviene corregir. Etiqueta: "Llega aunque no pase nada".
-
-### 6.3 Por qué yo (`#por-que`)
-
-- Etiqueta: "La diferencia". Título: "No te vendo nada más".
-- Introducción: **dos líneas** (dos `<p>`, una frase cada una), texto exacto:
-  - *"No vendo antivirus, equipos ni horas de arreglos, y no sustituyo a tu informático."*
-  - *"Mi único interés es contarte la verdad sobre tu red y comprobar que se arregla."*
-  - Lo que decía el párrafo eliminado (sin licencias que suben cada año, sin permanencia, tus datos son tuyos) ya no va en `#por-que`: la permanencia, el precio y qué pasa con los datos al dejarlo se explican en las preguntas frecuentes (6.5) y en `#vigilancia`.
-- Tabla comparativa, cabeceras **"Proveedor grande" / "Bastión"**, tono justo y genérico, sin nombrar empresas (proveedor grande / Bastión):
-  - Con quién hablas: Centralita y técnicos distintos / Conmigo, siempre.
-  - Qué más te venden: Licencias, equipos o paquetes / Nada. Vigilo y te aviso.
-  - Tu informático: Compiten con él / Trabajo con él, no en su lugar.
-  - **La tabla tiene exactamente estas tres filas. No añadir más: la permanencia y el precio se explican en las preguntas frecuentes.** (Se probaron y se quitaron las filas "Permanencia", "Si te vas", "Qué pagas" y "aviso de una alerta crítica".)
-  - **No comparar tiempos de aviso con otros proveedores en esta tabla** (no se publican plazos, regla 17).
-  - En móvil (≤640px) la primera columna puede partir línea y el relleno lateral de las celdas es de .5rem: sin ese ajuste la tabla se desborda a 360px y 320px (medido en navegador). No lo quites.
-  - La columna "Proveedor grande" debe quedar genérica y prudente; no afirmes nada concreto sobre competidores.
-- Bloque **"¿Y si solo eres tú?"**: *"Trabajo con un número limitado de empresas para poder atenderlas yo mismo. La sonda vigila sola las 24 horas, esté yo delante o no, y te aviso en los plazos acordados."* El plan de respaldo (alertas críticas enviadas también a tu informático) queda comentado con TODO hasta que yo confirme que está montado.
+La sección se eliminó entera (etiqueta "Tu informático", `h2` "Ya tienes informático. Yo trabajo con él.", su párrafo y su CSS `.por-que`). Motivo: contaba algo que la página ya demuestra (la tarjeta del hero va "para ti y tu informático", la historia dice que él cierra el acceso, y en los precios instala la sonda, tiene su reunión y recibe los avisos). La objeción "ya tengo informático" va donde van las objeciones: la pregunta frecuente "¿Esto no lo hace ya mi informático?" (6.5). Ningún enlace apuntaba a `#por-que`. El plan de respaldo (alertas críticas también al informático) sigue pendiente en la sección 8 y su TODO vive solo en la FAQ "¿Eres tú solo?".
 
 ### 6.4 Quién soy (`#mario`) — hecho
 
-Todo lo siguiente es **definitivo**. Etiqueta (section-label): "Quién soy". Título: "Trato directo." Cargo: "Mario — Fundador & Ingeniero de ciberseguridad". Párrafo único: *"Soy quien vigila tu red y te avisa si algo no va bien. Trabajo en remoto con empresas de toda España."* **Sin píldoras** (se eliminaron "Sin comerciales" y "Hablas siempre conmigo", y su CSS `.pills` / `.pill` / `.pill-dot`, que no se usaba en ninguna otra sección). LinkedIn al final, con `rel="noopener noreferrer"`.
+Todo lo siguiente es **definitivo**. Etiqueta (section-label): "Quién soy". Título (`h2`): "Soy Mario." Cargo: "Fundador y analista de ciberseguridad" (sin "Mario —": el nombre ya sale en el título). Texto en **dos párrafos** (ronda 18c; la última frase es otra idea y sola pesa más): *"Llevo casi 7 años vigilando redes de empresas grandes. Ahora hago lo mismo para asesorías y gestorías."* y, debajo, *"Si me escribes, te contesto yo."* (ya no va "Trabajo en remoto con empresas de toda España.") **Foto:** a la izquierda, en un círculo de 150 px (`.mario-avatar`, borde teal tenue), va una foto real: `<img src="/mario-bastion.webp">` (`public/mario-bastion.webp`), `alt` "Mario, analista de ciberseguridad en Bastión", `loading="lazy"`, `object-fit: cover`, ampliada un 20 % (`transform: scale(1.2)`) y encuadrada con `object-position: center 20%`; esos ajustes están en línea en el `<img>`. Ya no hay inicial en el círculo. **Sin píldoras** (se eliminaron "Sin comerciales" y "Hablas siempre conmigo", y su CSS `.pills` / `.pill` / `.pill-dot`, que no se usaba en ninguna otra sección). **Botones (ronda 18d, `.mario-btns`):** dos en una fila (hueco de 1 rem, `flex-wrap`; en ≤960 px centrados y, si no caben, uno debajo del otro): primero el principal, "Pide tu revisión externa" (`.btn .btn-primary`, → cal.com/revision-externa, `target="_blank"`, `rel="noopener noreferrer"`), y al lado, como secundario, LinkedIn ("Mi perfil en LinkedIn", outline con su estilo actual sobre el fondo navy, `rel="noopener noreferrer"`). Motivo: es el momento de más confianza de la página y LinkedIn no debe ser la salida principal. **Motivos (ronda 18e):** "Tu servidor lo vigilo yo" respondía al titular antiguo del hero y en letra grande sonaba enfático; el párrafo nombra el nicho y quita la frase literaria. **Motivos (ronda 18):** "Mario" salía dos veces seguidas (título y cargo); "que no tienen a nadie" sonaba a lástima; el botón ("Ver perfil profesional en LinkedIn") era largo.
 
 Los "7 años de experiencia en grandes empresas" ya no aparecen en esta sección; el dato sigue decidido en la sección 8 por si se reutiliza en otro sitio.
 
@@ -191,37 +196,36 @@ Con `<details>` y `<summary>`, sin JavaScript. Las preguntas van con las palabra
 
 **Todos los `<details>` llevan `name="faq"`: solo puede haber una pregunta abierta a la vez** (acordeón nativo de HTML, sin JavaScript). Los 3 comentarios TODO de preguntas pendientes llevan un recordatorio de que, al publicarlas, su `<details>` debe ser `class="faq-item" name="faq"`.
 
-Solo 7 preguntas visibles (reorganizado; antes había 12 publicadas):
+Solo 6 preguntas visibles (ronda 17b; antes había 12). **Ronda 20 (prueba del café):** "es a propósito" y "plazos acordados" sonaban a empresa; "se cuela" se repetía (ahora "que no entre nadie"); el gerente dice "ordenadores", no "equipos"; "Trabajas con normalidad." a secas contrasta más con el lunes de la otra columna. **Orden: como las va pensando el gerente**: si lo necesita, cuánto cuesta, si puede fiarse, si le compensa y cómo salir.
 
-1. **¿Cuánto cuesta?** El Chequeo de 14 días cuesta 390 € + IVA. La vigilancia mensual, 190 €/mes + IVA, con hasta 20 equipos, servidores incluidos. Sin coste de licencias. Y si contratas la vigilancia en los 30 días siguientes al chequeo, el chequeo te sale gratis.
-2. **¿Puedo contratar directamente el servicio mensual?** Sí, pero siempre empezamos por el chequeo: son los primeros 14 días del servicio. Si continúas, te lo descuento entero de las tres primeras cuotas, así que te cuesta lo mismo. La diferencia es que, si no te convence, te quedas con tu informe y no pagas nada más.
-3. **¿Esto no lo hace ya mi antivirus o mi informático?** El antivirus intenta impedir que entre algo conocido; yo vigilo lo que pasa dentro por si algo se cuela, y aviso. Tu informático sigue siendo tu informático: le doy visibilidad que hoy no tiene.
+1. **¿Esto no lo hace ya mi informático?** No. Él se encarga de que todo funcione, y yo vigilo que no entre nadie, también cuando él no está. Si veo algo, se lo digo para que actúe. *(Regla 10: nada ataca al informático.)*
    - *[Comentada con TODO tras esta pregunta: "¿Y si no tengo informático?", pendiente de que Mario tenga su lista de profesionales de confianza.]*
-4. **¿Eres tú solo? ¿Qué pasa si no estás?** Sí, y es a propósito: trabajo con un número limitado de empresas para poder atenderlas yo mismo. La sonda vigila sola las 24 horas y te aviso en los plazos acordados. *(Frase del respaldo comentada con TODO hasta que yo confirme las alertas al informático.)*
-5. **¿Tocas mis sistemas o arreglas tú lo que encuentras?** No. Te digo qué hay que arreglar, en qué orden y por qué, se lo explico a tu informático para que lo haga él y después compruebo que ha quedado bien. Si detecto algo un sábado de madrugada, os aviso a ti y a tu informático, y la decisión es vuestra.
-   - *[Comentadas con TODO tras esta pregunta: "¿Y si detectas un ataque en marcha?" (pendiente del especialista en respuesta a incidentes) y "¿Ves mis datos, mis correos, mis nóminas?" (pendiente del contrato RGPD y de confirmar dónde está el servidor).]*
-6. **¿Y si nunca pasa nada? ¿Pago por nada?** Cada mes recibes un informe con lo que se ha intentado, lo que se ha revisado y lo que conviene corregir. Que no pase nada también es el resultado.
-7. **¿Tengo permanencia? ¿Qué pasa si lo dejo?** No hay permanencia: pagas mes a mes. Te entrego todos tus informes y, si los quieres, tus alertas en un formato abierto. Después borro tus datos y te envío un certificado de borrado.
+2. **¿Esto no lo hace ya mi antivirus?** El antivirus es la cerradura: intenta que no entre nada. Yo soy la alarma: si alguien se cuela igualmente, te aviso. *(Ronda 18b, motivo: usa la misma imagen que el titular del hero, cerradura y alarma.)*
+3. **¿Cuánto cuesta?** Lo que pagas en un paso te lo descuento del siguiente. La revisión externa cuesta 49 € + IVA, pago único. El análisis completo, 390 € + IVA, también pago único, y si antes has hecho la revisión, te descuento los 49 €. La vigilancia continua, 190 €/mes + IVA, hasta 20 ordenadores con los servidores incluidos, y siempre empieza por el análisis: si la contratas en los 30 días siguientes, el análisis te sale gratis. Sin coste de licencias.
+4. **¿Eres tú solo? ¿Qué pasa si no estás?** Sí. Por eso trabajo con pocas empresas: para poder atenderlas yo. La vigilancia funciona sola día y noche, y los plazos de aviso van por escrito en tu contrato. *(Frase del respaldo comentada con TODO hasta que yo confirme las alertas al informático.)*
+   - *[Comentada con TODO tras esta pregunta: "¿Y si detectas un ataque en marcha?" (pendiente del especialista en respuesta a incidentes).]*
+5. **¿Y si nunca pasa nada? ¿Pago por nada?** Como con la alarma de la oficina: no la pagas para que suene, sino para enterarte si alguien entra. Y cada mes sabes cómo de expuesta está tu empresa.
+6. **¿Tengo permanencia? ¿Qué pasa si lo dejo?** No hay permanencia: pagas mes a mes. Te entrego todos tus informes, después borro tus datos y te envío un certificado de borrado.
+   - *[Comentada con TODO tras esta pregunta: "¿Ves los datos de mis clientes o mis correos?" (pendiente del contrato RGPD y de confirmar dónde está el servidor).]*
 
 **Eliminadas** (ya no se publican, ni sueltas ni fusionadas salvo donde se indica): "¿Qué recibo exactamente con el chequeo?", "¿Tengo que parar la empresa para instalarlo?", "Si usas herramientas de código abierto, ¿qué te estoy pagando?". Las preguntas "¿me apagas el servidor?" y "¿Arreglas tú lo que encuentras?" se fusionaron en la 5; "¿Tengo que firmar permanencia?" y "¿Qué pasa con mis datos si lo dejo?" se fusionaron en la 7.
 
 ### 6.6 CTA final (`#contacto`) y botón flotante
 
-- Título: "Empieza por ver qué está pasando en tu red".
-- Texto: *"Pide tu Chequeo de 14 días. Si después contratas la vigilancia, te sale gratis."*
-- Botón principal: "Pide tu Chequeo de 14 días" → **https://cal.com/mariobastion/30min**, con `target="_blank"` y `rel="noopener noreferrer"`. Ya no es mailto. El mismo enlace y texto se usan en el botón del hero y en el botón "Pide tu chequeo" del nav.
-- Botón secundario: "Prefiero una llamada de 10 minutos" → **https://cal.com/mariobastion/10min**, con `target="_blank"` y `rel="noopener noreferrer"`.
-- Línea pequeña bajo los botones: *"¿Prefieres escribir? info@bastiondefensa.com"*, con el correo como mailto (asunto "Solicitud de Chequeo de 14 días"), texto pequeño y discreto. No se añade en el hero.
-- Botón flotante: mismo enlace que el botón principal (**https://cal.com/mariobastion/30min**, `target="_blank"`, `rel="noopener noreferrer"`), `aria-label` "Pide tu Chequeo de 14 días", icono de calendario (antes era un sobre).
-- Botón secundario del hero ("Resuelve tus dudas en una llamada de 10 minutos") → **https://cal.com/mariobastion/10min**, con `target="_blank"` y `rel="noopener noreferrer"`.
+- Etiqueta (`.section-label`): *"El primer paso"*. Título (`h2`): *"¿Qué puertas tienes abiertas en internet?"*. **Sin párrafo de apoyo** (ronda 19): el `h2` va directo a los botones (`.cta-box h2 { margin-bottom: 2rem }`). Motivo: al final de la página el gerente ya lo ha leído todo y necesita el botón; el precio va en la página de reserva de Cal (ver pendiente en la sección 8).
+- Botón principal: "Pide tu revisión externa" → **https://cal.com/mariobastion/revision-externa**, con `target="_blank"` y `rel="noopener noreferrer"`. Mismo enlace en el botón del hero ("Pide tu revisión externa"), en el del nav ("Pide tu revisión") y en el flotante.
+- **Un único botón** (ronda 19b): no hay botón secundario ni de llamada de 10 minutos. Motivo: la revisión externa es lo que contesta el título y un solo botón decide mejor que dos.
+- Línea pequeña bajo los botones: *"¿Prefieres escribir? info@bastiondefensa.com"*, con el correo como mailto (asunto "Consulta desde la web"), texto pequeño y discreto. No se añade en el hero.
+- Botón flotante: enlace de la revisión (**https://cal.com/mariobastion/revision-externa**, `target="_blank"`, `rel="noopener noreferrer"`), `aria-label` "Pide tu revisión externa", icono de calendario.
+- Hero: un solo botón ("Pide tu revisión externa"), con la nota "Te enseño qué puertas tienes abiertas en internet." debajo. Insignia: "Para asesorías y gestorías". Titular: `h1` con dos `span.h1-line` (`display:block`): "Tu oficina tiene alarma." (teal) y "¿Y tu servidor?" (`--text-dark`), con espacios de no separación en "tiene alarma." y "tu servidor?". Subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre."
 
 ### 6.7 Metadatos — hecho
 
 Title, description, og, twitter y JSON-LD reescritos en la ronda 1. Si añades el precio o el calendario en algún metadato, respeta la regla 13.
 
-- `serviceType` del JSON-LD: `["Vigilancia de Ciberseguridad para PYMEs", "Chequeo de Seguridad Informática"]` (quitados "Auditoría de Seguridad" y "Respuesta ante Incidentes" — regla 12).
-- `keywords`: quitados "respuesta incidentes ciberseguridad" y "auditoría seguridad informática" (regla 12) y "ciberseguridad Albacete" (regla 16).
-- `title`: *"Bastión Defensa | Vigilancia de ciberseguridad para PYMEs en España"*. `description` (y por tanto Open Graph y Twitter, que la reutilizan): *"Vigilo tu servidor y tus equipos, también los fines de semana. Chequeo de 14 días por 390 € + IVA. Trato directo con el ingeniero, sin comerciales."* Si cambia el precio del chequeo, cámbialo también aquí.
+- `serviceType` del JSON-LD: `["Ciberseguridad para Asesorías y Gestorías", "Vigilancia de Ciberseguridad para PYMEs", "Análisis Completo de Seguridad Informática", "Revisión Externa de Seguridad"]` (quitados "Auditoría de Seguridad" y "Respuesta ante Incidentes" — regla 12). La `description` del JSON-LD dice "Vigilancia de ciberseguridad para asesorías, gestorías y PYMEs, incluidos fines de semana y festivos. Análisis completo, vigilancia continua y trato directo, sin comerciales. En toda España."
+- `keywords`: quitados "respuesta incidentes ciberseguridad" y "auditoría seguridad informática" (regla 12) y "ciberseguridad Albacete" (regla 16). Desde la ronda 12, contenido completo (ronda 14 añade "ciberseguridad para asesorías" al principio): `ciberseguridad para asesorías, ciberseguridad para gestorías, ciberseguridad para despachos, seguridad informática asesorías, seguridad informática España, vigilancia ciberseguridad PYME, análisis de seguridad informática, continuidad operativa, Wazuh, bastión defensa`.
+- `title`: *"Bastión Defensa | Ciberseguridad para asesorías y gestorías"*. `description` (y por tanto Open Graph y Twitter, que la reutilizan): *"Vigilo el servidor y los ordenadores de tu asesoría, también los fines de semana. Empieza por una revisión externa de 49 € + IVA. Trato directo, sin comerciales."* Si cambia el precio de la revisión, cámbialo también aquí. Sin Albacete (regla 16). El pie (`.local-section`) dice: "Vigilo servidores y ordenadores de asesorías, gestorías y PYMEs en Albacete, Castilla-La Mancha y toda España. Análisis completo, vigilancia continua y trato directo, sin comerciales."
 - JSON-LD: `description` termina en "En toda España."; `areaServed` solo `España`; sin campos de precio (`offers`/`price`), no se añaden. Se mantiene `address.addressLocality: Albacete` porque es la dirección postal de la empresa, igual que en el aviso legal.
 
 ### 6.8 Tarjeta del hero — hecho
@@ -229,18 +233,18 @@ Title, description, og, twitter y JSON-LD reescritos en la ronda 1. Si añades e
 Columna derecha de `.hero-inner`: un **ejemplo de aviso con aspecto de correo** (`.aviso-wrap` > `.aviso-caption` + `article.aviso-card`). Sustituye a la vista previa del informe del chequeo, que se eliminó (HTML y CSS `.trust-card` / `.report-*`).
 
 Textos exactos (no cambiar sin avisarme):
-- Etiqueta (`.aviso-caption`): **"Ejemplo de aviso"**. `aria-label` de la tarjeta: "Ejemplo de aviso de una alerta crítica".
-- Remitente: avatar "M"; **"Mario de Bastión"**; **"Para ti y tu informático"**; hora **"Sáb 08:40"**.
-- Insignia: **"Alerta crítica"** (con punto pulsante; sin animación si `prefers-reduced-motion`).
+- Etiqueta (`.aviso-caption`): **"Ejemplo: así te aviso un sábado"**. `aria-label` de la tarjeta: "Ejemplo de aviso: alguien ha entrado en tu servidor".
+- Remitente: avatar `.aviso-avatar`, un círculo teal de 40 px con la letra **"M"** blanca en negrita (`aria-hidden`); **en el código sigue siendo la "M", no hay foto en la tarjeta del hero** (la foto de Mario solo está en `#mario`); **"Mario de Bastión"**; **"Para ti y tu informático"**; hora **"Sáb 08:40"**.
+- **Sin insignia** "Alerta crítica" ni punto pulsante (quitados en la ronda 12b, con su CSS).
 - Titular (un `<p>`, no un encabezado): **"Anoche, a las 21:47, alguien entró en tu servidor"** (la hora en `<time>`).
 - Cuerpo: **"Qué tiene que hacer tu informático:"** y lista numerada: **1. Cerrar ese acceso remoto. 2. Cambiar la contraseña de la cuenta que usaron.**
 
 Reglas:
-- Es un **ejemplo declarado**: la etiqueta "Ejemplo de aviso" va **siempre visible** (regla 6, cero datos inventados presentados como reales).
+- Es un **ejemplo declarado**: la etiqueta "Ejemplo: así te aviso un sábado" va **siempre visible** (regla 6, cero datos inventados presentados como reales).
 - **Sin más texto, sin iconos y sin cajas**: tiene que parecer un correo, no una app.
 - El titular es un `<p>`: sigue habiendo **un solo `h1`** y la estructura de encabezados no cambia.
 - **Las horas deben cuadrar** con la columna "Con Bastión" de `#historia`: entrada el viernes a las 21:47 y aviso el sábado a las 08:40 (la historia dice "antes de las 10:00"). Si cambias la hora de entrada o la del aviso, revisa los dos sitios a la vez. Son las únicas referencias horarias permitidas en la web (regla 17). Las acciones (cerrar el acceso, cambiar la contraseña) las hace el informático, nunca yo (regla 12).
-- Tokens añadidos al `:root` para esta tarjeta: `--coral-light`, `--coral-glow`, `--coral-line`, `--line-dark`, `--shadow-xl`. Reutiliza `--navy-light`, `--sky` y `--text-light`, que ya existían.
+- Tokens añadidos al `:root` para esta tarjeta: `--coral-light`, `--coral-glow`, `--line-dark`, `--shadow-xl`. Reutiliza `--navy-light`, `--sky` y `--text-light`, que ya existían.
 - Responsive: ≤960px la tarjeta pasa debajo de los botones (`.aviso-wrap { max-width: 420px }`); ≤640px, `.aviso-card` con menos relleno y `.aviso-title` a 1.3rem. Misma animación de entrada que tenía la tarjeta anterior (`fadeUp`, en `.aviso-wrap`).
 
 ---
@@ -249,18 +253,21 @@ Reglas:
 
 - Proyecto Astro. La landing es **un único archivo `.astro`** con todos los estilos en el `<style>` del `<head>` y las variables en `:root`.
 - Añade el CSS nuevo en ese mismo `<style>`, con un comentario de cabecera por sección (`/* VIGILANCIA */`), siguiendo el estilo existente. **No crees componentes ni archivos nuevos** salvo que te lo pida.
-- **Reutiliza clases existentes:** `.container`, `.section-label`, `h2`, `.section-desc`, `.svc-grid`, `.svc-card`, `.svc-num`, `.svc-icon` (y sus variantes), `.svc-tag`, `.btn`, `.btn-primary`, `.btn-outline`, `.fade-in`.
+- **Reutiliza clases existentes:** `.container`, `.section-label`, `h2`, `.section-desc`, `.btn`, `.btn-primary`, `.btn-outline`, `.fade-in`. (Las clases `.svc-*`, `.price-*` e `.incluye-*` se eliminaron en la ronda 11 al desaparecer las tres secciones de la oferta.)
 - **Nada de colores escritos a mano:** usa los tokens (`--navy`, `--teal`, `--amber`, `--coral`, `--text`, `--border`...) y, si hace falta uno nuevo, añádelo al `:root`.
-- Tipografía: Plus Jakarta Sans para el texto, IBM Plex Mono para etiquetas, horas, precios y números de paso.
+- Tipografía: Plus Jakarta Sans para el texto, **incluidos los precios de la escalera** (cifra en 700, forma de pago en 400); IBM Plex Mono para etiquetas, horas y números de paso.
 - **Fuentes servidas desde `/public/fonts` (woff2), nunca desde Google Fonts, por el RGPD. Los archivos de fuente deben estar en git.** Son 3 archivos: `PlusJakartaSans-Variable.woff2` (variable, `wght` 200–800, declarada como `font-weight: 400 800`), `IBMPlexMono-Regular.woff2` (400) e `IBMPlexMono-Medium.woff2` (500). Rutas absolutas desde la raíz (`/fonts/...`), `font-display: swap`, mismo nombre de familia en `@font-face` que en `--font` / `--mono`, y el mismo bloque `@font-face` en `index.astro` y `legal.astro`. Si añades un peso o una fuente nueva, añade el `.woff2` a `public/fonts/` **en el mismo commit** que el `@font-face`.
   - **Lección (28/09 → 08/10):** el commit del 28/09 subió el `@font-face` pero **no** los `.woff2`, así que producción pedía `/fonts/...`, recibía 404 y mostraba la fuente del sistema. Los archivos se subieron el 08/10 (`fa0d230`) y desde entonces producción sirve las fuentes bien (comprobado: 200, `font/woff2`, y tipografía idéntica a local píxel a píxel). Si alguien sigue viendo la fuente de reserva tras un despliegue, suele ser caché del navegador o de Cloudflare: recarga forzada (Ctrl+Shift+R) o purgar caché en Cloudflare.
+- **Titular del hero: una frase repartida en dos líneas fijas ("Tu oficina tiene alarma." / "¿Y tu servidor?"), con `text-wrap: balance`; nunca una palabra sola en una línea.** Tamaño único en todas las anchuras: `clamp(2.2rem, 5vw, 3.4rem)` (ronda 13c; sin media queries propias, ni en móvil ni en móviles bajos). Motivo: el recorte anterior (4vw en escritorio y 1.85rem en móvil) existía porque "Los ciberataques, no." / "Si se cuelan en tu servidor," no cabían; la 2ª línea actual es corta. Medido con Plus Jakarta Sans 800: "¿Y tu servidor?" mide ~258 px en móvil (35,2 px) y cabe desde 320 px (282 disponibles); a 961 px (48 px de letra) mide ~353 de 433 junto a la tarjeta de 400 px. "Tu oficina tiene alarma." (~398 px en móvil, ronda 13d) se reparte en "Tu oficina / tiene alarma." (espacio duro en "tiene alarma.", 166 y 226 px) en móvil y en 961–1366 px; a 768 px (~434 de 704) cabe en una línea. Si cambias el texto o el tamaño, vuelve a medir.
 - **Iconos:** SVG en línea, estilo Lucide (viewBox 24×24, stroke 2, `currentColor`). Sin emojis.
-- **Iconos de tarjetas: siempre en teal (`--teal-bg` / `--teal`); ámbar y coral se reservan para riesgos y alertas.** `.svc-icon.shield` (fondo `var(--teal-bg)`, trazo `var(--teal)`) es **la única variante** y la usan las 6 tarjetas de `#chequeo` y `#vigilancia`. Las variantes `.llave`, `.lock`, `.eye` (grises) y `.chart` (ámbar) se eliminaron. Los tokens `--amber`, `--amber-bg` y `--coral` siguen en `:root` para riesgos y alertas; no los uses en iconos de tarjeta.
-- **Animaciones:** clase `fade-in` en lo que deba aparecer al hacer scroll.
+- **Iconos de tarjetas:** ya no hay tarjetas con icono (`.svc-card`, `.svc-icon` se eliminaron en la ronda 11). Si vuelven, siempre en teal (`--teal-bg` / `--teal`): ámbar y coral se reservan para riesgos y alertas (`--amber`, `--amber-bg`, `--coral` siguen en `:root`).
+- **Animaciones:** clase `fade-in` en lo que deba aparecer al hacer scroll. **Excepción: la escalera de `#como-trabajo` no lleva `fade-in`**: tiene su propia animación (`.escalera.anim` / `.en-vista`, activadas por JS una sola vez y solo si al cargar no está a la vista y no se ha pedido "reducir movimiento").
+- **Tokens nuevos en `:root` (ronda 11):** `--teal-dark: #0f766e`, `--radar-barrido: rgba(20,184,166,.38)`, `--radar-anillo: rgba(20,184,166,.16)`.
+- **JavaScript de las pestañas imprescindible:** `#como-trabajo` necesita el `<script>` de `index.astro` (pestañas, flechas, teclado: flechas, Inicio y Fin; enlaces directos y animación). **Sin JS se ven los tres paneles** (y las flechas no se muestran).
 - **Responsive:** breakpoints a 960px y 640px. Toda rejilla nueva pasa a una columna. Revisa a 375px de ancho que no haya scroll horizontal.
 - **Altura de la barra en `--nav-h`.** `--nav-h` es la **altura real de la barra fija, borde de 1px incluido**: 87px en escritorio y 85px en el breakpoint de 768px (medido con `getBoundingClientRect`; `.nav-inner` mide `--nav-h − 1px`). Es la única fuente de esa altura: la usan `.nav-inner`, el menú desplegable móvil y el hero. Si cambias la barra, cámbiala solo en `--nav-h` y vuelve a medirla.
 - **`scroll-padding-top: calc(var(--nav-h) - 8px)`: mejor tapar unos píxeles que dejar asomar la sección anterior.** Va en `html` y es lo que posiciona los saltos del menú; la sección queda 8px por debajo del borde superior de la barra, así que la barra tapa un poco del relleno de arriba de la sección, pero no asoma nada de la anterior y se ven enteros la etiqueta y el título. Ninguna `section` lleva `scroll-margin-top` propio (no deben sumarse). El menú móvil ya se cierra al pulsar un enlace (JS existente).
-- **En móvil, la primera pantalla muestra solo el hero; la tarjeta de aviso aparece al deslizar.** En ≤640px la columna de texto del hero (`.hero-text`) ocupa `100svh − --nav-h − 1rem` (con `100vh` como alternativa), centrada en vertical, y `.hero` empieza a `--nav-h + 1rem`. En escritorio no cambia nada. En móviles bajos (`max-width:640px` y `max-height:620px`, p. ej. 375×553) un bloque extra aprieta el espaciado del hero (insignia, h1 a 2rem, subtítulo, nota) para que los dos botones quepan enteros; si tocas el texto del hero, vuelve a comprobar a 375×553, 390×664 y 412×790 que no asoma nada de la tarjeta de aviso y que los dos botones se ven enteros.
+- **En móvil, la primera pantalla muestra solo el hero; la tarjeta de aviso aparece al deslizar.** En ≤640px la columna de texto del hero (`.hero-text`) ocupa `100svh − --nav-h − 1rem` (con `100vh` como alternativa), centrada en vertical, y `.hero` empieza a `--nav-h + 1rem`. En escritorio no cambia nada. En móviles bajos (`max-width:640px` y `max-height:620px`, p. ej. 375×553) un bloque extra aprieta el espaciado del hero (insignia, margen del h1, subtítulo, nota) para que el botón y la nota quepan enteros; si tocas el texto del hero, vuelve a comprobar a 375×553, 390×664 y 412×790 que no asoma nada de la tarjeta de aviso y que los dos botones se ven enteros.
 - Sin dependencias nuevas y sin frameworks. JavaScript solo si es imprescindible.
 - **Accesibilidad:** un solo `h1`; un `h2` por sección y `h3` dentro; `alt` en imágenes; `rel="noopener noreferrer"` en enlaces externos.
 
@@ -268,34 +275,39 @@ Reglas:
 
 ## 8. Decisiones pendientes (pregúntame antes de publicar lo que dependa de ellas)
 
-- [ ] Especialista en respuesta a incidentes al que derivar cuando detecto un ataque en marcha. (Desbloquea la pregunta 6.)
-- [ ] Lista de informáticos de confianza para clientes que no tienen uno. (Desbloquea la pregunta 8.)
-- [ ] Contrato de encargado del tratamiento (RGPD) y confirmación de que el servidor de Hetzner está en la UE. (Desbloquea la pregunta 9.)
-- [ ] Alertas críticas enviadas automáticamente también al informático del cliente (plan de respaldo). Hasta que esté montado, no se promete en la web. (Desbloquea las frases de respaldo de 6.3 y de la pregunta 2.)
-- [ ] Qué se ofrece con más de 20 equipos: la web ya no dice nada al respecto. Decidir qué se responde en llamada.
+- [ ] Especialista en respuesta a incidentes al que derivar cuando detecto un ataque en marcha. (Desbloquea la pregunta comentada "¿Y si detectas un ataque en marcha?", tras la pregunta 4 de 6.5.)
+- [ ] Lista de informáticos de confianza para clientes que no tienen uno. (Desbloquea la pregunta comentada "¿Y si no tengo informático?", tras la pregunta 1 de 6.5.)
+- [ ] Contrato de encargado del tratamiento (RGPD) y confirmación de que el servidor de Hetzner está en la UE. (Desbloquea la pregunta comentada "¿Ves los datos de mis clientes o mis correos?", tras la pregunta 6 de 6.5.)
+- [ ] Alertas críticas enviadas automáticamente también al informático del cliente (plan de respaldo). Hasta que esté montado, no se promete en la web. (Desbloquea la frase de respaldo de la pregunta 4 de 6.5, "¿Eres tú solo?".)
+- [ ] Qué se ofrece con más de 20 ordenadores: la web ya no dice nada al respecto. Decidir qué se responde en llamada.
 - [ ] Revisar la imagen `og-bastion.png` (la que se ve al compartir la web): que no tenga mensajes antiguos (SecOps, auditoría, respuesta a incidentes).
+- [ ] **Revisar cada año las tres cifras de `#datos`** cuando salgan los informes nuevos de INCIBE, Verizon y Sophos.
+- [x] **En Cal:** evento del análisis renombrado y con dirección nueva (`/analisis-completo`, ronda 21).
+- [ ] **En Cal (lo hace Mario):** poner en el evento de la revisión externa que el informe llega en 2 días y poner "49 € + IVA" en la descripción de ese evento.
 
 ### Decidido
 
 - Datos reales para "Quién soy": casi 7 años en ciberseguridad en grandes empresas. No se nombran las empresas ni se publican certificaciones.
-- Hero genérico, sin nicho de sector (el nicho va en las llamadas).
-- Producto de entrada: "Chequeo de 14 días", **390 € + IVA**, **gratis si contrata la vigilancia en los 30 días siguientes**. Contenido completo en la sección 2.
+- La web se orienta al gerente de asesorías y gestorías (rondas 12 y 14); `#datos` con tres cifras y su fuente. Titular del hero (ronda 13): "Tu oficina tiene alarma. / ¿Y tu servidor?"; subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre." `#como-trabajo` se titula "Empieza por 49 € y sube cuando quieras."; `#por-que` es "Ya tienes informático. Yo trabajo con él." sin tabla; `#mario`, "Soy Mario." con el párrafo de los 7 años (empresas grandes → asesorías y gestorías).
+- Escalera de tres pasos con nombres nuevos (ronda 11): "Revisión externa" (**49 € + IVA**, pago único, sin instalar nada (en la web: "No toco nada tuyo: lo reviso todo desde fuera"), informe en 2 días y explicación en 15 minutos; reserva sin pago, datos en una primera llamada), "Análisis completo" (**390 € + IVA**, pago único; **incluye la revisión externa**, que se descuenta si antes se hizo) y "Vigilancia continua" (**190 €/mes + IVA**). Única garantía de la web: la del análisis completo (devolución si no encuentro nada que mejorar). En la escalera el IVA se dice una vez ("Precios sin IVA.").
+- Análisis completo: **gratis si contrata la vigilancia en los 30 días siguientes**. Contenido completo en la sección 2.
 - La sonda la instala el informático del cliente guiado por mí (si no hay informático, yo con autorización por escrito).
-- El chequeo sale gratis si contrata la vigilancia en los 30 días siguientes al informe (se descuenta entero, repartido en las tres primeras cuotas).
-- La vigilancia siempre empieza por el chequeo; no hay alta directa sin chequeo.
-- Vigilancia: **190 €/mes + IVA**, **hasta 20 equipos, servidores incluidos**, sin "desde". La web ya no dice nada de qué pasa con más de 20 equipos.
-- Todos los precios se publican sin IVA, siempre con "+ IVA" visible. En `#chequeo` y `#vigilancia`, mismo orden: título → frase corta → bloque `.price-block` unificado → tarjetas → resto. Los precios de lanzamiento o descuentos puntuales pactados en llamadas no se publican.
+- El análisis completo sale gratis si contrata la vigilancia en los 30 días siguientes al informe (se descuenta entero, repartido en las tres primeras cuotas).
+- La vigilancia siempre empieza por el análisis completo; no hay alta directa sin análisis.
+- Vigilancia: **190 €/mes + IVA**, **hasta 20 ordenadores, servidores incluidos**, sin "desde". La web ya no dice nada de qué pasa con más de 20 ordenadores.
+- Todos los precios se publican sin IVA. En la escalera de `#como-trabajo` el IVA se dice una vez ("Precios sin IVA."); en el resto, con "+ IVA". Los precios de lanzamiento o descuentos puntuales pactados en llamadas no se publican.
 - **Sin permanencia** en la web. El preaviso para darse de baja va solo en el contrato y no se publica.
-- **Albacete solo aparece en el pie de página (`.local-section` y `<footer>`), en el aviso legal (`/legal`) y en la dirección postal del JSON-LD.** No va en la portada, ni en titulares, ni en `title`, `description`, Open Graph, Twitter ni `keywords`. En "Quién soy" va la frase "Trabajo en remoto con empresas de toda España."
+- **Albacete solo aparece en el pie de página (`.local-section` y `<footer>`), en el aviso legal (`/legal`) y en la dirección postal del JSON-LD.** No va en la portada, ni en titulares, ni en `title`, `description`, Open Graph, Twitter ni `keywords`.
 - Los plazos de aviso de alertas críticas no se publican en la web: van en el contrato y en la llamada.
 - Número limitado de clientes (el número no se publica).
 - Correo: contesto el mismo día laborable.
-- Calendario para la llamada de 10 minutos: https://cal.com/mariobastion/10min
-- Calendario para pedir el Chequeo de 14 días (botones principales, nav y botón flotante): https://cal.com/mariobastion/30min. El correo (info@bastiondefensa.com) queda como alternativa discreta en el CTA final, no en el hero.
+- La llamada de 10 minutos se retiró de la web (27/11/2026): no hay ningún enlace a cal.com/10min.
+- Calendarios: revisión externa https://cal.com/mariobastion/revision-externa (hero, nav, flotante, panel de la revisión, `#mario` y CTA final); análisis completo https://cal.com/mariobastion/analisis-completo (paneles del análisis y de la vigilancia; `#contacto` ya no lo lleva). El correo (info@bastiondefensa.com) queda como alternativa discreta en el CTA final, no en el hero.
+- **Probado y descartado (no volver a proponerlo):** las etiquetas "−49 € si sigues" y "gratis si sigues" entre escalones; "pago único" en negrita o en letra mono; "+ IVA" junto a cada precio de la escalera; "Sin instalar nada" bajo el precio de la revisión (ya está en su panel); el título "Tres pasos. En cada uno decides tú si sigues." y la frase "Cada paso se descuenta del siguiente." (repetían "paso" y "cada"); la pista "Pulsa cada escalón para ver qué incluye." (ahora lo dicen las flechas); en la lista de la revisión, "Un informe de una página en 2 días" (el plazo ya está en el escalón) y "Sin instalar nada" tal cual (ahora es "No toco nada de tu despacho: lo reviso todo desde fuera."); "Sin acceso a tus equipos ni a los datos de tus clientes" (nombrar los datos de sus clientes en el primer paso le hace preguntarse si en el análisis y en la vigilancia sí los veo, y esa respuesta todavía no está en la web); en la tarjeta del hero, la insignia "Alerta crítica" con punto pulsante (parecía una app y quitaba atención al botón); en `#historia`, "La sonda detecta el acceso extraño…", "No espera al lunes", "Sin tecnicismos" y usar "hacker" o "atacante" ("alguien" con "se cuela" es más cercano); el sábado "Se mueve con libertad por tu red durante el fin de semana" (pierde "tiene todo el fin de semana por delante", que es lo que inquieta, y se mezcla con el domingo); el viernes "Nadie lo ve: es fin de semana" (repetía "fin de semana" y el título de la sección); en la historia, una sección que explique qué es el ransomware (suena a manual; lo explica la historia); el lunes "…Ni acceder a nada." y "Y te piden dinero por devolvértelo." (reemplazados por "…devolverte tus archivos."); la versión intermedia "No puedes presentar los impuestos de tus clientes. Ni hacer sus nóminas. Y te piden dinero por devolverte tus archivos." (el rescate va primero y se quita "las nóminas"); el titular "Tu empresa cierra los viernes. Los ciberataques, no." y el subtítulo "Yo vigilo. Tu informático arregla. Tú duermes tranquilo." (sonaban a fórmula); el título "Tú decides hasta dónde subir."; la sección "No te vendo nada más" con la tabla "Proveedor grande / Bastión"; y la frase "como no vendo antivirus, ni equipos, ni horas de arreglos…" (defensiva y en lista de tres); los titulares "Vigilo tu servidor cuando no hay nadie." (ambiguo: ¿nadie dónde?), "Si se cuelan en tu servidor, te aviso al momento" ("al momento" lo contradice la tarjeta de aviso y promete un plazo que no se publica) cualquier titular que parta del fin de semana (el gerente no sabe que los ataques llegan entonces; eso se cuenta en `#historia`), "Si se cuelan en tu servidor, te aviso." (un condicional que el gerente descarta con "a mí no me va a pasar"), "¿Qué les dices a tus clientes si el lunes sus datos están secuestrados?" (demasiado dramático) y, en el subtítulo, "antes de que cifre los datos" (promete un resultado concreto y comprobable). Una etiqueta en el hero tipo "No sustituyo a tu informático" o "El aliado de tu informático" (lo cubren la tarjeta de aviso y `#por-que`). "Despacho" como palabra para todo el nicho (muchas asesorías no la usan), la nota del hero "Te enseño lo que cualquiera ve de tu despacho desde internet." (demasiado abstracta) y el título "¿Qué ve de tu despacho alguien que quiere entrar?". En `#datos`, las etiquetas "Los datos", "Por qué a ti" y "Por qué te interesa" (la primera describe el formato; las otras repiten el "por qué" del título) y "en un formato abierto" y "en un archivo que puedes abrir con Excel" en la web (jerga o demasiado técnico; los alertas en CSV van al contrato); "El susto queda documentado en tu informe." (el lunes sin susto contrasta más a secas); "es a propósito" y "plazos acordados" (sonaban a empresa); el título "Empieza por 49 € y sigue solo si te convence." ("solo si te convence" sonaba a inseguridad; "cuando quieras" da la misma libertad con seguridad, y "sube" es la escalera); la etiqueta "Empieza aquí" del primer escalón; el botón secundario "Pide tu análisis completo" en `#contacto` (un solo botón decide mejor que dos); la etiqueta "Contacto" en `#contacto` (describía el formato); el párrafo de `#contacto` ("La revisión externa te lo dice en una página, y te la explico en 15 minutos. Son 49 € + IVA, y no toco nada tuyo." y antes "…No toco nada tuyo: lo reviso todo desde fuera."); poner el precio en el botón (largo y sin sitio para "+ IVA"); en `#mario`, el título "Soy Mario. Tu servidor lo vigilo yo.", "Ahora ese alguien soy yo" (demasiado literario) y "donde siempre hay alguien mirando" (obligaba a una pirueta para enlazar las frases); en la respuesta del antivirus, "Yo vigilo en busca de lo desconocido" (eslogan vago); en `#mario`, "Ahora hago lo mismo para empresas pequeñas, que no tienen a nadie"; las preguntas "¿Puedo contratar directamente la vigilancia?" (ya lo dicen los paneles de la vigilancia y del análisis; lo que queda pasa a "¿Cuánto cuesta?") y "¿Tocas mis sistemas o arreglas tú lo que encuentras?" (ya lo dicen "No toco nada tuyo" en los paneles y la pregunta del informático); la respuesta anterior de "¿Y si nunca pasa nada?" ("Cada mes recibes un informe con lo que se ha intentado, lo que se ha revisado y lo que conviene corregir. Que no pase nada también es el resultado."); la sección "Tu informático" (contaba lo que la página ya demuestra), "se lo comunico" (suena a empresa) y quitar "también cuando él no está" de la respuesta de la FAQ del informático (es lo que explica por qué su informático no lo cubre); "Cómo trabajo" como etiqueta de la sección y en el menú; "Tu informático instala una sonda que solo observa, guiado por mí" (demasiadas justificaciones: suenan a defensa) y "sin frenar vuestro trabajo" como única mención del análisis (ocultaba la instalación); un botón de información junto a "Con garantía" (sería un botón dentro de otro y en el móvil no funciona); la frase "en una empresa pequeña casi nunca hay nadie vigilando" (suena a reproche y repite `#historia`). La frase final anterior de `#datos`, "Lo primero que mira un atacante es lo que se ve de ti desde internet. Eso es justo lo que te enseño en la revisión externa." (repetía la idea de las puertas por tercera vez y cambiaba "hacker" por "atacante").
 - Datos al darse de baja: informes + alertas en CSV en 30 días, borrado con certificado, desinstalación por su informático.
 - Orden de secciones y títulos de la sección 5.
 - La respuesta automática no se ofrece.
-- Cargo en "Quién soy": "Ingeniero de ciberseguridad".
+- Cargo en "Quién soy": "Fundador y analista de ciberseguridad" (así firmo los correos; nunca "ingeniero"). "Trato directo con el ingeniero" pasó a "trato directo, sin comerciales".
 - Nunca toco los sistemas del cliente, salvo instalar la sonda si no tiene informático. Ni correcciones ni respuesta a incidentes.
 
 ---
@@ -349,6 +361,216 @@ Tras cada paso: validado contra `http://127.0.0.1:4321` (el build formal sigue b
 2. ✅ FAQ 5: quitado "antes de las 10:00"; el resto de la respuesta no cambia.
 3. ✅ Metadatos y JSON-LD: revisados, no contenían plazos. `#historia` y la tarjeta "Ejemplo de aviso" del hero no se tocan (regla 17).
 4. Se mantiene "te aviso en los plazos acordados" (`.porque-objecion` y FAQ 4): no da ningún plazo concreto y remite al contrato.
+
+### Ronda 7 — hecha (27/11/2026): Revisión externa y garantía
+
+1. ✅ Nueva sección `#revision` (49 € + IVA, botón a cal.com/revision-externa) entre hero y `#chequeo`; `#chequeo` pasa a etiqueta "Desde dentro".
+2. ✅ Garantía del chequeo en su bloque de precio y en `#contacto`. En `#contacto` no existía la frase "te lo digo igual", así que se añadió la garantía al texto existente. No había ninguna otra promesa de devolución (las "garantías" de `/legal` son del RGPD).
+3. ✅ FAQ "¿Cuánto cuesta?" con el texto nuevo. Búsqueda de precios antiguos (900, 500 €, 390 €/mes, 290, desde 190, 2 servidores, 10 puestos, preaviso): sin restos. El JSON-LD no tiene ofertas con precio, no se añadió la revisión.
+
+### Ronda 8 — hecha (27/11/2026): la revisión externa como puerta de entrada
+
+1. ✅ Hero con un solo botón "Pide tu revisión externa"; nav "Pide tu revisión"; flotante con `aria-label` "Pide tu revisión externa". Los tres → revision-externa.
+2. ✅ `#chequeo`: botón "Pide tu Chequeo de 14 días" al final. `#contacto`: texto nuevo, principal = revisión, secundario = chequeo, mailto con asunto "Consulta desde la web".
+3. ✅ Enlaces a cal.com/10min eliminados: estaban en el hero (secundario) y en `#contacto`. Búsqueda en `src/` y `public/`: no queda ninguno.
+
+### Ronda 9 — hecha (27/11/2026): orden y menú
+
+1. ✅ Menú: "La revisión" → `#revision` como primer enlace. Estimado por cálculo (no hay navegador): a 961px el menú cabe con unos 40px de margen; no se ha podido medir en pantalla.
+2. ✅ Orden: hero → historia → revision → chequeo → vigilancia → por qué → mario → preguntas → contacto, con fondos alternos (revision blanco, chequeo `--sky-warm`).
+3. ✅ Hero: la nota pasa a "Sin instalar nada. Te la explico en 15 minutos.", debajo del botón, pequeña, sin borde lateral (`.hero-sub` con más margen inferior).
+4. ✅ FAQ "¿Cuánto cuesta?": empieza con "Cada paso se descuenta del siguiente."
+5. ✅ Corregidas en este archivo la cabecera, el punto 9 de la sección 4 y la garantía de 6.0a.
+
+### Ronda 9b — hecha (28/11/2026): titular y nota del hero
+
+1. ✅ Titular en dos líneas (una frase por línea), `text-wrap: balance` y espacios de no separación. Tamaños: 4vw en escritorio (≥961px) y 1.85rem en móvil (≤640px). Calculado con el ancho real de la tipografía, sin navegador.
+2. ✅ Nota bajo el botón: "En 15 minutos te explico lo que cualquiera ve de tu empresa desde internet." (`#revision` y `#contacto` conservan su "Sin instalar nada"). *(28/11/2026: la nota pasó a "Te enseño lo que cualquiera ve de tu empresa desde internet.")*
+
+### Ronda 10 — hecha (27/11/2026): `#por-que` y fotos
+
+1. ✅ `#por-que`: eliminado el bloque "¿Y si solo eres tú?" y su CSS (`.porque-objecion`, su regla móvil y el margen inferior de la tabla, que ya no hace falta). La FAQ 4 queda igual.
+2. ✅ 6.4 y 6.8 describen el código real: foto en `#mario`; en la tarjeta del hero sigue la "M".
+
+### Ronda 11 — hecha (28/11/2026): sección "Cómo trabajo", nombres nuevos y menú (prompt `prompt_ronda10_como_trabajo.md`)
+
+1. ✅ Nueva `#como-trabajo` (escalera de tres pestañas con panel, flechas, teclado, enlaces directos y animación de entrada) justo después de `#historia`. Eliminadas `#revision`, `#chequeo` y `#vigilancia` y todo su CSS (`.price-*`, `.incluye-*`, `.chequeo-cta`, `.svc-*`, `.revision`, `.vigilancia`).
+2. ✅ Menú: "Cómo trabajo" · "Quién soy" · "Preguntas" · botón "Pide tu revisión" (igual en móvil).
+3. ✅ Nombres nuevos: FAQ 1 y 2, botón secundario de `#contacto`, `description`, `keywords`, JSON-LD, pie (`.local-section`) y `/legal` (apartado 2: "prepararte el análisis completo o la vigilancia continua").
+4. ✅ Hero: ya estaba hecho (titular en dos líneas y nota nueva), no se tocó.
+5. Nota: esta ronda se llamaba "Ronda 10" en su prompt, pero esa numeración ya estaba usada (`#por-que` y fotos); se registra como Ronda 11.
+
+### Ronda 12 — hecha (28/11/2026): la web habla al gerente de despachos y gestorías (prompt `prompt_ronda12_despachos.md`)
+
+Solo textos; sin cambios de diseño, CSS, JS, enlaces, precios ni orden.
+
+1. ✅ Metadatos: `title`, `description`, `keywords`, JSON-LD `description` y `serviceType` (sección 6.7).
+2. ✅ Hero: insignia "Para despachos y gestorías" y nota "…de tu despacho desde internet." (titular, subtítulo y tarjeta sin tocar).
+3. ✅ `#historia`: descripción "…en tu despacho…", Lunes 8:00 de ambas columnas (las horas no cambian).
+4. ✅ `#como-trabajo`: listas de los paneles de la revisión (4 puntos) y del análisis (5), y cuarto punto de la vigilancia.
+5. ✅ `#contacto`: `h2` y párrafo nuevos. Pie: "despachos, gestorías y PYMEs". TODO de la pregunta de datos: "¿Ves los datos de mis clientes o mis correos?" (sigue sin publicar).
+6. ✅ Reglas 18 (la regla del gerente) y 19 ("despacho" en vez de "empresa"). Comprobado: "empresa" solo queda en el titular, `#mario` y la FAQ 4.
+
+### Ronda 12b — hecha (28/11/2026): tarjeta "Ejemplo de aviso" del hero
+
+1. ✅ Etiqueta "Ejemplo: así te aviso un sábado" (siempre visible) y `aria-label` "Ejemplo de aviso: alguien ha entrado en tu servidor".
+2. ✅ Quitada la insignia "Alerta crítica" con su punto pulsante y todo su CSS (`.aviso-badge`, `.aviso-dot`, `@keyframes avisoPulse` y su regla de `prefers-reduced-motion`) y el token `--coral-line`, que ya no se usaba.
+3. El resto de la tarjeta (remitente, "Para ti y tu informático", "Sáb 08:40", titular y pasos) no cambia.
+
+### Ronda 12c — hecha (28/11/2026): botón del panel de la vigilancia
+
+1. ✅ Botón del panel de la vigilancia: "Pide tu análisis completo" → cal.com/analisis-completo (antes "Empieza por la revisión externa"), para no contradecir la nota "Sin permanencia. Se empieza siempre por el análisis completo." La nota no cambia.
+
+### Ronda 12d — hecha (28/11/2026): frase de "sin acceso" de la revisión externa
+
+1. ✅ "Sin acceso a tus equipos ni a los datos de tus clientes." pasa a "No toco nada de tu despacho: lo reviso todo desde fuera." en el cuarto punto del panel de la revisión y en el párrafo de `#contacto`.
+
+### Ronda 13 — hecha (29/11/2026): que la web suene a persona (prompt `prompt_ronda13_voz.md`)
+
+Solo textos y la sección `#por-que`; sin tocar precios, enlaces, botones ni orden.
+
+1. ✅ Hero: titular "Tu oficina tiene alarma. / ¿Y tu servidor?" y subtítulo nuevo (el titular es un contraste que acaba en pregunta y que el gerente contesta con una imagen que ya conoce, la alarma del local; el fin de semana lo cuentan la tarjeta de aviso y `#historia`, no el hero). Tamaños del `h1` sin cambios (comprobados por cálculo). Comentario del CSS actualizado.
+2. ✅ `#como-trabajo`: `h2` "Empieza por 49 € y sigue solo si te convence."
+3. ✅ `#por-que`: sección nueva "Tu informático" sin tabla; CSS de la tabla eliminado.
+4. ✅ `#mario`: título y párrafo nuevos.
+5. ✅ FAQ 3: solo el antivirus.
+6. ✅ Cargo "analista de ciberseguridad" (cargo y `alt` de la foto en `#mario`) y "trato directo, sin comerciales" en la `description`, la `description` del JSON-LD y el pie. Búsqueda de "ingenier": no aparecía en ningún otro sitio de `index.astro`, `legal.astro` ni `public/`.
+7. ✅ Regla 20 (la prueba del café) y regla 19 con nuevas excepciones.
+
+### Ronda 13b — hecha (29/11/2026): subtítulo del hero
+
+1. ✅ `.hero-sub`: "Si alguien se cuela, te aviso antes de que cause un desastre." (antes: "Vigilo tu servidor y tus ordenadores. Si alguien se cuela, os aviso a ti y a tu informático antes de que cause un desastre."). Nada más cambia.
+
+### Ronda 13c — hecha (29/11/2026): tamaño del titular del hero
+
+1. ✅ El `h1` vuelve a `clamp(2.2rem, 5vw, 3.4rem)` en todas las anchuras: quitados el `h1 { font-size: clamp(2.2rem, 4vw, 3.4rem) }` de ≥961px, el `1.85rem` de ≤640px y el de móviles bajos (que conserva solo `margin-bottom: 1rem`). En móvil queda a 2,2rem (35,2 px), antes 1,85rem. Medido por cálculo con la tipografía real; no se ha podido ver en navegador.
+
+### Ronda 13d — hecha (29/11/2026): una palabra del titular
+
+1. ✅ `h1`: "Tu despacho tiene alarma." pasa a "Tu oficina tiene alarma." (la 2ª línea no cambia). Más corta (~398 px en móvil frente a 452), así que los tamaños de la ronda 13c no cambian: sigue repartiéndose en "Tu oficina / tiene alarma." en móvil y en 961–1366 px, y cabe en una línea a 768 px. Medido por cálculo, no en navegador.
+
+### Ronda 14 — hecha (29/11/2026): asesorías y gestorías, puertas abiertas y `#datos` (prompt `prompt_ronda14_asesorias_datos.md`)
+
+1. ✅ Nicho: insignia "Para asesorías y gestorías"; `title`, `description` ("…los ordenadores de tu asesoría…"), `keywords` (+"ciberseguridad para asesorías"), JSON-LD (`description` y `serviceType`) y pie.
+2. ✅ Hero: subtítulo "Si un hacker se cuela, …" y nota "Te enseño qué puertas tienes abiertas en internet."
+3. ✅ Sección nueva `#datos` (tres cifras con fuente enlazada) entre el hero y `#historia`, con su CSS `/* DATOS */`.
+4. ✅ "Despacho" fuera del cuerpo (panel de la revisión, `#historia`, panel de la vigilancia, `#contacto`). Solo queda en `keywords`.
+5. ✅ Fondos reordenados: datos `--sky-warm` · historia blanco · como-trabajo `--sky-warm` · por qué blanco; `.panel-nota` pasa a blanco.
+6. ✅ Reglas 19 (nueva) y 21 (cifras exactas con fuente).
+
+### Ronda 14b — hecha (29/11/2026): etiqueta y frase de `#datos`
+
+1. ✅ Etiqueta "Esto también va contigo" (antes "Los datos") y frase "Porque un hacker no elige por tamaño: rastrea internet buscando puertas abiertas y entra por la primera que encuentra." Nada más cambia.
+
+### Ronda 14c — hecha (29/11/2026): cierre y orden de las cifras de `#datos`
+
+1. ✅ `.datos-cierre`: "En la revisión externa te enseño qué puertas tienes abiertas tú." (enlace a `#revision` como antes).
+2. ✅ Tarjetas en el orden 88 % (Verizon) · +26 % (INCIBE) · "Casi 9 de cada 10" (Sophos). Textos y fuentes sin cambios.
+
+### Ronda 15 — hecha (29/11/2026): textos de `#historia`
+
+1. ✅ Frase de debajo del título y cinco textos de las columnas (Viernes y Domingo de "Sin vigilancia"; Viernes, Sábado y Domingo de "Con Bastión"). Horas, título, diseño y columnas sin cambios; lo ejecuta el informático (regla 12) y no hay plazos nuevos (regla 17).
+
+### Ronda 15b — hecha (29/11/2026): peso de la primera frase de `#historia`
+
+1. ✅ Frase de debajo del título en dos líneas: "A las 21:47 se cuela alguien." en negrita, `--text-dark`, con la hora en mono y coral (`<time>`), y debajo el resto con el estilo normal. Textos sin cambios.
+
+### Ronda 15c — hecha (29/11/2026): paso del sábado de `#historia`
+
+1. ✅ Columna "Sin vigilancia", sábado: "Se mueve a sus anchas por tu red. Tiene todo el fin de semana por delante." (antes "con calma"). Nada más cambia.
+
+### Ronda 15d — hecha (29/11/2026): paso del viernes de `#historia`
+
+1. ✅ Columna "Sin vigilancia", viernes 21:47: "Se cuela por un acceso remoto mal cerrado. Nadie se entera." Nada más cambia.
+
+### Ronda 14d — hecha (29/11/2026): textos de las tarjetas de `#datos`
+
+1. ✅ Los tres `.dato-texto` empiezan en minúscula y continúan la cifra. Cifras, fuentes y orden sin cambios.
+
+### Ronda 15e — hecha (29/11/2026): lunes de la columna "Sin vigilancia"
+
+1. ✅ Lunes 8:00: "Te piden dinero por devolverte tus archivos. Y no puedes presentar los impuestos de tus clientes." (el rescate primero). Nada más cambia.
+
+### Ronda 16 — hecha (29/11/2026): "Precios" en vez de "Cómo trabajo"
+
+1. ✅ Etiqueta de la sección y enlace del menú (escritorio y móvil): "Precios". Motivo: el gerente busca qué ofreces y cuánto cuesta, y "Empieza por 49 €" es un argumento que conviene que vea desde el menú. El `id` sigue siendo `#como-trabajo` y las anclas de los escalones no cambian.
+
+### Ronda 16b — hecha (29/11/2026): la garantía junto al botón del análisis
+
+1. ✅ Panel del análisis: el quinto punto de la lista pasa a "Si contratas la vigilancia en los 30 días siguientes, te sale gratis." y el recuadro a "Garantía: si no encuentro nada que mejorar, te devuelvo el dinero." (justo encima del botón). Nada más cambia.
+
+### Ronda 16c — hecha (29/11/2026): tres frases de los paneles de `#como-trabajo`
+
+1. ✅ Análisis, 2.º punto: "Lo que pasa dentro de tu red, con una sonda que instala tu informático."
+2. ✅ Vigilancia, 2.º punto: "Si un hacker se cuela, os aviso a ti y a tu informático con lo que hay que hacer."
+3. ✅ Vigilancia, 3.er punto: "No toco nada tuyo: la decisión es vuestra."
+
+### Ronda 16d — hecha (29/11/2026): tercer punto del panel del análisis
+
+1. ✅ "Qué corregir primero, en una reunión contigo y otra con él." (antes "Qué corregir y en qué orden, explicado a ti y a tu informático."). Nada más cambia.
+
+### Ronda 17 — hecha (29/11/2026): fuera la sección "Tu informático"
+
+1. ✅ `#por-que` eliminada con su CSS; ningún enlace apuntaba a ella.
+2. ✅ Pregunta nueva en `#preguntas`, justo después de "¿Cuánto cuesta?": "¿Esto no lo hace ya mi informático?". Ahora hay 8 preguntas visibles; renumerada la lista de 6.5 y las referencias de la sección 8.
+3. ✅ Fondos: datos `--sky-warm` · historia blanco · precios `--sky-warm` · mario `--navy` · preguntas blanco · contacto `--sky-warm` (sin dos seguidas iguales; no hizo falta tocar ningún fondo).
+
+### Ronda 17b — hecha (29/11/2026): preguntas frecuentes, menos y en otro orden
+
+1. ✅ Quitadas "¿Puedo contratar directamente la vigilancia?" y "¿Tocas mis sistemas o arreglas tú lo que encuentras?". Quedan 6 visibles, en el orden de 6.5.
+2. ✅ "¿Cuánto cuesta?": nuevo final (la vigilancia siempre empieza por el análisis). "¿Y si nunca pasa nada?": respuesta de la alarma.
+3. ✅ Las tres preguntas con TODO siguen comentadas, junto a la pregunta relacionada: sin informático tras la 1, ataque en marcha tras la 4, datos tras la 6. Referencias de la sección 8 actualizadas.
+
+### Ronda 18 — hecha (29/11/2026): tres textos de "Quién soy"
+
+1. ✅ Cargo: "Fundador y analista de ciberseguridad". Párrafo: "…Ahora ese alguien soy yo, para empresas como la tuya. Si me escribes, te contesto yo." Botón: "Mi perfil en LinkedIn" (enlace, atributos y estilo sin cambios).
+
+### Ronda 18b — hecha (29/11/2026): respuesta del antivirus
+
+1. ✅ FAQ "¿Esto no lo hace ya mi antivirus?": "El antivirus es la cerradura: intenta que no entre nada. Yo soy la alarma: si alguien se cuela igualmente, te aviso."
+
+### Ronda 18c — hecha (29/11/2026): párrafo de "Quién soy" en dos
+
+1. ✅ El texto de `#mario` se reparte en dos `<p>` (los textos no cambian): "…para empresas como la tuya." y "Si me escribes, te contesto yo."
+
+### Ronda 18d — hecha (29/11/2026): botón principal en "Quién soy"
+
+1. ✅ `#mario`: botón "Pide tu revisión externa" (principal) antes del de LinkedIn (secundario), en una fila en escritorio y centrados en ≤960 px.
+
+### Ronda 18e — hecha (29/11/2026): título y primer párrafo de "Quién soy"
+
+1. ✅ `h2` "Soy Mario." y primer párrafo "Llevo casi 7 años vigilando redes de empresas grandes. Ahora hago lo mismo para asesorías y gestorías." (resto de `#mario` sin cambios).
+
+### Ronda 19 — hecha (29/11/2026): `#contacto` más corto
+
+1. ✅ Etiqueta "El primer paso" (antes "Contacto").
+2. ✅ Eliminado el párrafo de debajo del título (que una versión previa de esta ronda había reescrito con el precio); el título queda directo sobre los botones y el margen del `h2` pasa a 2 rem. Título, botones y línea del correo sin cambios.
+
+### Ronda 19b — hecha (29/11/2026): un solo botón en `#contacto`
+
+1. ✅ Quitado el botón secundario "Pide tu análisis completo" de `#contacto`; queda solo "Pide tu revisión externa", centrado. Etiqueta, título y línea del correo sin cambios.
+
+### Ronda 19c — hecha (29/11/2026): etiqueta del primer escalón
+
+1. ✅ `.empieza`: "Primer paso" (antes "Empieza aquí"). Se añadió `white-space: nowrap`: a 320 px la etiqueta mide ~82 px frente a ~78 de ancho útil y se partía en dos líneas (el texto anterior, más largo, también).
+
+### Ronda 19d — hecha (29/11/2026): título de la sección de precios
+
+1. ✅ `h2` de `#como-trabajo`: "Empieza por 49 € y sube cuando quieras." (antes "…y sigue solo si te convence."). La frase de debajo y la nota "Precios sin IVA." no cambian. Por cálculo, en móvil se reparte en dos líneas sin palabras sueltas ("Empieza por 49 € y sube / cuando quieras." a 360–375 px; "…y / sube cuando quieras." a 320 px).
+
+### Ronda 20 — hecha (29/11/2026): repaso general de voz
+
+1. ✅ FAQ "¿Eres tú solo?", "¿Esto no lo hace ya mi informático?" ("que no entre nadie") y "¿Tengo permanencia?" (sin la frase del formato abierto).
+2. ✅ "equipos" → "ordenadores" en el panel de la vigilancia, en "¿Cuánto cuesta?" y en el pie. En `legal.astro` (apartado 2: "Los datos de los equipos de una empresa que recoge la sonda…") no se ha tocado: es texto legal y lo decide Mario.
+3. ✅ `#historia`, lunes de "Con Bastión": "Trabajas con normalidad."
+
+### Ronda 20b — hecha (29/11/2026): alineación de los cuatro momentos de `#historia`
+
+1. ✅ En escritorio (>960 px) las dos columnas comparten filas con subgrid (ver 6.1). Textos, colores y diseño sin cambios; ≤960 px, igual que antes.
+
+### Ronda 21 — hecha (29/11/2026): nueva dirección de la reserva del análisis
+
+1. ✅ `https://cal.com/mariobastion/30min` → `https://cal.com/mariobastion/analisis-completo` en los botones "Pide tu análisis completo" de los paneles del análisis y de la vigilancia (2 sitios, todos en `index.astro`; no aparecía en `legal.astro` ni en `public/`). Mismos atributos (`target="_blank"`, `rel="noopener noreferrer"`). Los textos históricos de este archivo se han actualizado a la dirección nueva.
 
 ### Auditoría (28/09/2026): cambios de Mario en VS Code sin comunicar
 

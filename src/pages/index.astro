@@ -1,6 +1,6 @@
 ---
-const title = "Bastión Defensa | Vigilancia de ciberseguridad para PYMEs en España";
-const description = "Vigilo tu servidor y tus equipos, también los fines de semana. Chequeo de 14 días por 390 € + IVA. Trato directo con el ingeniero, sin comerciales.";
+const title = "Bastión Defensa | Ciberseguridad para asesorías y gestorías";
+const description = "Vigilo el servidor y los ordenadores de tu asesoría, también los fines de semana. Empieza por una revisión externa de 49 € + IVA. Trato directo, sin comerciales.";
 ---
 
 <!DOCTYPE html>
@@ -11,7 +11,7 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
   <meta name="description" content={description}/>
-  <meta name="keywords" content="seguridad informática España, vigilancia ciberseguridad PYME, chequeo de seguridad informática, continuidad operativa, Wazuh, bastión defensa"/>
+  <meta name="keywords" content="ciberseguridad para asesorías, ciberseguridad para gestorías, ciberseguridad para despachos, seguridad informática asesorías, seguridad informática España, vigilancia ciberseguridad PYME, análisis de seguridad informática, continuidad operativa, Wazuh, bastión defensa"/>
   <meta name="author" content="Bastión Defensa"/>
   <meta name="robots" content="index, follow"/>
   <link rel="canonical" href="https://www.bastiondefensa.com/"/>
@@ -34,7 +34,7 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Bastión Defensa",
-    "description": "Vigilancia de ciberseguridad para PYMEs, incluidos fines de semana y festivos. Chequeo de 14 días, vigilancia continua y trato directo con el ingeniero. En toda España.",
+    "description": "Vigilancia de ciberseguridad para asesorías, gestorías y PYMEs, incluidos fines de semana y festivos. Análisis completo, vigilancia continua y trato directo, sin comerciales. En toda España.",
     "url": "https://www.bastiondefensa.com",
     "address": {
       "@type": "PostalAddress",
@@ -45,7 +45,7 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     "areaServed": [
       {"@type": "Country", "name": "España"}
     ],
-    "serviceType": ["Vigilancia de Ciberseguridad para PYMEs", "Chequeo de Seguridad Informática"],
+    "serviceType": ["Ciberseguridad para Asesorías y Gestorías", "Vigilancia de Ciberseguridad para PYMEs", "Análisis Completo de Seguridad Informática", "Revisión Externa de Seguridad"],
     "founder": {"@type": "Person", "name": "Mario"},
     "sameAs": ["https://linkedin.com/in/mario-munoza"]
   }
@@ -86,6 +86,9 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       --white: #ffffff;
       --teal: #0d9488;
       --teal-light: #14b8a6;
+      --teal-dark: #0f766e;
+      --radar-barrido: rgba(20,184,166,.38);
+      --radar-anillo: rgba(20,184,166,.16);
       --teal-bg: rgba(13,148,136,.08);
       --teal-border: rgba(13,148,136,.2);
       --amber: #f59e0b;
@@ -94,7 +97,6 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       --coral-bg: rgba(180,56,46,.08);
       --coral-light: #ff8a73;
       --coral-glow: rgba(255,107,84,.14);
-      --coral-line: rgba(255,138,115,.32);
       --line-dark: rgba(255,255,255,.1);
       --shadow-xl: 0 24px 60px rgba(15,29,58,.28), 0 4px 14px rgba(15,29,58,.12);
       --text-dark: #1a2740;
@@ -193,16 +195,21 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800;
       color: var(--text-dark); line-height: 1.15; margin-bottom: 1.3rem;
       animation: fadeUp .7s ease .1s both;
+      text-wrap: balance;
     }
     h1 span { color: var(--teal); }
+    h1 .h1-line { display: block; }
+    h1 .h1-dark { color: var(--text-dark); }
+    /* Titular: "Tu oficina tiene alarma." / "¿Y tu servidor?". Tamaño único: clamp(2.2rem, 5vw, 3.4rem) en todas las anchuras.
+       Medido con Plus Jakarta Sans 800: la 2ª línea ("¿Y tu servidor?") cabe en una línea desde 320px y a 961px junto a la tarjeta (400px);
+       la 1ª se reparte en "Tu oficina / tiene alarma." (espacio duro en "tiene alarma.") cuando no cabe entera, sin palabras sueltas. */
     .hero-sub {
       font-size: 1.1rem; color: var(--text); max-width: 500px;
-      margin-bottom: 1rem; animation: fadeUp .7s ease .2s both;
+      margin-bottom: 2rem; animation: fadeUp .7s ease .2s both;
     }
     .hero-note {
-      font-family: var(--mono); font-size: .82rem; color: var(--text-light);
-      border-left: 3px solid var(--teal); padding-left: 1rem;
-      margin-bottom: 2rem; animation: fadeUp .7s ease .3s both;
+      font-family: var(--mono); font-size: .78rem; color: var(--text-light);
+      margin: 1rem 0 0; animation: fadeUp .7s ease .5s both;
     }
     .hero-btns { display:flex; gap:1rem; flex-wrap:wrap; animation: fadeUp .7s ease .4s both; }
 
@@ -217,11 +224,6 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     .aviso-from strong { display: block; color: var(--white); font-size: .92rem; font-weight: 700; }
     .aviso-from span { font-size: .78rem; color: var(--text-light); }
     .aviso-time { font-family: var(--mono); font-size: .8rem; color: var(--text-light); white-space: nowrap; }
-    .aviso-badge { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--mono); font-size: .72rem; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--coral-light); background: var(--coral-glow); border: 1px solid var(--coral-line); padding: .3rem .8rem; border-radius: 100px; margin-bottom: 1rem; }
-    .aviso-dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--coral-light); }
-    .aviso-dot::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: var(--coral-light); animation: avisoPulse 1.8s ease-out infinite; }
-    @keyframes avisoPulse { from { transform: scale(1); opacity: .7; } to { transform: scale(3); opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .aviso-dot::after { animation: none; } }
     .aviso-title { color: var(--white); font-weight: 800; font-size: 1.45rem; line-height: 1.25; margin-bottom: 1rem; letter-spacing: -.2px; }
     .aviso-title time { font-family: var(--mono); font-weight: 500; color: var(--coral-light); white-space: nowrap; }
     .aviso-body { font-size: .95rem; line-height: 1.6; color: var(--sky); }
@@ -266,150 +268,105 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     }
     .section-desc { color: var(--text); max-width: 560px; font-size: 1rem; margin-bottom: 3rem; }
 
-    /* PRECIO (bloque reutilizable, chequeo y vigilancia) */
-    .price-block {
-      margin: 1.5rem 0 2.5rem;
-      padding: 1.4rem 2rem;
-      background: var(--navy);
-      border-radius: var(--radius);
-      box-shadow: none;
-      cursor: default;
-      max-width: 560px;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: .7rem;
+    /* CÓMO TRABAJO: escalera de 3 pasos; cada escalón es una pestaña que muestra su panel debajo */
+    .nota-iva { display: block; margin-top: .3rem; font-size: .8rem; color: var(--text); }
+    .como-trabajo { background: var(--sky-warm); }
+    .como-trabajo { --h1: 140px; --h2: 225px; --h3: 310px; }
+    .escalera { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; }
+    .peldano { all: unset; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer; }
+    .peldano:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; border-radius: var(--radius); }
+    .peldano-texto { display: block; padding: 0 1.4rem 1rem; }
+    .empieza { display: inline-block; white-space: nowrap; margin-bottom: .6rem; padding: .2rem .65rem; border-radius: 100px; background: var(--teal); color: var(--white); font-size: .66rem; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+    .peldano-nombre { display: block; font-size: 1.45rem; font-weight: 800; line-height: 1.15; color: var(--text-dark); }
+    /* Precio: solo la cifra en negrita; la forma de pago, mismo tamaño y color, sin negrita. El IVA va una vez en la cabecera */
+    .peldano-precio { display: block; margin-top: .25rem; font-size: 1.2rem; font-weight: 700; letter-spacing: -.2px; color: var(--text-dark); }
+    .peldano-precio .unidad { font-weight: 400; letter-spacing: 0; }
+    .peldano-precio .unidad--pago { white-space: nowrap; }
+    .peldano-cond { display: block; margin-top: .1rem; font-size: .78rem; font-weight: 500; color: var(--teal-dark); }
+    .bloque { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: .35rem; padding: 1.2rem 1.4rem; overflow: hidden; transition: transform .2s ease; }
+    .peldano:hover .bloque { transform: translateY(-4px); }
+    .bloque--1 { height: var(--h1); background: var(--teal-bg); border-top: 3px solid var(--teal); border-radius: var(--radius) 0 0 var(--radius); }
+    .bloque--2 { height: var(--h2); background: var(--teal); border-radius: var(--radius) 0 0 0; }
+    .bloque--3 { height: var(--h3); background: linear-gradient(160deg, var(--navy-light), var(--navy) 65%); border-radius: var(--radius) var(--radius) var(--radius) 0; }
+    .tiempo { position: relative; z-index: 1; font-size: 1.15rem; font-weight: 700; line-height: 1; white-space: nowrap; }
+    .tiempo b { margin-right: .15rem; font-size: 3.4rem; font-weight: 800; letter-spacing: -2px; }
+    .bloque-etq { position: relative; z-index: 1; font-family: var(--mono); font-size: .7rem; letter-spacing: 1.5px; text-transform: uppercase; }
+    .bloque--1 .tiempo, .bloque--1 .bloque-etq { color: var(--teal-dark); }
+    .bloque--2 .tiempo, .bloque--2 .bloque-etq, .bloque--3 .tiempo { color: var(--white); }
+    .bloque--3 .bloque-etq { color: var(--teal-light); }
+    .radar { position: absolute; right: -90px; top: -90px; width: 340px; height: 340px; border-radius: 50%; pointer-events: none;
+      background: conic-gradient(from 0deg, transparent 0deg 285deg, var(--radar-barrido) 360deg); animation: radar-girar 5s linear infinite; }
+    .radar::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: repeating-radial-gradient(circle at center, var(--radar-anillo) 0 1px, transparent 1.5px 46px); }
+    @keyframes radar-girar { to { transform: rotate(360deg); } }
+    /* Pista: marca el escalón elegido */
+    .pista { position: relative; height: 4px; margin-top: .9rem; border-radius: 4px; background: var(--border); }
+    .pista-activa { position: absolute; left: 0; top: 0; width: calc(100% / 3); height: 100%; border-radius: 4px; background: var(--teal); transition: transform .25s ease; }
+    /* Panel con lo que incluye el escalón elegido */
+    .panel { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.2rem 2.5rem; padding: 2rem 1.4rem 0; }
+    .panel[hidden] { display: none; }
+    /* Cabecera del panel: título y flechas de paso anterior / siguiente */
+    .panel-cab { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .panel-tit { font-size: 1.1rem; font-weight: 800; line-height: 1.3; color: var(--text-dark); }
+    .paso-nav { display: flex; flex-shrink: 0; gap: .5rem; }
+    .paso-nav[hidden] { display: none; }
+    .paso-flecha { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1.5px solid var(--border); border-radius: 50%; background: var(--white); color: var(--text-dark); cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+    .paso-flecha svg { width: 18px; height: 18px; }
+    .paso-flecha:hover:not(:disabled) { border-color: var(--teal-border); background: var(--teal-bg); color: var(--teal); }
+    .paso-flecha--sig:not(:disabled) { border-color: var(--teal); background: var(--teal); color: var(--white); }
+    .paso-flecha--sig:hover:not(:disabled) { border-color: var(--teal-light); background: var(--teal-light); color: var(--white); }
+    .paso-flecha:disabled { opacity: .35; cursor: default; }
+    .paso-flecha:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+    .panel-lista { list-style: none; display: grid; gap: .5rem; }
+    .panel-lista li { position: relative; padding-left: 1.4rem; font-size: .92rem; line-height: 1.5; }
+    .panel-lista li::before { content: '✓'; position: absolute; left: 0; color: var(--teal); font-weight: 700; }
+    .panel-lado { align-self: end; display: grid; gap: .9rem; }
+    .panel-lado .btn { justify-content: center; }
+    .panel-nota { padding: .75rem 1rem; border-left: 3px solid var(--teal); border-radius: 0 8px 8px 0; background: var(--white); font-size: .88rem; color: var(--text-dark); text-wrap: balance; }
+    /* Entrada (una sola vez): los escalones suben de menor a mayor. El JS añade .anim (estado inicial) y luego .en-vista */
+    .peldano:nth-of-type(1) { --retraso: 0s; }
+    .peldano:nth-of-type(2) { --retraso: .3s; }
+    .peldano:nth-of-type(3) { --retraso: .6s; }
+    .escalera.anim .bloque { clip-path: inset(100% 0 0 0); }
+    .escalera.anim .peldano-texto { opacity: 0; transform: translateY(10px); }
+    .escalera.anim.en-vista .bloque { clip-path: inset(0); transition: clip-path .9s cubic-bezier(.2,.7,.2,1) var(--retraso), transform .2s ease; }
+    .escalera.anim.en-vista .peldano-texto { opacity: 1; transform: none; transition: opacity .5s ease calc(var(--retraso) + .45s), transform .5s ease calc(var(--retraso) + .45s); }
+    @media (prefers-reduced-motion: reduce) {
+      .radar { animation: none; }
+      .bloque, .pista-activa { transition: none; }
+      .escalera.anim .bloque { clip-path: none; transition: none; }
+      .escalera.anim .peldano-texto { opacity: 1; transform: none; transition: none; }
     }
-    .price-figure {
-      font-family: var(--mono);
-      font-size: 1.9rem;
-      font-weight: 700;
-      color: var(--white);
-      line-height: 1.2;
-      margin: 0;
+    @media (max-width: 960px) {
+      .como-trabajo { --h1: 115px; --h2: 185px; --h3: 255px; }
+      .peldano-texto { padding: 0 1rem .9rem; }
+      .peldano-nombre { font-size: 1.15rem; }
+      .peldano-precio { font-size: 1.05rem; }
+      .bloque { padding: 1rem; }
+      .tiempo { font-size: .95rem; }
+      .tiempo b { font-size: 2.5rem; letter-spacing: -1.5px; }
+      .bloque-etq { font-size: .6rem; letter-spacing: 1px; }
+      .radar { width: 260px; height: 260px; right: -80px; top: -80px; }
+      .panel { grid-template-columns: 1fr; gap: 1.2rem; padding: 1.8rem 1rem 0; }
+      .panel-lado { justify-items: start; }
     }
-    .price-vat {
-      font-family: var(--font);
-      font-size: .82rem;
-      font-weight: 500;
-      color: rgba(255,255,255,.6);
-      margin-left: .4rem;
-    }
-    .price-right { width: 100%; text-align: left; }
-    .price-includes {
-      font-size: .82rem;
-      color: rgba(255,255,255,.65);
-      line-height: 1.5;
-      margin: 0;
-    }
-    .price-includes + .price-includes { margin-top: .25rem; }
-    .price-includes a { color: var(--white); text-decoration: underline; text-underline-offset: 2px; }
     @media (max-width: 640px) {
-      .price-block { padding: 1.3rem 1.5rem; }
-      .price-figure { font-size: 1.6rem; }
-    }
-
-    /* CHEQUEO */
-    .chequeo { background: var(--sky-warm); }
-    .chequeo .section-desc { margin-bottom: 1.5rem; }
-    .incluye-block { margin-top: 3rem; max-width: 560px; }
-    .incluye-title { font-size: 1.05rem; font-weight: 700; color: var(--text-dark); margin-bottom: 1rem; }
-    .incluye-list { list-style: none; padding: 0; margin-bottom: 0; }
-    .incluye-list li {
-      position: relative;
-      padding-left: 1.6rem;
-      margin-bottom: .7rem;
-      font-size: .92rem;
-      color: var(--text);
-      line-height: 1.5;
-    }
-    .incluye-list li::before {
-      content: '✓';
-      position: absolute;
-      left: 0; top: 0;
-      color: var(--teal);
-      font-weight: 700;
-    }
-
-    /* SERVICIOS */
-    .svc-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
-    .svc-card {
-      background: var(--white); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 2.2rem 1.8rem;
-      transition: all .3s; position: relative;
-    }
-    .svc-card:hover { border-color: var(--teal-border); box-shadow: var(--shadow-md); transform: translateY(-4px); }
-    .svc-num { font-family: var(--mono); font-size: .7rem; color: var(--text-light); margin-bottom: 1rem; }
-    .svc-icon {
-      width: 48px; height: 48px; border-radius: 12px;
-      display: flex; align-items:center; justify-content:center; margin-bottom: 1.3rem;
-    }
-    .svc-icon.shield { background: var(--teal-bg); color: var(--teal); }
-    .svc-card h3 { font-size: 1.08rem; font-weight: 700; color: var(--text-dark); margin-bottom: .7rem; }
-    .svc-card p { font-size: .88rem; color: var(--text); line-height: 1.65; }
-    .svc-tag {
-      display: inline-block; font-family: var(--mono); font-size: .68rem; font-weight: 500;
-      color: var(--teal); background: var(--teal-bg);
-      padding: .2rem .65rem; border-radius: 5px; margin-top: 1.1rem;
-    }
-
-    /* VIGILANCIA */
-    .vigilancia { background: var(--sky-warm); }
-    .vigilancia .section-desc { margin-bottom: 1.5rem; }
-
-    /* POR QUÉ */
-    .porque-intro { max-width: 640px; margin-bottom: 3rem; }
-    .porque-intro p { font-size: 1.02rem; margin-bottom: 1rem; }
-
-    .porque-table-wrap {
-      overflow-x: auto;
-      margin-bottom: 3rem;
-      -webkit-overflow-scrolling: touch;
-    }
-    .porque-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: .92rem;
-    }
-    .porque-table th, .porque-table td {
-      padding: 1rem 1.2rem;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-    }
-    .porque-table th {
-      font-family: var(--mono);
-      font-size: .72rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--text-light);
-      font-weight: 600;
-    }
-    .porque-table td:first-child {
-      font-weight: 700;
-      color: var(--text-dark);
-      white-space: nowrap;
-    }
-    .porque-table td:nth-child(2) { color: var(--text-light); }
-    .porque-table td:nth-child(3) {
-      color: var(--teal);
-      font-weight: 600;
-      background: var(--teal-bg);
-    }
-
-    .porque-objecion {
-      background: var(--sky-warm);
-      border-radius: var(--radius);
-      padding: 2rem 2.2rem;
-      max-width: 640px;
-    }
-    .porque-objecion h3 { font-size: 1.05rem; color: var(--text-dark); margin-bottom: .6rem; }
-    .porque-objecion p { font-size: .92rem; color: var(--text); margin: 0; }
-
-    @media (max-width: 640px) {
-      .porque-table { font-size: .82rem; }
-      .porque-table th, .porque-table td { padding: .7rem .5rem; }
-      .porque-table td:first-child { white-space: normal; }
-      .porque-objecion { padding: 1.6rem; }
+      .como-trabajo { --h1: 86px; --h2: 140px; --h3: 194px; }
+      .peldano-texto { padding: 0 .5rem .7rem; }
+      .empieza { padding: .15rem .45rem; font-size: .56rem; }
+      .peldano-nombre { font-size: .98rem; }
+      /* "pago / único" en dos líneas a la derecha de la cifra */
+      .peldano-precio { display: flex; flex-wrap: wrap; align-items: center; font-size: min(1.1rem, 4.7vw); line-height: 1.2; }
+      .peldano-precio .unidad { font-size: .85em; }
+      .peldano-precio .unidad--pago { display: flex; flex-direction: column; margin-left: .3rem; font-size: .7rem; line-height: 1.1; white-space: normal; }
+      .peldano-cond { font-size: .64rem; line-height: 1.3; }
+      .bloque { padding: .6rem; }
+      .bloque-etq { display: none; }
+      .tiempo { font-size: .78rem; }
+      .tiempo b { display: block; margin: 0 0 .1rem; font-size: 1.9rem; letter-spacing: -1px; }
+      .radar { width: 200px; height: 200px; right: -70px; top: -70px; }
+      .panel { gap: 1.1rem; padding: 1.6rem 0 0; }
+      .paso-flecha { width: 44px; height: 44px; }
+      .panel-lado { justify-items: stretch; }
     }
 
     /* PREGUNTAS */
@@ -465,6 +422,7 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     /* MARIO */
     .mario-section { background: var(--navy); color: rgba(255,255,255,.7); }
     .mario-grid { display: grid; grid-template-columns: auto 1fr; gap: 3.5rem; align-items: center; }
+    .mario-btns { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
     .mario-avatar {
       width: 150px; height: 150px;
       background: linear-gradient(135deg, rgba(13,148,136,.25), rgba(13,148,136,.05));
@@ -484,7 +442,7 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       border-radius: 20px; padding: 4rem 2rem; max-width: 680px;
       margin: 0 auto; box-shadow: var(--shadow-md);
     }
-    .cta-box h2 { margin-bottom: .6rem; }
+    .cta-box h2 { margin-bottom: 2rem; }
     .cta-box > p { color: var(--text); margin-bottom: 2rem; }
     .cta-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
     .cta-footnote { margin-top: 1.5rem; font-size: .82rem; color: var(--text-light); }
@@ -512,8 +470,8 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     @media (max-width: 960px) {
       .hero-inner { grid-template-columns:1fr; }
       .aviso-wrap { max-width: 420px; }
-      .svc-grid { grid-template-columns:1fr; max-width:480px; }
       .mario-grid { grid-template-columns:1fr; text-align:center; justify-items:center; }
+      .mario-btns { justify-content: center; }
     }
     @media (max-width: 640px) {
       .nav-links { display:none; }
@@ -539,9 +497,9 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     }
     @media (max-width: 640px) and (max-height: 620px) {
       .hero-badge { margin-bottom: 1rem; }
-      h1 { font-size: 2rem; margin-bottom: 1rem; }
-      .hero-sub { margin-bottom: .7rem; }
-      .hero-note { margin-bottom: 1.2rem; }
+      h1 { margin-bottom: 1rem; }
+      .hero-sub { margin-bottom: 1.2rem; }
+      .hero-note { margin-top: .8rem; font-size: .72rem; }
     }
 
     .btn-flotante-icono {
@@ -600,8 +558,25 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       }
     }
 
+    /* DATOS */
+    .datos { background: var(--sky-warm); }
+    .datos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .dato { display: flex; flex-direction: column; padding: 2rem 1.6rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-md); }
+    .dato-cifra { display: flex; align-items: flex-end; min-height: 3rem; margin-bottom: .9rem; font-size: 2.6rem; font-weight: 800; line-height: 1.1; letter-spacing: -1px; color: var(--text-dark); }
+    .dato:nth-child(3) .dato-cifra { font-size: 1.6rem; letter-spacing: -.5px; }
+    .dato-texto { margin: 0 0 1.2rem; font-size: .95rem; line-height: 1.6; color: var(--text); }
+    .dato-fuente { margin: auto 0 0; font-size: .78rem; line-height: 1.5; color: var(--text-light); }
+    .dato-fuente a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+    .datos-cierre { max-width: 640px; margin-top: 2.5rem; font-size: 1.02rem; color: var(--text-dark); }
+    @media (max-width: 960px) {
+      .datos-grid { grid-template-columns: 1fr; max-width: 520px; }
+    }
+
     /* HISTORIA - PUNTO CIEGO */
     .historia { background: var(--white); }
+    /* Primera frase del .section-desc: el suceso, en su propia línea y con más peso que la frase que lo enmarca (el h2 sigue siendo lo mayor) */
+    .historia-gancho { display: block; margin-bottom: .25rem; font-size: 1.1rem; font-weight: 700; color: var(--text-dark); text-wrap: balance; }
+    .historia-gancho time { font-family: var(--mono); font-weight: 600; color: var(--coral); white-space: nowrap; }
     .historia-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -727,6 +702,17 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       margin-bottom: .4rem;
       color: var(--text-dark);
     }
+
+    /* Alineación en escritorio: las dos columnas comparten filas (etiqueta + 4 momentos) mediante subgrid,
+       así viernes con viernes, sábado con sábado... a la misma altura, la del lado más alto.
+       Sin soporte de subgrid, la declaración se ignora y cada columna apila sus momentos con su propia altura (no se rompe).
+       (No usar @supports anidado aquí: el compilador de Astro lo descartaba y el servidor dejaba de actualizar el CSS.) */
+    @media (min-width: 961px) {
+        .historia-grid { grid-template-rows: auto repeat(4, auto); row-gap: 0; }
+        .historia-col { display: grid; grid-row: 1 / span 5; grid-template-rows: subgrid; }
+        .historia-col-label { grid-row: 1; }
+        .historia-timeline { grid-row: 2 / span 4; display: grid; grid-template-rows: subgrid; }
+    }
     .historia-col--danger .historia-time {
       color: var(--coral);
     }
@@ -799,11 +785,10 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     </a>
 
     <ul class="nav-links" id="navLinks">
-      <li><a href="#chequeo">El chequeo</a></li>
-      <li><a href="#vigilancia">Servicio mensual</a></li>
+      <li><a href="#como-trabajo">Precios</a></li>
       <li><a href="#mario">Quién soy</a></li>
       <li><a href="#preguntas">Preguntas</a></li>
-      <li><a href="https://cal.com/mariobastion/30min" target="_blank" rel="noopener noreferrer" class="nav-cta">Pide tu chequeo</a></li>
+      <li><a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="nav-cta">Pide tu revisión</a></li>
     </ul>
     <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menú">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -816,22 +801,21 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     <div class="hero-text">
       <div class="hero-badge">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        Ciberseguridad para PYMEs
+        Para asesorías y gestorías
       </div>
-      <h1><span>Tu empresa cierra los viernes.</span> Los ciberataques, no.</h1>
-      <p class="hero-sub">Yo vigilo. Tu informático arregla. Tú duermes tranquilo.</p>
-      <p class="hero-note">Descubre qué está pasando en tu red.</p>
+      <h1><span class="h1-line">Tu oficina tiene&nbsp;alarma.</span><span class="h1-line h1-dark">¿Y tu&nbsp;servidor?</span></h1>
+      <p class="hero-sub">Si un hacker se cuela, te aviso antes de que cause un desastre.</p>
       <div class="hero-btns">
-        <a href="https://cal.com/mariobastion/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          Pide tu Chequeo de 14 días
+        <a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Pide tu revisión externa
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
-        <a href="https://cal.com/mariobastion/10min" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Resuelve tus dudas en una llamada de 10 minutos</a>
       </div>
+      <p class="hero-note">Te enseño qué puertas tienes abiertas en internet.</p>
     </div>
     <div class="aviso-wrap">
-      <p class="aviso-caption">Ejemplo de aviso</p>
-      <article class="aviso-card" aria-label="Ejemplo de aviso de una alerta crítica">
+      <p class="aviso-caption">Ejemplo: así te aviso un sábado</p>
+      <article class="aviso-card" aria-label="Ejemplo de aviso: alguien ha entrado en tu servidor">
         <div class="aviso-head">
           <div class="aviso-avatar" aria-hidden="true">M</div>
           <div class="aviso-from">
@@ -840,7 +824,6 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
           </div>
           <span class="aviso-time">Sáb 08:40</span>
         </div>
-        <span class="aviso-badge"><span class="aviso-dot" aria-hidden="true"></span>Alerta crítica</span>
         <p class="aviso-title">Anoche, a las <time>21:47</time>, alguien entró en tu servidor</p>
         <div class="aviso-body">
           <p>Qué tiene que hacer tu informático:</p>
@@ -854,57 +837,29 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
   </div>
 </header>
 
-<section class="chequeo" id="chequeo">
+<section class="datos" id="datos">
   <div class="container">
-    <p class="section-label fade-in">Servicio inicial</p>
-    <h2 class="fade-in">Qué es el chequeo de 14 días</h2>
-    <p class="section-desc fade-in">Analizo tu empresa durante dos semanas y te cuento los principales puntos débiles y cómo arreglarlos.</p>
-    <div class="price-block fade-in">
-      <div class="price-left">
-        <p class="price-figure">390 € <span class="price-vat">+ IVA</span></p>
+    <p class="section-label fade-in">Esto también va contigo</p>
+    <h2 class="fade-in">¿Por qué iban a atacar a una asesoría pequeña?</h2>
+    <p class="section-desc fade-in">Porque un hacker no elige por tamaño: rastrea internet buscando puertas abiertas y entra por la primera que encuentra.</p>
+    <div class="datos-grid fade-in">
+      <div class="dato">
+        <p class="dato-cifra">88&nbsp;%</p>
+        <p class="dato-texto">de las brechas de seguridad en pymes incluyen secuestro de datos. En las grandes empresas, el 39&nbsp;%.</p>
+        <p class="dato-fuente">Fuente: <a href="https://www.verizon.com/about/news/2025-data-breach-investigations-report" target="_blank" rel="noopener noreferrer">Verizon, Data Breach Investigations Report 2025</a></p>
       </div>
-      <div class="price-right">
-        <p class="price-includes">Gratis si contratas la <a href="#vigilancia">vigilancia</a> en los 30 días siguientes.</p>
+      <div class="dato">
+        <p class="dato-cifra">+26&nbsp;%</p>
+        <p class="dato-texto">de incidentes gestionados por INCIBE en España en 2025 respecto a 2024. En total, 122.223.</p>
+        <p class="dato-fuente">Fuente: <a href="https://www.incibe.es/incibe/sala-de-prensa/incibe-detecto-mas-de-122000-incidentes-de-ciberseguridad-en-2025" target="_blank" rel="noopener noreferrer">INCIBE, Balance de ciberseguridad 2025</a></p>
+      </div>
+      <div class="dato">
+        <p class="dato-cifra">Casi 9 de cada&nbsp;10</p>
+        <p class="dato-texto">secuestros de datos se lanzan fuera del horario de oficina.</p>
+        <p class="dato-fuente">Fuente: <a href="https://www.sophos.com/en-us/blog/stopping-real-world-attacks-lessons-for-business-leaders-from-the-2026-cyber-frontline" target="_blank" rel="noopener noreferrer">Sophos, 2026</a></p>
       </div>
     </div>
-    <div class="svc-grid">
-      <article class="svc-card fade-in">
-        <p class="svc-num">01</p>
-        <div class="svc-icon shield">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-        </div>
-        <h3>Puesta en marcha</h3>
-        <p>Tu informático instala una sonda, guiado por mí. No afecta a vuestra forma de trabajar.</p>
-        <span class="svc-tag">Sin impacto para tu operativa</span>
-      </article>
-      <article class="svc-card fade-in">
-        <p class="svc-num">02</p>
-        <div class="svc-icon shield">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
-        </div>
-        <h3>Investigación y análisis</h3>
-        <p>Recopilo información y evalúo cuáles son tus puntos débiles.</p>
-        <span class="svc-tag">Solo observo, no toco nada</span>
-      </article>
-      <article class="svc-card fade-in">
-        <p class="svc-num">03</p>
-        <div class="svc-icon shield">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg>
-        </div>
-        <h3>Resultado</h3>
-        <p>Recibes el informe en tu idioma con todo lo encontrado y qué hacer.</p>
-        <span class="svc-tag">Sin tecnicismos</span>
-      </article>
-    </div>
-
-    <div class="incluye-block fade-in">
-      <h3 class="incluye-title">Además, incluye:</h3>
-      <ul class="incluye-list">
-        <li>Una reunión de 45 minutos para explicarte el informe.</li>
-        <li>Una llamada con tu informático para pasarle la parte técnica.</li>
-        <li>30 días comprobando que las correcciones quedan bien.</li>
-      </ul>
-    </div>
+    <p class="datos-cierre fade-in">En la <a href="#revision">revisión externa</a> te enseño qué puertas tienes abiertas tú.</p>
   </div>
 </section>
 
@@ -913,7 +868,8 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     <p class="section-label fade-in">El punto ciego</p>
     <h2 class="fade-in">Viernes 18:00. Nadie está mirando.</h2>
     <p class="section-desc fade-in">
-      A las 18:00 se va el último. A las 21:47 entra alguien. Esto es lo que puede pasar un fin de semana cualquiera.
+      <span class="historia-gancho">A las <time>21:47</time> se cuela alguien.</span>
+      Esto es lo que puede pasar en tu oficina un fin de semana cualquiera.
     </p>
 
     <div class="historia-grid">
@@ -923,22 +879,22 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
           <li class="historia-step">
             <span class="historia-dot"></span>
             <p class="historia-time">Viernes, 21:47</p>
-            <p class="historia-text">Alguien entra por un acceso remoto mal cerrado. Nadie lo ve: es fin de semana.</p>
+            <p class="historia-text">Se cuela por un acceso remoto mal cerrado. Nadie se entera.</p>
           </li>
           <li class="historia-step">
             <span class="historia-dot"></span>
             <p class="historia-time">Sábado</p>
-            <p class="historia-text">Se mueve con calma por tu red. Tiene todo el fin de semana por delante.</p>
+            <p class="historia-text">Se mueve a sus anchas por tu red. Tiene todo el fin de semana por delante.</p>
           </li>
           <li class="historia-step">
             <span class="historia-dot"></span>
             <p class="historia-time">Domingo</p>
-            <p class="historia-text">Cifra tus copias de seguridad. Ya no hay marcha atrás.</p>
+            <p class="historia-text">Secuestra tus archivos y tus copias de seguridad. Ya no hay marcha atrás.</p>
           </li>
           <li class="historia-step historia-step--end">
             <span class="historia-dot historia-dot--end"></span>
             <p class="historia-time">Lunes, 8:00</p>
-            <p class="historia-text historia-text--end">No puedes facturar. Ni emitir nóminas. Ni acceder a nada.</p>
+            <p class="historia-text historia-text--end">Te piden dinero por devolverte tus archivos. Y no puedes presentar los impuestos de tus clientes.</p>
           </li>
         </ol>
       </div>
@@ -949,22 +905,22 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
           <li class="historia-step">
             <span class="historia-dot"></span>
             <p class="historia-time">Viernes, 21:47</p>
-            <p class="historia-text">La sonda detecta el acceso extraño y me salta la alerta. No espera al lunes.</p>
+            <p class="historia-text">Me salta la alerta en cuanto entra.</p>
           </li>
           <li class="historia-step">
             <span class="historia-dot"></span>
             <p class="historia-time">Sábado, antes de las 10:00</p>
-            <p class="historia-text">Te aviso a ti y a tu informático: qué ha pasado y qué desconectar. Sin tecnicismos.</p>
+            <p class="historia-text">Os aviso a ti y a tu informático. Él cierra el acceso con mis indicaciones.</p>
           </li>
           <li class="historia-step">
             <span class="historia-dot"></span>
             <p class="historia-time">Domingo</p>
-            <p class="historia-text">Tu informático corta el acceso con mis indicaciones. Tus copias de seguridad siguen intactas.</p>
+            <p class="historia-text">Tus archivos y tus copias de seguridad siguen intactos.</p>
           </li>
           <li class="historia-step historia-step--end">
             <span class="historia-dot historia-dot--end"></span>
             <p class="historia-time">Lunes, 8:00</p>
-            <p class="historia-text historia-text--end">Facturas con normalidad. El susto queda documentado en tu informe.</p>
+            <p class="historia-text historia-text--end">Trabajas con normalidad.</p>
           </li>
         </ol>
       </div>
@@ -972,92 +928,98 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
   </div>
 </section>
 
-<section class="vigilancia" id="vigilancia">
+<section id="como-trabajo" class="como-trabajo">
   <div class="container">
-    <p class="section-label fade-in">Servicio mensual</p>
-    <h2 class="fade-in">Y a partir de ahí, vigilancia todos los días del año</h2>
-    <p class="section-desc fade-in">La sonda se queda y sigo vigilando tu red todos los días del año.</p>
-    <div class="price-block fade-in">
-      <div class="price-left">
-        <p class="price-figure">190 €/mes <span class="price-vat">+ IVA</span></p>
+    <p class="section-label fade-in">Precios</p>
+    <h2 class="fade-in">Empieza por 49&nbsp;€ y sube cuando quieras.</h2>
+    <p class="section-desc fade-in">Lo que pagas en un paso te lo descuento del siguiente.<span class="nota-iva">Precios sin IVA.</span></p>
+
+    <div class="escalera" role="tablist" aria-label="Los tres pasos">
+      <button class="peldano" type="button" role="tab" id="tab-revision" aria-controls="panel-revision" aria-selected="true">
+        <span class="peldano-texto">
+          <span class="empieza">Primer paso</span>
+          <span class="peldano-nombre">Revisión externa</span>
+          <span class="peldano-precio"><span class="cifra">49&nbsp;€</span> <span class="unidad unidad--pago"><span>pago</span> <span>único</span></span></span>
+        </span>
+        <span class="bloque bloque--1"><span class="tiempo"><b>2</b> días</span><span class="bloque-etq">Desde fuera</span></span>
+      </button>
+      <button class="peldano" type="button" role="tab" id="tab-analisis" aria-controls="panel-analisis" aria-selected="false" tabindex="-1">
+        <span class="peldano-texto">
+          <span class="peldano-nombre">Análisis completo</span>
+          <span class="peldano-precio"><span class="cifra">390&nbsp;€</span> <span class="unidad unidad--pago"><span>pago</span> <span>único</span></span></span>
+          <span class="peldano-cond">Con garantía</span>
+        </span>
+        <span class="bloque bloque--2"><span class="tiempo"><b>14</b> días</span><span class="bloque-etq">Por dentro y por fuera</span></span>
+      </button>
+      <button class="peldano" type="button" role="tab" id="tab-vigilancia" aria-controls="panel-vigilancia" aria-selected="false" tabindex="-1">
+        <span class="peldano-texto">
+          <span class="peldano-nombre">Vigilancia continua</span>
+          <span class="peldano-precio"><span class="cifra">190&nbsp;€</span><span class="unidad">/mes</span></span>
+          <span class="peldano-cond">Sin permanencia</span>
+        </span>
+        <span class="bloque bloque--3"><span class="radar" aria-hidden="true"></span><span class="tiempo"><b>365</b> días</span><span class="bloque-etq">Fines de semana incluidos</span></span>
+      </button>
+    </div>
+    <div class="pista" aria-hidden="true"><span class="pista-activa"></span></div>
+
+    <div class="panel" id="panel-revision" role="tabpanel" aria-labelledby="tab-revision">
+      <div class="panel-cab">
+        <h3 class="panel-tit">Qué incluye la revisión externa</h3>
+        <div class="paso-nav" hidden>
+          <button class="paso-flecha" type="button" data-paso="-1" aria-label="Paso anterior" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="paso-flecha paso-flecha--sig" type="button" data-paso="1" aria-label="Paso siguiente: análisis completo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
       </div>
-      <div class="price-right">
-        <p class="price-includes">Hasta 20 equipos, servidores incluidos.</p>
-        <p class="price-includes">Sin permanencia.</p>
+      <ul class="panel-lista">
+        <li>Qué puertas tienes abiertas en internet: correo, dominio y web.</li>
+        <li>Si alguien puede mandar correos a tus clientes haciéndose pasar por ti.</li>
+        <li>Te explico en 15&nbsp;minutos qué mejorar primero, y te lo dejo en una página.</li>
+        <li>No toco nada tuyo: lo reviso todo desde fuera.</li>
+      </ul>
+      <div class="panel-lado">
+        <p class="panel-nota">Si después haces el análisis completo, te descuento los 49&nbsp;€.</p>
+        <a class="btn btn-primary" href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer">Pide tu revisión externa</a>
       </div>
     </div>
-    <div class="svc-grid">
-      <article class="svc-card fade-in">
-        <div class="svc-icon shield">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+    <div class="panel" id="panel-analisis" role="tabpanel" aria-labelledby="tab-analisis">
+      <div class="panel-cab">
+        <h3 class="panel-tit">Qué incluye el análisis completo</h3>
+        <div class="paso-nav" hidden>
+          <button class="paso-flecha" type="button" data-paso="-1" aria-label="Paso anterior: revisión externa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="paso-flecha paso-flecha--sig" type="button" data-paso="1" aria-label="Paso siguiente: vigilancia continua"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
         </div>
-        <h3>Vigilancia continua</h3>
-        <p>La sonda sigue vigilando tu servidor y tus equipos todos los días, incluidos fines de semana y festivos.</p>
-        <span class="svc-tag">Todos los días del año</span>
-      </article>
-      <article class="svc-card fade-in">
-        <div class="svc-icon shield">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+      </div>
+      <ul class="panel-lista">
+        <li>Todo lo de la revisión externa.</li>
+        <li>Lo que pasa dentro de tu red, con una sonda que instala tu informático.</li>
+        <li>Qué corregir primero, en una reunión contigo y otra con él.</li>
+        <li>30 días comprobando que se corrige bien.</li>
+        <li>Si contratas la vigilancia en los 30&nbsp;días siguientes, te sale gratis.</li>
+      </ul>
+      <div class="panel-lado">
+        <p class="panel-nota">Garantía: si no encuentro nada que mejorar, te devuelvo el dinero.</p>
+        <a class="btn btn-primary" href="https://cal.com/mariobastion/analisis-completo" target="_blank" rel="noopener noreferrer">Pide tu análisis completo</a>
+      </div>
+    </div>
+    <div class="panel" id="panel-vigilancia" role="tabpanel" aria-labelledby="tab-vigilancia">
+      <div class="panel-cab">
+        <h3 class="panel-tit">Qué incluye la vigilancia continua</h3>
+        <div class="paso-nav" hidden>
+          <button class="paso-flecha" type="button" data-paso="-1" aria-label="Paso anterior: análisis completo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="paso-flecha paso-flecha--sig" type="button" data-paso="1" aria-label="Paso siguiente" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
         </div>
-        <h3>Aviso claro</h3>
-        <p>Si pasa algo, te aviso a ti y a tu informático con lo que hay que hacer, en tu idioma. No toco tus sistemas: la decisión es vuestra.</p>
-        <span class="svc-tag">Tú decides</span>
-      </article>
-      <article class="svc-card fade-in">
-        <div class="svc-icon shield">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-        </div>
-        <h3>Informe mensual</h3>
-        <p>Cada mes, un resumen corto: una sola cifra, tu nivel de exposición, y si sube o baja. Además, qué conviene corregir.</p>
-        <span class="svc-tag">Llega aunque no pase nada</span>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="por-que" id="por-que">
-  <div class="container">
-    <p class="section-label fade-in">La diferencia</p>
-    <h2 class="fade-in">No te vendo nada más</h2>
-
-    <div class="porque-intro fade-in">
-      <p>No vendo antivirus, equipos ni horas de arreglos, y no sustituyo a tu informático.</p>
-      <p>Mi único interés es contarte la verdad sobre tu red y comprobar que se arregla.</p>
-    </div>
-
-    <div class="porque-table-wrap fade-in">
-      <table class="porque-table">
-        <thead>
-          <tr>
-            <th></th>
-            <th>Proveedor grande</th>
-            <th>Bastión</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Con quién hablas</td>
-            <td>Centralita y técnicos distintos</td>
-            <td>Conmigo, siempre</td>
-          </tr>
-          <tr>
-            <td>Qué más te venden</td>
-            <td>Licencias, equipos o paquetes</td>
-            <td>Nada. Vigilo y te aviso</td>
-          </tr>
-          <tr>
-            <td>Tu informático</td>
-            <td>Compiten con él</td>
-            <td>Trabajo con él, no en su lugar</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="porque-objecion fade-in">
-      <h3>¿Y si solo eres tú?</h3>
-      <p>Trabajo con un número limitado de empresas para poder atenderlas yo mismo. La sonda vigila sola las 24 horas, esté yo delante o no, y te aviso en los plazos acordados.</p>
-      <!-- TODO: añadir que las alertas críticas también llegan al informático del cliente (plan de respaldo), cuando Mario confirme que está montado -->
+      </div>
+      <ul class="panel-lista">
+        <li>Vigilo tu red todos los días, fines de semana y festivos incluidos.</li>
+        <li>Si un hacker se cuela, os aviso a ti y a tu informático con lo que hay que hacer.</li>
+        <li>No toco nada tuyo: la decisión es vuestra.</li>
+        <li>Cada mes, un informe con una sola cifra: cómo de expuesta está tu empresa.</li>
+        <li>Hasta 20 ordenadores, servidores incluidos.</li>
+      </ul>
+      <div class="panel-lado">
+        <p class="panel-nota">Sin permanencia. Se empieza siempre por el análisis completo.</p>
+        <a class="btn btn-primary" href="https://cal.com/mariobastion/analisis-completo" target="_blank" rel="noopener noreferrer">Pide tu análisis completo</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1068,19 +1030,23 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
       <div class="mario-avatar">
         <img
           src="/mario-bastion.webp"
-          alt="Mario, Ingeniero de ciberseguridad en Bastión"
+          alt="Mario, analista de ciberseguridad en Bastión"
           style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; transform: scale(1.2); transform-origin: center; object-position: center 20%;"
           loading="lazy"
         />
       </div>
       <div class="mario-text">
         <p class="section-label">Quién soy</p>
-        <h2>Trato directo.</h2>
-        <p class="mario-role">Mario — Fundador & Ingeniero de ciberseguridad</p>
-        <p>Soy quien vigila tu red y te avisa si algo no va bien. Trabajo en remoto con empresas de toda España.</p>
-        <a href="https://linkedin.com/in/mario-munoza" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 1.5rem; border-color: var(--teal-light); color: var(--teal-light);">
-          Ver perfil profesional en LinkedIn
-        </a>
+        <h2>Soy Mario.</h2>
+        <p class="mario-role">Fundador y analista de ciberseguridad</p>
+        <p>Llevo casi 7 años vigilando redes de empresas grandes. Ahora hago lo mismo para asesorías y gestorías.</p>
+        <p>Si me escribes, te contesto yo.</p>
+        <div class="mario-btns">
+          <a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pide tu revisión externa</a>
+          <a href="https://linkedin.com/in/mario-munoza" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="border-color: var(--teal-light); color: var(--teal-light);">
+            Mi perfil en LinkedIn
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -1091,37 +1057,33 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
     <h2 class="fade-in">Preguntas frecuentes</h2>
     <div class="faq-list fade-in">
       <details class="faq-item" name="faq">
-        <summary>¿Cuánto cuesta?<span class="faq-icon"></span></summary>
-        <p>El Chequeo de 14 días cuesta 390 € + IVA. La vigilancia mensual, 190 €/mes + IVA, con hasta 20 equipos, servidores incluidos. Sin coste de licencias. Y si contratas la vigilancia en los 30 días siguientes al chequeo, el chequeo te sale gratis.</p>
-      </details>
-      <details class="faq-item" name="faq">
-        <summary>¿Puedo contratar directamente el servicio mensual?<span class="faq-icon"></span></summary>
-        <p>Sí, pero siempre empezamos por el chequeo: son los primeros 14 días del servicio. Si continúas, te lo descuento entero de las tres primeras cuotas, así que te cuesta lo mismo. La diferencia es que, si no te convence, te quedas con tu informe y no pagas nada más.</p>
-      </details>
-      <details class="faq-item" name="faq">
-        <summary>¿Esto no lo hace ya mi antivirus o mi informático?<span class="faq-icon"></span></summary>
-        <p>El antivirus intenta impedir que entre algo conocido; yo vigilo lo que pasa dentro por si algo se cuela, y aviso. Tu informático sigue siendo tu informático: le doy visibilidad que hoy no tiene.</p>
+        <summary>¿Esto no lo hace ya mi informático?<span class="faq-icon"></span></summary>
+        <p>No. Él se encarga de que todo funcione, y yo vigilo que no entre nadie, también cuando él no está. Si veo algo, se lo digo para que actúe.</p>
       </details>
       <!-- TODO: pregunta "¿Y si no tengo informático?" pendiente de que Mario tenga su lista de profesionales de confianza a los que derivar Al publicarla, el <details> debe llevar class="faq-item" name="faq". -->
       <details class="faq-item" name="faq">
+        <summary>¿Esto no lo hace ya mi antivirus?<span class="faq-icon"></span></summary>
+        <p>El antivirus es la cerradura: intenta que no entre nada. Yo soy la alarma: si alguien se cuela igualmente, te aviso.</p>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>¿Cuánto cuesta?<span class="faq-icon"></span></summary>
+        <p>Lo que pagas en un paso te lo descuento del siguiente. La revisión externa cuesta 49 € + IVA, pago único. El análisis completo, 390 € + IVA, también pago único, y si antes has hecho la revisión, te descuento los 49 €. La vigilancia continua, 190 €/mes + IVA, hasta 20 ordenadores con los servidores incluidos, y siempre empieza por el análisis: si la contratas en los 30 días siguientes, el análisis te sale gratis. Sin coste de licencias.</p>
+      </details>
+      <details class="faq-item" name="faq">
         <summary>¿Eres tú solo? ¿Qué pasa si no estás?<span class="faq-icon"></span></summary>
-        <p>Sí, y es a propósito: trabajo con un número limitado de empresas para poder atenderlas yo mismo. La sonda vigila sola las 24 horas y te aviso en los plazos acordados.</p>
+        <p>Sí. Por eso trabajo con pocas empresas: para poder atenderlas yo. La vigilancia funciona sola día y noche, y los plazos de aviso van por escrito en tu contrato.</p>
         <!-- TODO: añadir que las alertas críticas también llegan al informático del cliente (plan de respaldo), cuando Mario confirme que está montado -->
       </details>
-      <details class="faq-item" name="faq">
-        <summary>¿Tocas mis sistemas o arreglas tú lo que encuentras?<span class="faq-icon"></span></summary>
-        <p>No. Te digo qué hay que arreglar, en qué orden y por qué, se lo explico a tu informático para que lo haga él y después compruebo que ha quedado bien. Si detecto algo un sábado de madrugada, os aviso a ti y a tu informático, y la decisión es vuestra.</p>
-      </details>
       <!-- TODO: pregunta "¿Y si detectas un ataque en marcha?" pendiente de que Mario tenga localizado un especialista en respuesta a incidentes al que derivar. Respuesta prevista: "Te aviso a ti y a tu informático con los primeros pasos para frenarlo. La investigación del ataque la hace un especialista en respuesta a incidentes, y te digo a quién acudir." Al publicarla, el <details> debe llevar class="faq-item" name="faq". -->
-      <!-- TODO: pregunta "¿Ves mis datos, mis correos, mis nóminas?" pendiente del contrato de encargado del tratamiento (RGPD) y de confirmar que el servidor de Hetzner está en la UE. Respuesta prevista: "La sonda vigila la actividad y la configuración de los equipos, no el contenido de tus documentos ni de tus correos." Al publicarla, el <details> debe llevar class="faq-item" name="faq". -->
       <details class="faq-item" name="faq">
         <summary>¿Y si nunca pasa nada? ¿Pago por nada?<span class="faq-icon"></span></summary>
-        <p>Cada mes recibes un informe con lo que se ha intentado, lo que se ha revisado y lo que conviene corregir. Que no pase nada también es el resultado.</p>
+        <p>Como con la alarma de la oficina: no la pagas para que suene, sino para enterarte si alguien entra. Y cada mes sabes cómo de expuesta está tu empresa.</p>
       </details>
       <details class="faq-item" name="faq">
         <summary>¿Tengo permanencia? ¿Qué pasa si lo dejo?<span class="faq-icon"></span></summary>
-        <p>No hay permanencia: pagas mes a mes. Te entrego todos tus informes y, si los quieres, tus alertas en un formato abierto. Después borro tus datos y te envío un certificado de borrado.</p>
+        <p>No hay permanencia: pagas mes a mes. Te entrego todos tus informes, después borro tus datos y te envío un certificado de borrado.</p>
       </details>
+      <!-- TODO: pregunta "¿Ves los datos de mis clientes o mis correos?" pendiente del contrato de encargado del tratamiento (RGPD) y de confirmar que el servidor de Hetzner está en la UE. Respuesta prevista: "La sonda vigila la actividad y la configuración de los equipos, no el contenido de tus documentos ni de tus correos." Al publicarla, el <details> debe llevar class="faq-item" name="faq". -->
     </div>
   </div>
 </section>
@@ -1129,21 +1091,19 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
 <section class="cta-section" id="contacto">
   <div class="container">
     <div class="cta-box fade-in">
-      <p class="section-label">Contacto</p>
-      <h2>Empieza por ver qué está pasando en tu red</h2>
-      <p>Pide tu Chequeo de 14 días. Si después contratas la vigilancia, te sale gratis.</p>
+      <p class="section-label">El primer paso</p>
+      <h2>¿Qué puertas tienes abiertas en internet?</h2>
       <div class="cta-btns">
-        <a href="https://cal.com/mariobastion/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pide tu Chequeo de 14 días</a>
-        <a href="https://cal.com/mariobastion/10min" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Prefiero una llamada de 10 minutos</a>
+        <a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pide tu revisión externa</a>
       </div>
-      <p class="cta-footnote">¿Prefieres escribir? <a href="mailto:info@bastiondefensa.com?subject=Solicitud%20de%20Chequeo%20de%2014%20días">info@bastiondefensa.com</a></p>
+      <p class="cta-footnote">¿Prefieres escribir? <a href="mailto:info@bastiondefensa.com?subject=Consulta%20desde%20la%20web">info@bastiondefensa.com</a></p>
     </div>
   </div>
 </section>
 
 <section class="local-section">
   <div class="container fade-in">
-    <p><strong style="color:var(--text-dark)">Bastión Defensa</strong> · Vigilo servidores y equipos de PYMEs en Albacete, Castilla-La Mancha y toda España. Chequeo de 14 días, vigilancia continua y trato directo con el ingeniero.</p>
+    <p><strong style="color:var(--text-dark)">Bastión Defensa</strong> · Vigilo servidores y ordenadores de asesorías, gestorías y PYMEs en Albacete, Castilla-La Mancha y toda España. Análisis completo, vigilancia continua y trato directo, sin comerciales.</p>
   </div>
 </section>
 
@@ -1153,7 +1113,7 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
 </footer>
 
 <!-- Botón Flotante CTA -->
-<a href="https://cal.com/mariobastion/30min" target="_blank" rel="noopener noreferrer" class="btn-flotante-icono" style="opacity: 0;" aria-label="Pide tu Chequeo de 14 días">
+<a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="btn-flotante-icono" style="opacity: 0;" aria-label="Pide tu revisión externa">
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
     <line x1="16" y1="2" x2="16" y2="6"/>
@@ -1206,6 +1166,72 @@ const description = "Vigilo tu servidor y tus equipos, también los fines de sem
         navLinks.classList.remove('open');
       }
     }, { passive: true });
+  }
+
+  // 3. CÓMO TRABAJO: cada escalón es una pestaña. Sin JS se ven los tres paneles; con JS, solo el elegido.
+  const pasos = Array.from(document.querySelectorAll<HTMLElement>('.escalera [role="tab"]'));
+  const pistaActiva = document.querySelector<HTMLElement>('.pista-activa');
+  let pasoActual = 0;
+  function activarPaso(i: number, conFoco?: boolean) {
+    pasoActual = i;
+    pasos.forEach((paso, j) => {
+      const activo = i === j;
+      paso.setAttribute('aria-selected', String(activo));
+      paso.tabIndex = activo ? 0 : -1;
+      const panel = document.getElementById(paso.getAttribute('aria-controls') || '');
+      if (panel) panel.hidden = !activo;
+    });
+    if (pistaActiva) pistaActiva.style.transform = 'translateX(' + i * 100 + '%)';
+    if (conFoco) pasos[i].focus();
+  }
+  pasos.forEach((paso, i) => {
+    paso.addEventListener('click', () => activarPaso(i));
+    paso.addEventListener('keydown', (e) => {
+      const n = pasos.length;
+      const destinos: Record<string, number> = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 };
+      if (Object.prototype.hasOwnProperty.call(destinos, e.key)) { e.preventDefault(); activarPaso(destinos[e.key], true); }
+    });
+  });
+  if (pasos.length) activarPaso(0);
+
+  // Flechas de paso anterior / siguiente junto al título de cada panel (sin JS no se muestran)
+  document.querySelectorAll<HTMLElement>('.paso-nav').forEach((nav) => { nav.hidden = false; });
+  document.querySelectorAll<HTMLElement>('.paso-flecha').forEach((flecha) => {
+    flecha.addEventListener('click', () => {
+      const dir = Number(flecha.getAttribute('data-paso'));
+      const destino = pasoActual + dir;
+      if (destino < 0 || destino >= pasos.length) return;
+      activarPaso(destino);
+      // El foco pasa a la flecha equivalente del panel nuevo (o a la otra, si esa está desactivada)
+      const panel = document.getElementById(pasos[destino].getAttribute('aria-controls') || '');
+      if (panel) {
+        const foco = panel.querySelector<HTMLElement>('.paso-flecha[data-paso="' + dir + '"]:not(:disabled)') || panel.querySelector<HTMLElement>('.paso-flecha:not(:disabled)');
+        if (foco) foco.focus();
+      }
+    });
+  });
+
+  // Enlaces a un paso concreto (y los antiguos #revision, #chequeo, #vigilancia): abren su escalón
+  const anclasPaso: Record<string, number> = { revision: 0, analisis: 1, chequeo: 1, vigilancia: 2 };
+  function abrirPasoDesdeAncla() {
+    const clave = location.hash.slice(1);
+    if (!Object.prototype.hasOwnProperty.call(anclasPaso, clave)) return;
+    activarPaso(anclasPaso[clave]);
+    const seccion = document.getElementById('como-trabajo');
+    if (seccion) seccion.scrollIntoView();
+  }
+  abrirPasoDesdeAncla();
+  window.addEventListener('hashchange', abrirPasoDesdeAncla);
+
+  // Entrada de la escalera (una sola vez): solo si al cargar aún no está a la vista y no se ha pedido menos movimiento
+  const escalera = document.querySelector<HTMLElement>('.escalera');
+  const menosMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (escalera && 'IntersectionObserver' in window && !menosMovimiento && escalera.getBoundingClientRect().top > window.innerHeight) {
+    escalera.classList.add('anim');
+    const observador = new IntersectionObserver((entradas) => {
+      if (entradas.some((e) => e.isIntersecting)) { escalera.classList.add('en-vista'); observador.disconnect(); }
+    }, { threshold: 0.45 });
+    observador.observe(escalera);
   }
 </script>
 </body>
