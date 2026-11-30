@@ -204,18 +204,19 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
        Medido con Plus Jakarta Sans 800: la 2ª línea ("¿Y tu servidor?") cabe en una línea desde 320px y a 961px junto a la tarjeta (400px);
        la 1ª se reparte en "Tu oficina / tiene alarma." (espacio duro en "tiene alarma.") cuando no cabe entera, sin palabras sueltas. */
     .hero-sub {
-      font-size: 1.1rem; color: var(--text); max-width: 500px;
+      font-size: 1.1rem; color: var(--text); max-width: 500px; text-wrap: balance;
       margin-bottom: 2rem; animation: fadeUp .7s ease .2s both;
     }
     .hero-note {
-      font-family: var(--mono); font-size: .78rem; color: var(--text-light);
-      margin: 1rem 0 0; animation: fadeUp .7s ease .5s both;
+      font-family: var(--mono); font-size: .78rem; color: var(--text);
+      margin: 1rem 0 0; text-wrap: balance; animation: fadeUp .7s ease .5s both;
     }
+    .hero-note-precio { display: block; font-weight: 500; color: var(--text-dark); white-space: nowrap; }
     .hero-btns { display:flex; gap:1rem; flex-wrap:wrap; animation: fadeUp .7s ease .4s both; }
 
     /* HERO · AVISO */
     .aviso-wrap { position: relative; animation: fadeUp .7s ease .3s both; }
-    .aviso-caption { font-family: var(--mono); font-size: .72rem; letter-spacing: 1.2px; text-transform: uppercase; color: var(--text-light); margin: 0 0 .7rem .2rem; }
+    .aviso-caption { font-family: var(--mono); font-size: .72rem; letter-spacing: 1.2px; text-transform: uppercase; color: var(--text); margin: 0 0 .7rem .2rem; }
     .aviso-card { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--navy-light) 0%, var(--navy) 60%); border: 1px solid var(--line-dark); border-radius: 18px; box-shadow: var(--shadow-xl); padding: 1.5rem 1.6rem 1.6rem; color: var(--white); }
     .aviso-card::after { content: ''; position: absolute; top: -90px; right: -90px; width: 220px; height: 220px; background: radial-gradient(circle, var(--coral-glow) 0%, transparent 70%); pointer-events: none; }
     .aviso-head { display: flex; align-items: center; gap: .8rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--line-dark); margin-bottom: 1.3rem; }
@@ -484,12 +485,8 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       }
       section { padding: 4rem 1.2rem; }
       .hero { padding: calc(var(--nav-h) + 1rem) 1.2rem 4rem; }
-      .hero-text {
-        min-height: calc(100vh - var(--nav-h) - 1rem);
-        min-height: calc(100svh - var(--nav-h) - 1rem);
-        display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
-        padding-bottom: 1rem;
-      }
+      .hero-text { padding-top: .5rem; padding-bottom: 1rem; }
+      .hero-btns .btn { width: 100%; justify-content: center; }
       .aviso-card { padding: 1.3rem 1.2rem; }
       .aviso-title { font-size: 1.3rem; }
       .cta-box { padding: 2.5rem 1.5rem; }
@@ -811,7 +808,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       </div>
-      <p class="hero-note">Te enseño qué puertas tienes abiertas en internet.</p>
+      <p class="hero-note">Te enseño qué puertas tienes abiertas en internet.<span class="hero-note-precio">49&nbsp;€ + IVA, pago único.</span></p>
     </div>
     <div class="aviso-wrap">
       <p class="aviso-caption">Ejemplo: así te aviso un sábado</p>

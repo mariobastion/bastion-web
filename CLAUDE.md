@@ -110,7 +110,7 @@ La lógica: arriba, el hero con su único botón (la revisión externa) y justo 
 
 | # | id | Título visible | Estado |
 |---|----|----------------|--------|
-| 1 | `inicio` | Hero: "Tu oficina tiene alarma. / ¿Y tu servidor?" Insignia (`.hero-badge`): "Para asesorías y gestorías" (una sola línea hasta 320 px). Subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre." Titular en dos líneas fijas (una frase por línea, ver sección 7). Nota, justo debajo del botón y en texto pequeño: "Te enseño qué puertas tienes abiertas en internet." Columna derecha: tarjeta con formato de correo, etiquetada "Ejemplo: así te aviso un sábado" (ver 6.8; sin insignia "Alerta crítica"; ya no hay vista previa del informe). | Hecho. Un solo botón: "Pide tu revisión externa" → cal.com/revision-externa, en pestaña nueva (sin botón secundario). **Albacete no aparece en la portada ni en titulares ni en metadatos** (ver regla 16) |
+| 1 | `inicio` | Hero: "Tu oficina tiene alarma. / ¿Y tu servidor?" Insignia (`.hero-badge`): "Para asesorías y gestorías" (una sola línea hasta 320 px). Subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre." Titular en dos líneas fijas (una frase por línea, ver sección 7). Nota, justo debajo del botón y en texto pequeño, en dos líneas: "Te enseño qué puertas tienes abiertas en internet." y, debajo, "49 € + IVA, pago único." (`.hero-note-precio`, mismo tamaño, `--text-dark`, peso 500, sin partirse) Columna derecha: tarjeta con formato de correo, etiquetada "Ejemplo: así te aviso un sábado" (ver 6.8; sin insignia "Alerta crítica"; ya no hay vista previa del informe). | Hecho. Un solo botón: "Pide tu revisión externa" → cal.com/revision-externa, en pestaña nueva (sin botón secundario). **Albacete no aparece en la portada ni en titulares ni en metadatos** (ver regla 16) |
 | 2 | `datos` | "¿Por qué iban a atacar a una asesoría pequeña?" (etiqueta "Esto también va contigo") | Hecho. Fondo `--sky-warm`. Tres cifras con su fuente enlazada (ver 6.0a). No está en el menú |
 | 3 | `historia` | "Viernes 18:00. Nadie está mirando." (etiqueta "El punto ciego") | Hecho, columna "Con Bastión" definitiva |
 | 4 | `como-trabajo` | "Empieza por 49 € y sube cuando quieras." (etiqueta "Precios"; el `id` sigue siendo `como-trabajo`) | Hecho. Fondo `--sky-warm`. Escalera de tres escalones-pestaña (ver 6.0). Sustituye a las antiguas `#revision`, `#chequeo` y `#vigilancia` |
@@ -217,7 +217,7 @@ Solo 6 preguntas visibles (ronda 17b; antes había 12). **Ronda 20 (prueba del c
 - **Un único botón** (ronda 19b): no hay botón secundario ni de llamada de 10 minutos. Motivo: la revisión externa es lo que contesta el título y un solo botón decide mejor que dos.
 - Línea pequeña bajo los botones: *"¿Prefieres escribir? info@bastiondefensa.com"*, con el correo como mailto (asunto "Consulta desde la web"), texto pequeño y discreto. No se añade en el hero.
 - Botón flotante: enlace de la revisión (**https://cal.com/mariobastion/revision-externa**, `target="_blank"`, `rel="noopener noreferrer"`), `aria-label` "Pide tu revisión externa", icono de calendario.
-- Hero: un solo botón ("Pide tu revisión externa"), con la nota "Te enseño qué puertas tienes abiertas en internet." debajo. Insignia: "Para asesorías y gestorías". Titular: `h1` con dos `span.h1-line` (`display:block`): "Tu oficina tiene alarma." (teal) y "¿Y tu servidor?" (`--text-dark`), con espacios de no separación en "tiene alarma." y "tu servidor?". Subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre."
+- Hero: un solo botón ("Pide tu revisión externa"), con la nota "Te enseño qué puertas tienes abiertas en internet." y, en una segunda línea, "49 € + IVA, pago único." debajo. **Colores (ronda 21f):** la primera línea en `--text` (gris normal; antes `--text-light`, con solo 2,4–2,6:1 sobre el fondo del hero) y la del precio en `--text-dark`, peso 500, para que destaque más; contrastes sobre el degradado del hero (`--sky-warm` → blanco): `--text` 7,0–7,6:1 y `--text-dark` 13,8–14,9:1, ambos por encima de 4,5:1 (ronda 21b; motivo: el botón lleva directo a la reserva de Cal y quien lo pulsa no ha visto los precios, y "pago único" evita que piense que son 49 € al mes; regla 14: lleva "+ IVA"). Insignia: "Para asesorías y gestorías". Titular: `h1` con dos `span.h1-line` (`display:block`): "Tu oficina tiene alarma." (teal) y "¿Y tu servidor?" (`--text-dark`), con espacios de no separación en "tiene alarma." y "tu servidor?". Subtítulo: "Si un hacker se cuela, te aviso antes de que cause un desastre."
 
 ### 6.7 Metadatos — hecho
 
@@ -233,7 +233,7 @@ Title, description, og, twitter y JSON-LD reescritos en la ronda 1. Si añades e
 Columna derecha de `.hero-inner`: un **ejemplo de aviso con aspecto de correo** (`.aviso-wrap` > `.aviso-caption` + `article.aviso-card`). Sustituye a la vista previa del informe del chequeo, que se eliminó (HTML y CSS `.trust-card` / `.report-*`).
 
 Textos exactos (no cambiar sin avisarme):
-- Etiqueta (`.aviso-caption`): **"Ejemplo: así te aviso un sábado"**. `aria-label` de la tarjeta: "Ejemplo de aviso: alguien ha entrado en tu servidor".
+- Etiqueta (`.aviso-caption`): **"Ejemplo: así te aviso un sábado"**. Color `--text` (ronda 21g; antes `--text-light`, con solo ~2,4–2,6:1 sobre el fondo del hero; ahora 7,0–7,6:1): es la etiqueta que declara que la tarjeta es un ejemplo (regla 6) y tiene que leerse bien aunque no destaque. Tamaño, letra y mayúsculas sin cambios. `aria-label` de la tarjeta: "Ejemplo de aviso: alguien ha entrado en tu servidor".
 - Remitente: avatar `.aviso-avatar`, un círculo teal de 40 px con la letra **"M"** blanca en negrita (`aria-hidden`); **en el código sigue siendo la "M", no hay foto en la tarjeta del hero** (la foto de Mario solo está en `#mario`); **"Mario de Bastión"**; **"Para ti y tu informático"**; hora **"Sáb 08:40"**.
 - **Sin insignia** "Alerta crítica" ni punto pulsante (quitados en la ronda 12b, con su CSS).
 - Titular (un `<p>`, no un encabezado): **"Anoche, a las 21:47, alguien entró en tu servidor"** (la hora en `<time>`).
@@ -267,7 +267,7 @@ Reglas:
 - **Responsive:** breakpoints a 960px y 640px. Toda rejilla nueva pasa a una columna. Revisa a 375px de ancho que no haya scroll horizontal.
 - **Altura de la barra en `--nav-h`.** `--nav-h` es la **altura real de la barra fija, borde de 1px incluido**: 87px en escritorio y 85px en el breakpoint de 768px (medido con `getBoundingClientRect`; `.nav-inner` mide `--nav-h − 1px`). Es la única fuente de esa altura: la usan `.nav-inner`, el menú desplegable móvil y el hero. Si cambias la barra, cámbiala solo en `--nav-h` y vuelve a medirla.
 - **`scroll-padding-top: calc(var(--nav-h) - 8px)`: mejor tapar unos píxeles que dejar asomar la sección anterior.** Va en `html` y es lo que posiciona los saltos del menú; la sección queda 8px por debajo del borde superior de la barra, así que la barra tapa un poco del relleno de arriba de la sección, pero no asoma nada de la anterior y se ven enteros la etiqueta y el título. Ninguna `section` lleva `scroll-margin-top` propio (no deben sumarse). El menú móvil ya se cierra al pulsar un enlace (JS existente).
-- **En móvil, la primera pantalla muestra solo el hero; la tarjeta de aviso aparece al deslizar.** En ≤640px la columna de texto del hero (`.hero-text`) ocupa `100svh − --nav-h − 1rem` (con `100vh` como alternativa), centrada en vertical, y `.hero` empieza a `--nav-h + 1rem`. En escritorio no cambia nada. En móviles bajos (`max-width:640px` y `max-height:620px`, p. ej. 375×553) un bloque extra aprieta el espaciado del hero (insignia, margen del h1, subtítulo, nota) para que el botón y la nota quepan enteros; si tocas el texto del hero, vuelve a comprobar a 375×553, 390×664 y 412×790 que no asoma nada de la tarjeta de aviso y que los dos botones se ven enteros.
+- **En móvil (≤640px) el contenido del hero va arriba y la tarjeta de aviso va justo después de la nota, con el espacio normal entre bloques del hero** (ronda 21d). `.hero-text` ya no tiene altura mínima (antes `100svh − --nav-h − 1rem`, ronda 21c y anteriores): con el contenido arriba, esa altura dejaba casi media pantalla vacía entre el precio y la tarjeta. Que la tarjeta asome al final de la primera pantalla está bien: invita a bajar. `.hero` empieza a `--nav-h + 1rem` y `.hero-text` añade `padding-top: .5rem` (hueco bajo el menú de 1,5 rem, parecido al de la insignia al titular). En escritorio no cambia nada. **En móvil el botón del hero va a todo el ancho del contenido** (`.hero-btns .btn { width: 100%; justify-content: center }`, texto y flecha centrados; el tamaño de letra y el alto no cambian; ronda 21e): se toca mejor con el pulgar y destaca más. **Subtítulo y nota del hero con `text-wrap: balance`** (como el `h1`), sin palabras sueltas: la línea del precio ("49 € + IVA, pago único.") no se parte. En móviles bajos (`max-width:640px` y `max-height:620px`) un bloque extra aprieta el espaciado del hero (insignia, margen del h1, subtítulo, nota); si tocas el texto del hero, vuelve a comprobar a 375×553, 390×664 y 412×790 que la insignia, el titular, el subtítulo, el botón y la nota se ven enteros en la primera pantalla y que no queda un hueco grande antes de la tarjeta.
 - Sin dependencias nuevas y sin frameworks. JavaScript solo si es imprescindible.
 - **Accesibilidad:** un solo `h1`; un `h2` por sección y `h3` dentro; `alt` en imágenes; `rel="noopener noreferrer"` en enlaces externos.
 
@@ -571,6 +571,31 @@ Solo textos y la sección `#por-que`; sin tocar precios, enlaces, botones ni ord
 ### Ronda 21 — hecha (29/11/2026): nueva dirección de la reserva del análisis
 
 1. ✅ `https://cal.com/mariobastion/30min` → `https://cal.com/mariobastion/analisis-completo` en los botones "Pide tu análisis completo" de los paneles del análisis y de la vigilancia (2 sitios, todos en `index.astro`; no aparecía en `legal.astro` ni en `public/`). Mismos atributos (`target="_blank"`, `rel="noopener noreferrer"`). Los textos históricos de este archivo se han actualizado a la dirección nueva.
+
+### Ronda 21b — hecha (30/11/2026): precio de la revisión en el hero
+
+1. ✅ `.hero-note`: segunda línea "49 € + IVA, pago único." (`.hero-note-precio`, `display:block`, peso 500, `--text-dark`, `white-space: nowrap`). El resto del hero sin cambios.
+
+### Ronda 21c — hecha (30/11/2026): hero con líneas equilibradas y contenido arriba en móvil
+
+1. ✅ `.hero-sub` y `.hero-note` con `text-wrap: balance` (antes "desastre." quedaba sola en escritorio e "internet." en móvil). La línea del precio no se parte.
+2. ✅ ≤640 px: `.hero-text` con el contenido arriba (`justify-content: flex-start`, `padding-top: .5rem`) y la misma altura mínima. Textos sin cambios.
+
+### Ronda 21d — hecha (30/11/2026): hero en móvil sin hueco antes de la tarjeta
+
+1. ✅ ≤640 px: quitada la altura mínima de `.hero-text` (y su `display:flex`/centrado); la tarjeta de aviso va justo después de la nota. Escritorio y textos sin cambios. No había altura mínima propia en el bloque de móviles bajos.
+
+### Ronda 21e — hecha (30/11/2026): botón del hero a todo el ancho en móvil
+
+1. ✅ ≤640 px: el botón "Pide tu revisión externa" del hero ocupa todo el ancho, con texto y flecha centrados. Escritorio y textos sin cambios.
+
+### Ronda 21f — hecha (30/11/2026): contraste de la nota del hero
+
+1. ✅ `.hero-note`: primera línea en `--text` (antes `--text-light`, ~2,4:1). La línea del precio sigue en `--text-dark` y peso 500.
+
+### Ronda 21g — hecha (30/11/2026): contraste de la etiqueta de la tarjeta de aviso
+
+1. ✅ `.aviso-caption` en `--text` (antes `--text-light`). Nada más cambia.
 
 ### Auditoría (28/09/2026): cambios de Mario en VS Code sin comunicar
 
