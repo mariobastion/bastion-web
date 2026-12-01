@@ -120,7 +120,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       line-height: 1.7;
       overflow-x: hidden;
     }
-    a { color: var(--teal); text-decoration: none; }
+    a { color: var(--teal-dark); text-decoration: none; }
 
     /* NAV */
     nav {
@@ -152,7 +152,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     }
     .nav-links { display:flex; gap:2rem; list-style:none; align-items:center;}
     .nav-links a { color: var(--text); font-size:.9rem; font-weight:500; transition: color .2s; }
-    .nav-links a:hover { color: var(--teal); }
+    .nav-links a:hover { color: var(--teal-dark); }
     .nav-cta {
       background: var(--navy) !important;
       color: var(--white) !important;
@@ -186,7 +186,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .hero-badge {
       display: inline-flex; align-items:center; gap:.5rem;
       background: var(--teal-bg); border: 1px solid var(--teal-border);
-      color: var(--teal); font-size: .78rem; font-weight: 600;
+      color: var(--teal-dark); font-size: .78rem; font-weight: 600;
       padding: .4rem 1rem; border-radius: 100px; margin-bottom: 1.5rem;
       animation: fadeUp .7s ease both;
     }
@@ -220,7 +220,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .aviso-card { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--navy-light) 0%, var(--navy) 60%); border: 1px solid var(--line-dark); border-radius: 18px; box-shadow: var(--shadow-xl); padding: 1.5rem 1.6rem 1.6rem; color: var(--white); }
     .aviso-card::after { content: ''; position: absolute; top: -90px; right: -90px; width: 220px; height: 220px; background: radial-gradient(circle, var(--coral-glow) 0%, transparent 70%); pointer-events: none; }
     .aviso-head { display: flex; align-items: center; gap: .8rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--line-dark); margin-bottom: 1.3rem; }
-    .aviso-avatar { width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; background: var(--teal); color: var(--white); font-weight: 800; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
+    .aviso-avatar { width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; background: var(--teal-dark); color: var(--white); font-weight: 800; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
     .aviso-from { flex: 1; min-width: 0; line-height: 1.35; }
     .aviso-from strong { display: block; color: var(--white); font-size: .92rem; font-weight: 700; }
     .aviso-from span { font-size: .78rem; color: var(--text-light); }
@@ -241,11 +241,11 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       transition: all .25s; cursor: pointer; border: none;
     }
     .btn-primary {
-      background: var(--teal); color: var(--white);
+      background: var(--teal-dark); color: var(--white);
       box-shadow: 0 2px 12px rgba(13,148,136,.25);
     }
     .btn-primary:hover {
-      background: var(--teal-light); transform: translateY(-2px);
+      background: var(--teal); transform: translateY(-2px);
       box-shadow: 0 6px 24px rgba(13,148,136,.3);
     }
     .btn-outline {
@@ -253,7 +253,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       border: 1.5px solid var(--border);
     }
     .btn-outline:hover {
-      border-color: var(--teal-border); background: var(--teal-bg); color: var(--teal);
+      border-color: var(--teal-border); background: var(--teal-bg); color: var(--teal-dark);
     }
 
     /* SECTIONS */
@@ -261,7 +261,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .container { max-width: 1140px; margin: 0 auto; }
     .section-label {
       font-size: .75rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 2px; color: var(--teal); margin-bottom: .6rem;
+      letter-spacing: 2px; color: var(--teal-dark); margin-bottom: .6rem;
     }
     h2 {
       font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-weight: 800;
@@ -277,7 +277,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .peldano { all: unset; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer; }
     .peldano:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; border-radius: var(--radius); }
     .peldano-texto { display: block; padding: 0 1.4rem 1rem; }
-    .empieza { display: inline-block; white-space: nowrap; margin-bottom: .6rem; padding: .2rem .65rem; border-radius: 100px; background: var(--teal); color: var(--white); font-size: .66rem; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+    .empieza { display: inline-block; white-space: nowrap; margin-bottom: .6rem; padding: .2rem .65rem; border-radius: 100px; background: var(--teal-dark); color: var(--white); font-size: .66rem; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
     .peldano-nombre { display: block; font-size: 1.45rem; font-weight: 800; line-height: 1.15; color: var(--text-dark); }
     /* Precio: solo la cifra en negrita; la forma de pago, mismo tamaño y color, sin negrita. El IVA va una vez en la cabecera */
     .peldano-precio { display: block; margin-top: .25rem; font-size: 1.2rem; font-weight: 700; letter-spacing: -.2px; color: var(--text-dark); }
@@ -446,19 +446,19 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .cta-box h2 { margin-bottom: 2rem; }
     .cta-box > p { color: var(--text); margin-bottom: 2rem; }
     .cta-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
-    .cta-footnote { margin-top: 1.5rem; font-size: .82rem; color: var(--text-light); }
-    .cta-footnote a { color: var(--text-light); text-decoration: underline; }
-    .cta-footnote a:hover { color: var(--teal); }
+    .cta-footnote { margin-top: 1.5rem; font-size: .82rem; color: var(--text); }
+    .cta-footnote a { color: var(--text); text-decoration: underline; }
+    .cta-footnote a:hover { color: var(--teal-dark); }
 
     .local-section { text-align: center; padding: 4rem 2rem; }
-    .local-section p { color: var(--text-light); font-size: .92rem; max-width: 600px; margin: 0 auto; }
+    .local-section p { color: var(--text); font-size: .92rem; max-width: 600px; margin: 0 auto; }
 
     footer {
       border-top: 1px solid var(--border); padding: 2.5rem 2rem;
       display: flex; justify-content:space-between; align-items:center;
       max-width: 1140px; margin: 0 auto; flex-wrap: wrap; gap: 1rem;
     }
-    footer p { font-size:.8rem; color:var(--text-light); }
+    footer p { font-size:.8rem; color:var(--text); }
     .footer-logo { font-weight:800; color:var(--navy); font-size:.95rem; }
 
     @keyframes fadeUp {
@@ -499,61 +499,23 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       .hero-note { margin-top: .8rem; font-size: .85rem; }
     }
 
-    .btn-flotante-icono {
-      position: fixed;
-      bottom: 2rem;       
-      right: 2rem;        
-      z-index: 9999;      
-      
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      
-      width: 56px;
-      height: 56px;
-      border-radius: 50%; 
-      
-      background-color: var(--teal-light, #00b4d8); 
-      color: #0a192f;     
-      
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      
-      cursor: pointer;
-
-      /* La animación se encarga de cambiar la opacidad a 1 y dejarla fija */
-      animation: entradaSuave 0.6s ease-out 0.8s forwards; 
-      
-      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    /* Animación de aparición (se queda igual) */
-    @keyframes entradaSuave {
-      from {
-        opacity: 0;
-        transform: translateY(15px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* Efecto Hover (se queda igual) */
-    .btn-flotante-icono:hover {
-      transform: scale(1.1) translateY(-2px); 
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
-    }
-
-    /* Ajuste fino para móviles (se queda igual) */
-    @media (max-width: 768px) {
+    /* BOTÓN FLOTANTE: solo en móvil (≤640px). Píldora con icono + "Pide tu revisión". Sin JS se ve siempre; con JS aparece cuando
+       el botón del hero ya no está a la vista y se esconde junto a otros botones y a las preguntas (clase .oculto). */
+    .btn-flotante-icono { display: none; }
+    @media (max-width: 640px) {
       .btn-flotante-icono {
-        bottom: 1.5rem;
-        right: 1.5rem;
-        width: 48px;
-        height: 48px;
+        position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 9999;
+        display: inline-flex; align-items: center; gap: .5rem;
+        height: 48px; padding: 0 1.2rem 0 1rem; border-radius: 999px;
+        background: var(--teal-dark); color: var(--white);
+        font-family: var(--font); font-size: .9rem; font-weight: 700;
+        box-shadow: 0 10px 25px rgba(0,0,0,.3); border: 1px solid rgba(255,255,255,.1);
+        transition: opacity .25s ease, transform .25s ease, visibility .25s;
       }
+      .btn-flotante-icono svg { width: 20px; height: 20px; flex-shrink: 0; }
+      .btn-flotante-icono.oculto { opacity: 0; transform: translateY(15px); visibility: hidden; pointer-events: none; }
     }
+    @media (prefers-reduced-motion: reduce) { .btn-flotante-icono { transition: none; } }
 
     /* DATOS */
     .datos { background: var(--sky-warm); }
@@ -562,7 +524,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .dato-cifra { display: flex; align-items: flex-end; min-height: 3rem; margin-bottom: .9rem; font-size: 2.6rem; font-weight: 800; line-height: 1.1; letter-spacing: -1px; color: var(--text-dark); }
     .dato:nth-child(3) .dato-cifra { font-size: 1.6rem; letter-spacing: -.5px; }
     .dato-texto { margin: 0 0 1.2rem; font-size: .95rem; line-height: 1.6; color: var(--text); }
-    .dato-fuente { margin: auto 0 0; font-size: .78rem; line-height: 1.5; color: var(--text-light); }
+    .dato-fuente { margin: auto 0 0; font-size: .78rem; line-height: 1.5; color: var(--text); }
     .dato-fuente a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
     .datos-cierre { max-width: 640px; margin-top: 2.5rem; font-size: 1.02rem; color: var(--text-dark); }
     @media (max-width: 960px) {
@@ -609,7 +571,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       color: var(--coral);
     }
     .historia-col--safe .historia-col-label {
-      color: var(--teal);
+      color: var(--teal-dark);
     }
 
     .historia-timeline {
@@ -714,7 +676,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       color: var(--coral);
     }
     .historia-col--safe .historia-time {
-      color: var(--teal);
+      color: var(--teal-dark);
     }
 
     .historia-text {
@@ -1110,13 +1072,14 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
 </footer>
 
 <!-- Botón Flotante CTA -->
-<a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="btn-flotante-icono" style="opacity: 0;" aria-label="Pide tu revisión externa">
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<a href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer" class="btn-flotante-icono" aria-label="Pide tu revisión externa">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
     <line x1="16" y1="2" x2="16" y2="6"/>
     <line x1="8" y1="2" x2="8" y2="6"/>
     <line x1="3" y1="10" x2="21" y2="10"/>
   </svg>
+  <span>Pide tu revisión</span>
 </a>
 
 <script>
@@ -1229,6 +1192,25 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       if (entradas.some((e) => e.isIntersecting)) { escalera.classList.add('en-vista'); observador.disconnect(); }
     }, { threshold: 0.45 });
     observador.observe(escalera);
+  }
+
+  // 4. Botón flotante (móvil): aparece cuando el botón del hero ya no se ve y se esconde junto a otros botones y a las preguntas
+  const flotante = document.querySelector<HTMLElement>('.btn-flotante-icono');
+  const botonHero = document.querySelector<HTMLElement>('.hero-btns .btn');
+  if (flotante && botonHero && 'IntersectionObserver' in window) {
+    let heroPasado = false;
+    const zonasVisibles = new Set<Element>();
+    const actualizar = () => flotante.classList.toggle('oculto', !(heroPasado && zonasVisibles.size === 0));
+    flotante.classList.add('oculto');
+    new IntersectionObserver((entradas) => {
+      entradas.forEach((e) => { heroPasado = !e.isIntersecting && e.boundingClientRect.top < 0; });
+      actualizar();
+    }).observe(botonHero);
+    const observadorZonas = new IntersectionObserver((entradas) => {
+      entradas.forEach((e) => { if (e.isIntersecting) zonasVisibles.add(e.target); else zonasVisibles.delete(e.target); });
+      actualizar();
+    });
+    document.querySelectorAll('.panel .btn, .mario-btns, .cta-btns, .faq-list').forEach((z) => observadorZonas.observe(z));
   }
 </script>
 </body>
