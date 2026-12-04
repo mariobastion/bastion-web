@@ -335,7 +335,14 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .escalera.anim .peldano-texto { opacity: 0; transform: translateY(10px); }
     .escalera.anim.en-vista .bloque { clip-path: inset(0); transition: clip-path .9s cubic-bezier(.2,.7,.2,1) var(--retraso), transform .2s ease; }
     .escalera.anim.en-vista .peldano-texto { opacity: 1; transform: none; transition: opacity .5s ease calc(var(--retraso) + .45s), transform .5s ease calc(var(--retraso) + .45s); }
+    /* Pista fija encima de las columnas: que se vea que los pasos se pulsan (ronda 26) */
+    .escalera-pista { display: flex; align-items: center; gap: .5rem; margin: 0 0 1.2rem; font-family: var(--font); font-size: 1rem; font-weight: 600; color: var(--teal-dark); text-wrap: pretty; }
+    .escalera-pista svg { width: 20px; height: 20px; flex-shrink: 0; }
+    /* Tras la subida (≈1,6 s), la columna del análisis hace una vez un gesto de pulsación; no cambia el panel */
+    .escalera.anim.en-vista .peldano:nth-of-type(2) { animation: peldano-pulsar .4s ease-in-out 1.8s 1; }
+    @keyframes peldano-pulsar { 50% { transform: translateY(4px) scale(.98); } }
     @media (prefers-reduced-motion: reduce) {
+      .escalera .peldano { animation: none !important; }
       .radar { animation: none; }
       .bloque, .pista-activa { transition: none; }
       .escalera.anim .bloque { clip-path: none; transition: none; }
@@ -898,6 +905,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     <h2 class="fade-in">Empieza por 49&nbsp;€ y sube cuando quieras.</h2>
     <p class="section-desc fade-in">Lo que pagas en un paso te lo descuento del siguiente.<span class="nota-iva">Precios sin IVA.</span></p>
 
+    <p class="escalera-pista"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1"/><path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>Pulsa en cada paso para ver qué incluye.</p>
     <div class="escalera" role="tablist" aria-label="Los tres pasos">
       <button class="peldano" type="button" role="tab" id="tab-revision" aria-controls="panel-revision" aria-selected="true">
         <span class="peldano-texto">
@@ -956,8 +964,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       <ul class="panel-lista">
         <li>La revisión externa.</li>
         <li>14 días vigilando dentro de tu red: vulnerabilidades, configuraciones inseguras, accesos raros y programas maliciosos.</li>
-        <li>Si aparece algo grave, te aviso sin esperar al informe.</li>
-        <li>Un informe sin tecnicismos para ti y una lista técnica para tu informático, con qué arreglar primero.</li>
+        <li>Un informe para ti y una lista técnica para tu informático, con qué arreglar primero.</li>
         <li>Tu correo, protegido para que nadie escriba a tus clientes usando tu dirección.</li>
       </ul>
       <div class="panel-lado">
