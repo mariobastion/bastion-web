@@ -323,6 +323,10 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
     .panel-lado { align-self: end; display: grid; gap: .9rem; }
     .panel-lado .btn { justify-content: center; }
     .panel-nota { padding: .75rem 1rem; border-left: 3px solid var(--teal); border-radius: 0 8px 8px 0; background: var(--white); font-size: .88rem; color: var(--text-dark); text-wrap: balance; }
+    /* Nota bajo el botón del panel (sin caja, alineada a la izquierda con el botón), con el mismo estilo que la nota del hero */
+    .panel-accion { display: grid; gap: .7rem; text-align: left; }
+    .panel-pie { font-family: var(--font); font-size: .9rem; color: var(--text); text-wrap: pretty; }
+    .panel-pie-fuerte { display: block; font-weight: 600; color: var(--text-dark); }
     /* Entrada (una sola vez): los escalones suben de menor a mayor. El JS añade .anim (estado inicial) y luego .en-vista */
     .peldano:nth-of-type(1) { --retraso: 0s; }
     .peldano:nth-of-type(2) { --retraso: .3s; }
@@ -906,7 +910,6 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
         <span class="peldano-texto">
           <span class="peldano-nombre">Análisis completo</span>
           <span class="peldano-precio"><span class="cifra">390&nbsp;€</span> <span class="unidad unidad--pago"><span>pago</span> <span>único</span></span></span>
-          <span class="peldano-cond">Con garantía</span>
         </span>
         <span class="bloque bloque--2"><span class="tiempo"><b>14</b> días</span><span class="bloque-etq">Por dentro y por fuera</span></span>
       </button>
@@ -914,7 +917,6 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
         <span class="peldano-texto">
           <span class="peldano-nombre">Vigilancia continua</span>
           <span class="peldano-precio"><span class="cifra">190&nbsp;€</span><span class="unidad">/mes</span></span>
-          <span class="peldano-cond">Sin permanencia</span>
         </span>
         <span class="bloque bloque--3"><span class="radar" aria-hidden="true"></span><span class="tiempo"><b>365</b> días</span><span class="bloque-etq">Fines de semana incluidos</span></span>
       </button>
@@ -936,8 +938,10 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
         <li>No toco nada tuyo: lo reviso todo desde fuera.</li>
       </ul>
       <div class="panel-lado">
-        <p class="panel-nota">Si después haces el análisis completo, te descuento los 49&nbsp;€.</p>
-        <a class="btn btn-primary" href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer">Pide tu revisión externa</a>
+        <div class="panel-accion">
+          <a class="btn btn-primary" href="https://cal.com/mariobastion/revision-externa" target="_blank" rel="noopener noreferrer">Pide tu revisión externa</a>
+          <p class="panel-pie">Si después haces el análisis completo, te descuento los 49&nbsp;€.</p>
+        </div>
       </div>
     </div>
     <div class="panel" id="panel-analisis" role="tabpanel" aria-labelledby="tab-analisis">
@@ -949,14 +953,13 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
         </div>
       </div>
       <ul class="panel-lista">
-        <li>Todo lo de la revisión externa.</li>
-        <li>Lo que pasa dentro de tu red, con una sonda que instala tu informático.</li>
-        <li>Qué corregir primero, en una reunión contigo y otra con él.</li>
-        <li>30 días comprobando que se corrige bien.</li>
-        <li>Si contratas la vigilancia en los 30&nbsp;días siguientes, te sale gratis.</li>
+        <li>La revisión externa.</li>
+        <li>14 días vigilando dentro de tu red: vulnerabilidades, configuraciones inseguras, accesos raros y programas maliciosos.</li>
+        <li>Si aparece algo grave, te aviso sin esperar al informe.</li>
+        <li>Un informe sin tecnicismos para ti y una lista técnica para tu informático, con qué arreglar primero.</li>
+        <li>Tu correo, protegido para que nadie escriba a tus clientes usando tu dirección.</li>
       </ul>
       <div class="panel-lado">
-        <p class="panel-nota">Garantía: si no encuentro nada que mejorar, te devuelvo el dinero.</p>
         <a class="btn btn-primary" href="https://cal.com/mariobastion/analisis-completo" target="_blank" rel="noopener noreferrer">Pide tu análisis completo</a>
       </div>
     </div>
@@ -971,13 +974,14 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
       <ul class="panel-lista">
         <li>Vigilo tu red todos los días, fines de semana y festivos incluidos.</li>
         <li>Si un hacker se cuela, os aviso a ti y a tu informático con lo que hay que hacer.</li>
-        <li>No toco nada tuyo: la decisión es vuestra.</li>
         <li>Cada mes, un informe con una sola cifra: cómo de expuesta está tu empresa.</li>
         <li>Hasta 20 ordenadores, servidores incluidos.</li>
       </ul>
       <div class="panel-lado">
-        <p class="panel-nota">Sin permanencia. Se empieza siempre por el análisis completo.</p>
-        <a class="btn btn-primary" href="https://cal.com/mariobastion/analisis-completo" target="_blank" rel="noopener noreferrer">Pide tu análisis completo</a>
+        <div class="panel-accion">
+          <a class="btn btn-primary" href="https://cal.com/mariobastion/analisis-completo" target="_blank" rel="noopener noreferrer">Pide tu análisis completo</a>
+          <p class="panel-pie">Empezamos siempre por el análisis, para comprobar que no se ha colado nadie.<span class="panel-pie-fuerte">Sin permanencia.</span></p>
+        </div>
       </div>
     </div>
   </div>
@@ -1042,7 +1046,7 @@ const description = "Vigilo el servidor y los ordenadores de tu asesoría, tambi
         <summary>¿Tengo permanencia? ¿Qué pasa si lo dejo?<span class="faq-icon"></span></summary>
         <p>No hay permanencia: pagas mes a mes. Te entrego todos tus informes, después borro tus datos y te envío un certificado de borrado.</p>
       </details>
-      <!-- TODO: pregunta "¿Ves los datos de mis clientes o mis correos?" pendiente del contrato de encargado del tratamiento (RGPD) y de confirmar que el servidor de Hetzner está en la UE. Respuesta prevista: "La sonda vigila la actividad y la configuración de los equipos, no el contenido de tus documentos ni de tus correos." Al publicarla, el <details> debe llevar class="faq-item" name="faq". -->
+      <!-- TODO: pregunta "¿Ves los datos de mis clientes o mis correos?" pendiente del contrato de encargado del tratamiento (RGPD) y de confirmar que el servidor de Hetzner está en la UE. Respuesta prevista: "Vigilo la actividad y la configuración de los equipos, no el contenido de tus documentos ni de tus correos." Al publicarla, el <details> debe llevar class="faq-item" name="faq". -->
     </div>
   </div>
 </section>
