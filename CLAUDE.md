@@ -228,6 +228,7 @@ Title, description, og, twitter y JSON-LD reescritos en la ronda 1. Si añades e
 - `serviceType` del JSON-LD: `["Ciberseguridad para Asesorías y Gestorías", "Vigilancia de Ciberseguridad para PYMEs", "Análisis Completo de Seguridad Informática", "Revisión Externa de Seguridad"]` (quitados "Auditoría de Seguridad" y "Respuesta ante Incidentes" — regla 12). La `description` del JSON-LD dice "Vigilancia de ciberseguridad para asesorías, gestorías y PYMEs, incluidos fines de semana y festivos. Análisis completo, vigilancia continua y trato directo, sin comerciales. En toda España."
 - `keywords`: quitados "respuesta incidentes ciberseguridad" y "auditoría seguridad informática" (regla 12) y "ciberseguridad Albacete" (regla 16). Desde la ronda 12, contenido completo (ronda 14 añade "ciberseguridad para asesorías" al principio): `ciberseguridad para asesorías, ciberseguridad para gestorías, ciberseguridad para despachos, seguridad informática asesorías, seguridad informática España, vigilancia ciberseguridad PYME, análisis de seguridad informática, continuidad operativa, Wazuh, bastión defensa`.
 - `title`: *"Bastión Defensa | Ciberseguridad para asesorías y gestorías"*. `description` (y por tanto Open Graph y Twitter, que la reutilizan): *"Vigilo el servidor y los ordenadores de tu asesoría, también los fines de semana. Empieza por una revisión externa de 49 € + IVA. Trato directo, sin comerciales."* Si cambia el precio de la revisión, cámbialo también aquí. Sin Albacete (regla 16). El pie (`.local-section`) dice: "Vigilo servidores y ordenadores de asesorías, gestorías y PYMEs en Albacete, Castilla-La Mancha y toda España. Análisis completo, vigilancia continua y trato directo, sin comerciales."
+- **Imagen para compartir (ronda 27):** `public/bastion-og.jpg` (1200×630), en `og:image` y `twitter:image` (`https://www.bastiondefensa.com/bastion-og.jpg`), con `og:image:width` 1200, `og:image:height` 630 y `og:image:alt` (el mismo texto en `twitter:image:alt`) "Tu oficina tiene alarma. ¿Y tu servidor? Bastión Defensa, ciberseguridad para asesorías y gestorías". Lleva el logo, la etiqueta del hero ("Para asesorías y gestorías"), el `h1` y el subtítulo del hero, el dominio y el radar de la vigilancia con un punto coral; sin precios ni fotos. **Hay que rehacerla si cambian el `h1`, el subtítulo o la etiqueta del hero.** `og:title`/`twitter:title` y `og:description`/`twitter:description` reutilizan `title` y `description`.
 - JSON-LD: `description` termina en "En toda España."; `areaServed` solo `España`; sin campos de precio (`offers`/`price`), no se añaden. Se mantiene `address.addressLocality: Albacete` porque es la dirección postal de la empresa, igual que en el aviso legal.
 
 ### 6.8 Tarjeta del hero — hecho
@@ -283,7 +284,7 @@ Reglas:
 - [ ] Contrato de encargado del tratamiento (RGPD) y confirmación de que el servidor de Hetzner está en la UE. (Desbloquea la pregunta comentada "¿Ves los datos de mis clientes o mis correos?", tras la pregunta 6 de 6.5.)
 - [ ] Alertas críticas enviadas automáticamente también al informático del cliente (plan de respaldo). Hasta que esté montado, no se promete en la web. (Desbloquea la frase de respaldo de la pregunta 4 de 6.5, "¿Eres tú solo?".)
 - [ ] Qué se ofrece con más de 20 ordenadores: la web ya no dice nada al respecto. Decidir qué se responde en llamada.
-- [ ] Revisar la imagen `og-bastion.png` (la que se ve al compartir la web): que no tenga mensajes antiguos (SecOps, auditoría, respuesta a incidentes).
+- [x] Imagen para compartir rehecha (ronda 27): `public/bastion-og.jpg`, 1200×630. `og:image` y `twitter:image` apuntaban a `/og-bastion.png`, que no existía.
 - [ ] **Revisar cada año las tres cifras de `#datos`** cuando salgan los informes nuevos de INCIBE, Verizon y Sophos.
 - [x] **En Cal:** evento del análisis renombrado y con dirección nueva (`/analisis-completo`, ronda 21).
 - [ ] **En Cal (lo hace Mario):** poner en el evento de la revisión externa que el informe llega en 2 días y poner "49 € + IVA" en la descripción de ese evento.
@@ -659,6 +660,16 @@ Solo textos y la sección `#por-que`; sin tocar precios, enlaces, botones ni ord
 ### Ronda 26b — hecha (04/12/2026): lista del panel del análisis
 
 1. ✅ Quitada "Si aparece algo grave, te aviso sin esperar al informe." y "Un informe sin tecnicismos para ti…" pasa a "Un informe para ti y una lista técnica para tu informático, con qué arreglar primero." El resto de la lista no cambia (quedan 4 puntos).
+
+### Ronda 27 — hecha (04/12/2026): imagen para compartir
+
+1. ✅ `public/bastion-og.jpg` sustituida por la nueva (1200×630; la anterior era 1200×634 y está en git, commit `def7267`).
+2. ✅ `og:image` y `twitter:image` a `/bastion-og.jpg` (antes apuntaban a `/og-bastion.png`, que no existía) y añadidos `og:image:width`, `og:image:height` y `og:image:alt`. Títulos y descripciones de Open Graph y Twitter coinciden con `title` y `description` (los reutilizan). No queda ninguna otra imagen og en el proyecto.
+
+### Ronda 27b — hecha (04/12/2026): etiquetas de Twitter
+
+1. ✅ Las etiquetas `twitter:*` usan `name=` (lo que recomienda X/Twitter) en vez de `property=`. Contenido sin cambios.
+2. ✅ Añadido `twitter:image:alt` con el mismo texto que `og:image:alt`.
 
 ### Auditoría (28/09/2026): cambios de Mario en VS Code sin comunicar
 
